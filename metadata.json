@@ -1,0 +1,6 @@
+{
+  "name": "LEVEL UP — MA·CAN",
+  "description": "Prototipe Fase 1 simulator komunikasi, kecerdasan sosial, dan pengembangan diri Gen-Z dalam ekosistem MA·CAN (Millah Abraham Communicators Academy Next-Gen).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

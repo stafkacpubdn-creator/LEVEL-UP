@@ -1,0 +1,215 @@
+
+@import "tailwindcss";
+
+/* =========================================================
+   1. GLOBAL TYPOGRAPHY
+========================================================= */
+
+@layer base {
+  :root {
+    --font-display: 'Outfit', 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .font-mono-tabular {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* =========================================================
+   2. ANIMATIONS
+========================================================= */
+
+@keyframes lu-fade-slide {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes lu-scene-enter {
+  from {
+    opacity: 0;
+    transform: scale(1.015);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-lu-enter {
+  animation: lu-fade-slide 190ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-lu-scene {
+  animation: lu-scene-enter 280ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* =========================================================
+   3. ACCESSIBILITY — REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* =========================================================
+   4. LEVEL UP — HOLOGRAPHIC GLASS LOGIN PANEL
+========================================================= */
+
+.peace-login-panel {
+  position: relative !important;
+
+  width: min(100%, 370px) !important;
+  height: 12cm !important;
+  min-height: 0 !important;
+
+  max-height: min(12cm, calc(100svh - 175px)) !important;
+
+  padding: 16px 19px !important;
+  border-radius: 23px !important;
+
+  top: -42px !important;
+  left: 0;
+
+  overflow-x: hidden !important;
+  overflow-y: auto !important;
+
+  background: linear-gradient(
+    135deg,
+    rgba(5, 23, 42, 0.16),
+    rgba(5, 23, 42, 0.09),
+    rgba(7, 29, 48, 0.15)
+  ) !important;
+
+  -webkit-backdrop-filter: blur(6px) saturate(145%) !important;
+  backdrop-filter: blur(6px) saturate(145%) !important;
+
+  border: 1px solid rgba(145, 220, 255, 0.48) !important;
+
+  box-shadow:
+    0 12px 40px rgba(0, 0, 0, 0.12),
+    inset 0 1px rgba(255, 255, 255, 0.14),
+    0 0 20px rgba(54, 190, 255, 0.10) !important;
+
+  scrollbar-width: none !important;
+  -ms-overflow-style: none !important;
+}
+
+.peace-login-panel::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
+/* Glass reflection */
+
+.peace-login-panel::before {
+  background: linear-gradient(
+    120deg,
+    rgba(255, 255, 255, 0.07),
+    transparent 45%,
+    rgba(90, 210, 255, 0.035)
+  ) !important;
+}
+
+/* =========================================================
+   5. LOGIN FORM ELEMENTS
+========================================================= */
+
+.peace-login-panel input:not([type="checkbox"]),
+.peace-login-panel select {
+  background: rgba(5, 24, 43, 0.42) !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(155, 220, 245, 0.48) !important;
+}
+
+.peace-login-panel .peace-demo-notice {
+  background: rgba(24, 38, 48, 0.38) !important;
+  backdrop-filter: blur(5px);
+}
+
+/* =========================================================
+   6. COMPACT LOGIN SPACING
+========================================================= */
+
+.peace-login-panel > .mb-6 {
+  margin-bottom: 14px !important;
+}
+
+.peace-login-panel .mt-6 {
+  margin-top: 14px !important;
+}
+
+.peace-login-panel .pt-5 {
+  padding-top: 12px !important;
+}
+
+.peace-login-panel form.space-y-4 > :not([hidden]) ~ :not([hidden]) {
+  margin-top: 10px !important;
+}
+
+.peace-login-panel button[type="submit"] {
+  min-height: 43px !important;
+}
+
+/* =========================================================
+   7. DESKTOP — TARGET POSITION
+   Panel digeser ke kanan mengikuti desain referensi.
+========================================================= */
+
+@media (min-width: 1200px) {
+  .peace-login-panel {
+    left: clamp(0px, 8.5vw, 140px) !important;
+    top: -42px !important;
+    max-height: min(12cm, calc(100svh - 185px)) !important;
+  }
+}
+
+/* =========================================================
+   8. TABLET AND MOBILE
+========================================================= */
+
+@media (max-width: 1199px) {
+  .peace-login-panel {
+    left: 0 !important;
+  }
+}
+
+@media (max-width: 1023px) {
+  .peace-login-panel {
+    height: 12cm !important;
+    max-height: calc(100svh - 150px) !important;
+    top: -20px !important;
+    left: 0 !important;
+  }
+}

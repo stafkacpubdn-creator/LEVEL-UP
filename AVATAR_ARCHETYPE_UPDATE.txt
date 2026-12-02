@@ -1,0 +1,18 @@
+LEVEL UP — Pembaruan Avatar Arketipe
+
+Perubahan:
+- Menghapus pilihan avatar lama Atlas, Nova, Kai, dan Aura.
+- Menggunakan lima arketipe resmi: Explorer, Scholar, Communicator, Creator, Strategist.
+- Menampilkan aset foto dari public/assets/avatars (10 file male/female yang sudah ada di proyek).
+- Menambahkan pilihan presentasi karakter laki-laki/perempuan.
+- Preview peserta mengikuti arketipe dan presentasi yang dipilih.
+- Menyimpan nilai presentation bersama characterId pada profil demo.
+- Fitur outfit, alur akun, login, dan bagian lain AuthView dipertahankan.
+
+File utama yang berubah:
+src/features/auth/AuthView.tsx
+
+Catatan verifikasi:
+Build belum dapat dijalankan di lingkungan ini karena pemasangan dependensi npm tidak selesai dalam batas waktu yang tersedia.
+Di komputer proyek, jalankan:
+npm.cmd run build

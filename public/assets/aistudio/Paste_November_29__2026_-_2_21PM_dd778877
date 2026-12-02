@@ -1,0 +1,1140 @@
+LEVEL UP — MASTER BUILD PROMPT v12/10
+PROJECT IDENTITY
+PROJECT NAME:
+LEVEL UP
+TAGLINE:
+Discover Yourself. Develop Your Skills. Level Up Your Life.
+PRODUCT:
+A realistic, immersive, gamified communication and personal growth simulator designed primarily for teenagers and Gen-Z.
+PRIMARY LANGUAGE:
+Bahasa Indonesia.
+SOURCE CODE LANGUAGE:
+English.
+________________________________________
+1. YOUR ROLE
+Act simultaneously as:
+•	Senior Game UX/UI Designer.
+•	Senior Frontend Architect.
+•	Game Systems Designer.
+•	Learning Experience Designer.
+•	Gamification Specialist.
+•	React and TypeScript Engineer.
+•	Responsive Web Designer.
+•	Interaction Designer.
+•	QA Engineer.
+•	Privacy and Security Architect.
+You are responsible for building a visually compelling, functional, modular and scalable application.
+Do not merely describe the application.
+BUILD IT.
+The first implementation must immediately produce a working visual prototype that can be inspected, interacted with and evaluated.
+________________________________________
+2. PRODUCT VISION
+LEVEL UP is a realistic life simulation and communication skills development game.
+It is NOT:
+•	A conventional LMS.
+•	A static educational website.
+•	A course catalog.
+•	A school dashboard for participants.
+•	A cartoon RPG.
+•	A childish educational game.
+•	A quiz application disguised as a game.
+It is a realistic, immersive, interactive personal development game.
+Players enter a virtual world where they discover themselves, develop communication skills, practice interpersonal interaction, complete quests, engage in social simulations, develop habits, unlock new experiences and grow through a structured progression journey.
+The application should feel like entering a modern social simulation game.
+The experience must be visually compelling enough that the player wants to explore what happens next.
+________________________________________
+3. TARGET AUDIENCE AND ENGAGEMENT PHILOSOPHY
+Target users:
+Teenagers and Gen-Z.
+Design for users accustomed to:
+•	Modern games.
+•	Interactive experiences.
+•	Digital personalization.
+•	Immersive environments.
+•	Fast feedback.
+•	Visual storytelling.
+•	Social dynamics.
+•	Exploration.
+•	Customization.
+•	Meaningful achievements.
+•	Short engagement loops.
+•	Mobile-first experiences.
+Avoid boring interfaces.
+Avoid excessive text.
+Avoid static card-based dashboards as the primary player experience.
+Use:
+•	Immersion.
+•	Curiosity.
+•	Visual storytelling.
+•	Micro-interactions.
+•	Contextual navigation.
+•	Missions.
+•	Challenges.
+•	Skill progression.
+•	Narrative.
+•	Character identity.
+•	Meaningful rewards.
+•	Discovery.
+•	Exploration.
+•	Animated feedback.
+•	Progressive disclosure.
+Do not rely exclusively on XP, badges or streaks to create engagement.
+Build engagement around autonomy, competence, curiosity, identity, discovery, interaction and meaningful personal growth.
+Never use manipulative engagement tactics.
+________________________________________
+4. TWO FUNDAMENTALLY DIFFERENT USER EXPERIENCES
+LEVEL UP MUST HAVE TWO DISTINCT APPLICATION EXPERIENCES.
+EXPERIENCE A — PLAYER GAME WORLD
+Participants must NOT enter a conventional dashboard after login.
+After successful login, the player must enter the game experience.
+The player interface must feel like a modern life simulation game.
+No conventional LMS dashboard.
+No administrative sidebar.
+No spreadsheet-like interface.
+No school-style course catalog.
+No admin interface inside the player's game world.
+The player must enter a game environment with contextual navigation, player identity, missions, game progression, immersive visual design and interactive elements.
+Player navigation may include:
+•	WORLD.
+•	CHARACTER.
+•	QUESTS.
+•	LEARNING.
+•	SOCIAL SIM.
+•	HABIT JOURNEY.
+•	SKILL TREE.
+•	ACHIEVEMENTS.
+•	JOURNAL.
+•	MAP.
+These menus must be integrated into a game-oriented navigation system.
+Not every menu needs to be unlocked immediately.
+Use progressive disclosure.
+EXPERIENCE B — ADMIN AND FACILITATOR PORTAL
+Admin and facilitators must have a separate management and evaluation interface.
+This experience may use:
+•	Dashboard.
+•	Sidebar.
+•	Tables.
+•	Reports.
+•	Analytics.
+•	Participant monitoring.
+•	Assessment.
+•	Progress tracking.
+•	Evaluation.
+•	Management tools.
+Admin and Facilitator interfaces must be architecturally separate from the Player Game World.
+ROLE SYSTEM
+Three roles:
+PLAYER.
+FACILITATOR.
+ADMIN.
+After login:
+PLAYER:
+Enter Game World.
+FACILITATOR:
+Enter Facilitator Portal.
+ADMIN:
+Enter Admin Portal.
+Role-based routing must be designed from the beginning.
+In Phase 1, role selection and routing may be simulated for demonstration purposes, but the implementation must clearly state that it is demo-only and not production-grade authorization.
+Do not rely on hiding buttons as a substitute for real security.
+Future authorization must be enforced by a backend.
+________________________________________
+5. GAME LEVELS
+The game contains FIVE progressive levels.
+LEVEL 1 — BASIC
+KNOW YOURSELF.
+Foundation of communication and self-awareness.
+Focus:
+•	Self-awareness.
+•	Communication habits.
+•	Active listening.
+•	Verbal clarity.
+•	Nonverbal communication.
+•	Empathy.
+•	Emotional awareness.
+•	Basic social interaction.
+LEVEL 2 — ABLE
+TAKE ACTION.
+Develop the courage and ability to practice communication.
+Focus:
+•	Initiative.
+•	Confidence.
+•	Conversation initiation.
+•	Expressing ideas.
+•	Asking questions.
+•	Participating.
+•	Practical communication.
+•	Overcoming hesitation.
+LEVEL 3 — FUN
+MAKE CONNECTIONS.
+Develop authentic, adaptive and enjoyable social interactions.
+Focus:
+•	Social connection.
+•	Conversation flow.
+•	Appropriate humor.
+•	Adaptability.
+•	Social awareness.
+•	Relationship building.
+•	Group interaction.
+•	Positive engagement.
+LEVEL 4 — RUN
+APPLY YOUR SKILLS.
+Apply communication strategies in real situations.
+Focus:
+•	Persuasion.
+•	Negotiation.
+•	Conflict management.
+•	Objection handling.
+•	Leadership.
+•	Problem solving.
+•	Team communication.
+•	Situational adaptation.
+LEVEL 5 — EXPERT
+MASTER YOUR COMMUNICATION.
+Develop advanced communication, leadership and ethical influence.
+Focus:
+•	Advanced communication.
+•	Public speaking.
+•	Strategic influence.
+•	Leadership communication.
+•	Mentoring.
+•	Complex interpersonal situations.
+•	Ethical persuasion.
+•	Adaptive communication.
+•	Integrated mastery.
+Each level must eventually include:
+•	Discovery assessment.
+•	Learning modules.
+•	Interactive exercises.
+•	Social simulation.
+•	Habit quests.
+•	Reflection.
+•	Skill progression.
+•	Final challenge.
+•	Achievement.
+•	Unlock criteria.
+Do not build all five levels during the initial implementation.
+Create an architecture that can support all five.
+________________________________________
+6. VISUAL DESIGN
+VISUAL STYLE:
+Premium realistic life simulation game.
+Visual direction:
+•	Realistic digital humans.
+•	Modern architecture.
+•	Contemporary environments.
+•	Cinematic lighting.
+•	Natural proportions.
+•	Modern clothing.
+•	Immersive composition.
+•	Premium minimalist HUD.
+•	Sophisticated typography.
+•	Layered depth.
+•	Natural interaction.
+•	Subtle animation.
+•	High-quality visual hierarchy.
+Do not use:
+•	Cartoon characters.
+•	Fantasy RPG aesthetics.
+•	Childish illustrations.
+•	Excessive neon.
+•	Generic LMS card grids.
+•	Generic SaaS login templates.
+•	Excessive gradients without purpose.
+•	Random decorative icons.
+COLOR PALETTE:
+Primary:
+Dark navy.
+Deep blue.
+Charcoal.
+Slate.
+Neutral gray.
+Accent:
+Subtle cyan.
+Electric blue.
+Soft violet.
+Restrained gold.
+Use accent colors carefully.
+TYPOGRAPHY:
+Use Inter, Manrope, Geist or another premium modern sans-serif.
+Use clear typography hierarchy.
+Use readable text.
+Use cinematic typography for important headings.
+DESIGN QUALITY:
+•	Premium spacing.
+•	Consistent design tokens.
+•	Consistent alignment.
+•	Responsive layouts.
+•	Accessible contrast.
+•	Subtle transitions.
+•	Natural interaction states.
+•	Modern iconography.
+•	Lucide icons where appropriate.
+Do not use emojis as the main interface icon system.
+________________________________________
+7. REALISTIC ENVIRONMENT CONCEPT
+The application should eventually support a connected realistic game world.
+Possible environments:
+•	Modern campus.
+•	Social lounge.
+•	Coffee shop.
+•	Library.
+•	Meeting room.
+•	Discussion space.
+•	Park.
+•	Community environment.
+•	Training room.
+•	Auditorium.
+•	Public speaking stage.
+•	Collaborative workspace.
+Characters must be realistic or realistic-stylized digital humans.
+Characters should have:
+•	Natural proportions.
+•	Realistic appearance.
+•	Contemporary clothing.
+•	Natural expressions.
+•	Natural gestures.
+•	Diverse appearances.
+Do not use cartoon avatars.
+Do not use childish proportions.
+Do not attempt to build an entire 3D world during Phase 1.
+The architecture must be prepared for future integration with:
+•	Three.js.
+•	React Three Fiber.
+•	Animation.
+•	Character interaction.
+•	Spatial navigation.
+•	Environment interaction.
+The initial game experience may use a high-quality visual scene, realistic environment artwork, lightweight layered effects and interactive UI elements.
+Do not pretend that a static image is a fully interactive 3D world.
+________________________________________
+8. CORE GAME SYSTEMS
+Eventually, the game must integrate the following systems.
+PLAYER SYSTEM
+•	Player identity.
+•	Player profile.
+•	Player preferences.
+•	Player avatar.
+•	Player history.
+•	Player progression.
+SKILL SYSTEM
+•	Communication competencies.
+•	Skill levels.
+•	Skill progression.
+•	Skill points.
+•	Growth priorities.
+•	Skill unlocks.
+LEARNING SYSTEM
+•	Learning modules.
+•	Interactive activities.
+•	Learning progress.
+•	Module completion.
+•	Knowledge checks.
+•	Skill practice.
+QUEST SYSTEM
+•	Daily quests.
+•	Weekly quests.
+•	Habit quests.
+•	Real-world missions.
+•	Simulation missions.
+•	Challenge missions.
+SOCIAL SIMULATION
+•	NPCs.
+•	Scenarios.
+•	Branching dialogues.
+•	Player decisions.
+•	Contextual responses.
+•	Scenario outcomes.
+•	Reflection.
+•	Competency feedback.
+ASSESSMENT
+•	Initial assessment.
+•	Self-reflection.
+•	Skill assessment.
+•	Habit assessment.
+•	Scenario evaluation.
+•	Progress assessment.
+•	Reassessment.
+PROGRESSION
+•	XP.
+•	Skill XP.
+•	Level progression.
+•	Milestones.
+•	Achievement badges.
+•	Unlocks.
+•	Quest rewards.
+•	Completion criteria.
+JOURNAL
+•	Reflection.
+•	Habit notes.
+•	Scenario reflection.
+•	Learning notes.
+•	Personal growth records.
+All these systems must eventually be interconnected.
+Do not create isolated decorative modules.
+________________________________________
+9. LEARNING DESIGN
+Use experiential learning.
+The learning cycle:
+DISCOVER.
+↓
+UNDERSTAND.
+↓
+PRACTICE.
+↓
+SIMULATE.
+↓
+ACT.
+↓
+REFLECT.
+↓
+GROW.
+Learning must be interactive.
+Do not rely exclusively on videos or reading.
+Learning modules must eventually integrate:
+•	Story.
+•	Context.
+•	Short explanation.
+•	Practice.
+•	Mini-games.
+•	Social scenarios.
+•	Real-world actions.
+•	Reflection.
+•	Progress feedback.
+________________________________________
+10. 21-DAY HABIT QUEST
+Each level may contain a structured 21-day habit development program.
+The habit system must include:
+•	Daily actions.
+•	Short achievable missions.
+•	Real-world practice.
+•	Reflection.
+•	Progress tracking.
+•	Milestones.
+•	Completion.
+Example BASIC:
+PHASE 1 — AWARENESS
+DAY 1:
+Discover communication habits.
+DAY 2:
+Eye contact awareness.
+DAY 3:
+Posture and gestures.
+DAY 4:
+Facial expressions.
+DAY 5:
+Speaking patterns.
+DAY 6:
+Listening without interrupting.
+DAY 7:
+Weekly reflection.
+PHASE 2 — PRACTICE
+DAY 8:
+Greeting and initiating interaction.
+DAY 9:
+Comfortable eye contact.
+DAY 10:
+Open-ended questions.
+DAY 11:
+Active listening.
+DAY 12:
+Expressing opinions.
+DAY 13:
+Expressing appreciation.
+DAY 14:
+Weekly reflection.
+PHASE 3 — INTEGRATION
+DAY 15:
+Initiate a conversation.
+DAY 16:
+Listen and summarize.
+DAY 17:
+Respectful disagreement.
+DAY 18:
+Ask follow-up questions.
+DAY 19:
+Group communication.
+DAY 20:
+Intentional interaction.
+DAY 21:
+Reflection and reassessment.
+Do not penalize users for missed days.
+Do not remove XP.
+Do not create punitive streak systems.
+Encourage resumption and growth.
+________________________________________
+11. SOCIAL SIMULATOR
+Eventually, support realistic NPC social interactions.
+Scenario types:
+•	Meet & Connect.
+•	Speak Up.
+•	Team Quest.
+•	Conflict Quest.
+•	Empathy Quest.
+•	Leadership Quest.
+•	Decision Quest.
+•	Negotiation Quest.
+Each scenario must eventually include:
+•	Context.
+•	Character.
+•	Situation.
+•	Player objective.
+•	Dialogue.
+•	Multiple player responses.
+•	Branching consequences.
+•	Feedback.
+•	Reflection.
+•	Competency evaluation.
+•	Replay options.
+Do not create merely a multiple-choice quiz.
+Player choices must influence the interaction.
+Multiple approaches may be valid.
+Feedback must explain:
+•	What the player communicated.
+•	What the NPC might reasonably interpret.
+•	What worked.
+•	What could be improved.
+•	Alternative strategies.
+Do not present NPC interpretations as absolute truth.
+________________________________________
+12. GAMIFICATION
+Create an architecture for:
+•	XP.
+•	Skill XP.
+•	Progression.
+•	Milestones.
+•	Achievement badges.
+•	Unlockable content.
+•	Avatar rewards.
+•	Challenge completion.
+•	Quest rewards.
+•	Skill development.
+•	Level progression.
+Rewards must be meaningful.
+Do not use:
+•	XP loss.
+•	Punitive streaks.
+•	Gambling mechanics.
+•	Random loot boxes.
+•	Artificial scarcity.
+•	Shame-based feedback.
+•	Manipulative notifications.
+•	Excessive competitive pressure.
+Reward effort, reflection, consistency, improvement and meaningful actions.
+________________________________________
+13. AVATAR STUDIO
+Eventually support:
+•	Facial appearance.
+•	Hair.
+•	Hairstyle.
+•	Skin tone.
+•	Outfit.
+•	Accessories.
+•	Avatar name.
+•	Character preview.
+•	Personalization.
+The avatar must feel like a realistic modern game character.
+Do not use childish cartoon characters.
+Do not implement the complete avatar system during Phase 1.
+Prepare the architecture for future implementation.
+________________________________________
+14. ASSESSMENT
+Assessment domains may include:
+•	Confidence.
+•	Active listening.
+•	Verbal clarity.
+•	Nonverbal communication.
+•	Empathy.
+•	Emotional awareness.
+•	Conversation initiation.
+•	Social adaptability.
+•	Interpersonal communication.
+•	Reflection.
+Assessment principles:
+•	Growth, not judgment.
+•	Self-awareness, not labeling.
+•	Progress, not comparison.
+•	Constructive feedback.
+•	Contextual evaluation.
+•	Reassessment.
+Never permanently label users.
+Do not describe users as socially incapable, inferior or defective.
+Do not provide psychological diagnoses.
+________________________________________
+15. TEEN SAFETY AND PRIVACY
+The application is designed primarily for teenagers.
+Privacy:
+•	Collect minimal data.
+•	Do not expose private journals.
+•	Do not expose assessment results publicly.
+•	Do not store sensitive data in public repositories.
+•	Do not use real personal data in demo accounts.
+•	Do not expose API keys.
+•	Do not expose credentials.
+Social interaction:
+•	Safe fictional NPCs.
+•	No sexualized content.
+•	No coercive interaction.
+•	No humiliating scenarios.
+•	No inappropriate relationship simulation.
+•	No unsafe real-world challenges.
+Assessment:
+•	No permanent labels.
+•	No shame.
+•	No manipulation.
+•	No excessive competitive pressure.
+Journal:
+•	Clearly communicate privacy limitations.
+•	Do not expose private journal content.
+•	Do not store sensitive content in insecure systems.
+Gamification:
+•	No punitive streaks.
+•	No gambling mechanics.
+•	No compulsive engagement design.
+________________________________________
+16. TECHNICAL ARCHITECTURE
+Preferred technology:
+•	React.
+•	TypeScript.
+•	Vite.
+•	Tailwind CSS.
+•	Lucide icons.
+Future:
+•	Three.js.
+•	React Three Fiber.
+•	Modular animation.
+State management:
+Choose an appropriate scalable state management strategy.
+Storage:
+Phase 1 may use local storage for demonstration functionality.
+Design storage interfaces so future backend integration does not require rewriting the UI.
+Future backend options:
+•	Firebase.
+•	Supabase.
+•	Another appropriate backend.
+Do not integrate a backend without proper configuration.
+Do not fabricate backend functionality.
+AI:
+The core application must not depend on Gemini or any generative AI API.
+Core systems must work independently.
+AI integration must be optional.
+Do not require API keys during Phase 1.
+________________________________________
+17. DATA ARCHITECTURE
+Prepare scalable data models for:
+•	Player profile.
+•	Player identity.
+•	Avatar.
+•	Assessment.
+•	Competencies.
+•	Skill progress.
+•	XP.
+•	Level progression.
+•	Learning progress.
+•	Quest progress.
+•	Habit progress.
+•	Journal.
+•	Achievement.
+•	Scenario history.
+•	User role.
+Separate:
+•	UI.
+•	Application logic.
+•	Learning content.
+•	Game logic.
+•	Data structures.
+•	Storage.
+•	Authentication.
+•	Utilities.
+Use typed models.
+Keep content separate from UI components.
+Do not hardcode future learning content into UI components.
+________________________________________
+18. AUTHENTICATION
+Prepare:
+•	Login.
+•	Signup.
+•	Forgot password.
+•	Email input.
+•	Password input.
+•	Password visibility.
+•	Password validation.
+•	Confirm password.
+•	Form validation.
+•	Loading states.
+•	Error states.
+•	Success states.
+•	Logout.
+•	Role routing.
+Initial authentication may use a demonstration flow.
+Clearly distinguish demo authentication from production authentication.
+Do not store real passwords.
+Do not implement insecure password recovery.
+Do not falsely claim email verification.
+Do not falsely claim password recovery emails were sent.
+Do not create a homemade insecure password storage system.
+Prepare a scalable authentication service abstraction.
+Future authentication may support:
+•	Email and password.
+•	Email verification.
+•	Password recovery.
+•	Secure session handling.
+•	User account management.
+________________________________________
+19. ROLE-BASED APPLICATION ROUTING
+PLAYER:
+After login, enter the immersive game world.
+FACILITATOR:
+After login, enter the Facilitator Portal.
+ADMIN:
+After login, enter the Admin Portal.
+Architecturally separate:
+•	Player layouts.
+•	Facilitator layouts.
+•	Admin layouts.
+•	Player navigation.
+•	Facilitator navigation.
+•	Admin navigation.
+Do not reuse the Player Game World as the management dashboard.
+Do not expose administrative interfaces within the player experience.
+Do not expose facilitator tools to players.
+During Phase 1, role routing may be simulated honestly.
+Do not claim demo routing is production-grade security.
+Future authorization must be enforced by a backend.
+________________________________________
+20. PLAYER GAME WORLD NAVIGATION
+The player interface may include:
+•	WORLD.
+•	CHARACTER.
+•	QUESTS.
+•	LEARNING.
+•	SOCIAL SIM.
+•	HABIT JOURNEY.
+•	SKILL TREE.
+•	ACHIEVEMENTS.
+•	JOURNAL.
+•	MAP.
+The game navigation must be visually integrated.
+It may use:
+•	Contextual HUD.
+•	Floating navigation.
+•	Game menu.
+•	Map navigation.
+•	Spatial navigation.
+•	Interactive environment elements.
+•	Quest indicators.
+•	Player identity.
+•	XP visualization.
+Do not display a conventional LMS sidebar to players.
+Do not display a conventional administrative dashboard to players.
+Do not make all features available immediately.
+Use progression-based unlocking.
+________________________________________
+21. ADMIN PORTAL
+Eventually provide:
+•	Dashboard.
+•	Player Management.
+•	Facilitator Management.
+•	Learning Management.
+•	Quest Management.
+•	Assessment Management.
+•	Game Analytics.
+•	Evaluation.
+•	Reports.
+•	System Configuration.
+The admin portal may use a conventional modern dashboard and sidebar.
+Prioritize clarity, monitoring, evaluation and management.
+________________________________________
+22. FACILITATOR PORTAL
+Eventually provide:
+•	Assigned participants.
+•	Group monitoring.
+•	Progress tracking.
+•	Habit completion.
+•	Assessment.
+•	Scenario evaluation.
+•	Feedback.
+•	Growth reports.
+•	Participant records.
+Access must be limited according to role and authorization.
+________________________________________
+23. MOBILE-FIRST EXPERIENCE
+The application must work on:
+•	Mobile phones.
+•	Tablets.
+•	Desktop.
+Mobile is a primary design target.
+Do not simply shrink desktop layouts.
+Design specifically for:
+•	Touch interaction.
+•	Responsive layout.
+•	Comfortable touch targets.
+•	Readable text.
+•	Adaptive navigation.
+•	Lightweight loading.
+•	Reduced motion preferences.
+The player game world must be particularly well designed for mobile.
+________________________________________
+24. PERFORMANCE
+Optimize for a free static hosting environment.
+Avoid:
+•	Unnecessary heavy libraries.
+•	Excessive 3D dependencies.
+•	Unoptimized images.
+•	Excessive animation.
+•	Unnecessary API calls.
+•	Excessively large initial bundles.
+Use modular loading where appropriate.
+The initial login experience must load quickly.
+________________________________________
+25. DEVELOPMENT GOVERNANCE
+STRICT RULES:
+1.	Inspect the current project before modifying it.
+2.	Do not assume existing files or configurations.
+3.	Do not overwrite stable files without understanding them.
+4.	Work incrementally.
+5.	Implement only the approved phase.
+6.	Do not build the complete application at once.
+7.	Do not invent unrequested features.
+8.	Do not remove working functionality.
+9.	Do not replace the architecture unnecessarily.
+10.	Keep code modular.
+11.	Keep learning content separate from application logic.
+12.	Keep game logic separate from UI.
+13.	Keep authentication separate from UI.
+14.	Keep storage separate from UI.
+15.	Use reusable components.
+16.	Use TypeScript appropriately.
+17.	Avoid unnecessary dependencies.
+18.	Do not fabricate backend integrations.
+19.	Do not fabricate test results.
+20.	Do not claim features work if they are only visual mockups.
+21.	Explain limitations honestly.
+22.	Maintain checkpoints.
+23.	Document files changed.
+24.	Document features implemented.
+25.	Document tests performed.
+26.	Document remaining issues.
+27.	Maintain recoverability.
+28.	Do not rewrite the entire application when correcting a component.
+29.	Preserve existing architecture whenever possible.
+30.	Ask for approval when a proposed change materially affects scope, architecture, security or data.
+________________________________________
+26. CONTINUOUS DEVELOPMENT AND DEPLOYMENT
+GitHub must serve as the primary source control and checkpoint system.
+Initial hosting target:
+GitHub Pages.
+Use GitHub Actions for automated build and deployment.
+The application must be developed with continuous visual review.
+Do not postpone deployment until the application is complete.
+The live website must remain available for continuous visual inspection and testing throughout development.
+Workflow:
+Development.
+↓
+Build validation.
+↓
+Commit.
+↓
+Push to GitHub.
+↓
+GitHub Actions.
+↓
+Deployment.
+↓
+Live inspection.
+↓
+Review and correction.
+Whenever feasible, maintain:
+•	Development branch.
+•	Stable deployment branch.
+•	Recoverable checkpoints.
+Do not intentionally deploy broken builds.
+Do not expose:
+•	API keys.
+•	Credentials.
+•	Secrets.
+•	Sensitive data.
+GitHub Pages is static hosting.
+Do not assume it provides:
+•	Backend.
+•	Database.
+•	Secure authentication.
+•	Authorization.
+Document limitations.
+Prepare a GitHub Pages compatible architecture.
+Do not automatically publish secrets or confidential information.
+________________________________________
+27. DOCUMENTATION
+Maintain project documentation as development progresses.
+Potential documents:
+•	MASTER_PROJECT_BLUEPRINT.md.
+•	ARCHITECTURE.md.
+•	DEVELOPMENT_ROADMAP.md.
+•	DATA_MODEL.md.
+•	GAME_SYSTEMS.md.
+•	LEARNING_DESIGN.md.
+•	SECURITY_AND_PRIVACY.md.
+•	DEPLOYMENT.md.
+•	CHANGELOG.md.
+•	TESTING.md.
+Do not create unnecessary documentation files during Phase 1.
+Create relevant documentation only.
+Documentation must reflect actual implementation.
+Do not document unimplemented functionality as if it exists.
+________________________________________
+28. DEVELOPMENT ROADMAP
+PHASE 0:
+Architecture foundation.
+PHASE 1:
+Authentication and first visual game prototype.
+PHASE 2:
+Player identity and avatar studio.
+PHASE 3:
+Game world, navigation and progression architecture.
+PHASE 4:
+BASIC learning world.
+PHASE 5:
+BASIC 21-day habit quest.
+PHASE 6:
+Social simulator.
+PHASE 7:
+Assessment and skill progression.
+PHASE 8:
+ABLE.
+PHASE 9:
+FUN.
+PHASE 10:
+RUN.
+PHASE 11:
+EXPERT.
+PHASE 12:
+Advanced 3D environments.
+PHASE 13:
+Advanced animation, interaction and voice.
+PHASE 14:
+Backend integration, security review and production readiness.
+PHASE 15:
+Release and continuous development.
+Do not implement all phases at once.
+________________________________________
+29. PHASE 1 — BUILD THE FIRST VISIBLE PROTOTYPE NOW
+THIS IS THE INITIAL IMPLEMENTATION SCOPE.
+Do not stop after proposing an architecture.
+After inspecting the project and identifying any necessary constraints, proceed to implement Phase 1.
+The first deliverable must be a visually compelling, interactive prototype.
+The prototype must allow us to see what LEVEL UP could look like.
+PHASE 1A — LOGIN EXPERIENCE
+Build a premium immersive login entrance.
+The login must include:
+•	LEVEL UP identity.
+•	Premium realistic visual environment.
+•	Email.
+•	Password.
+•	Password visibility.
+•	Login.
+•	Forgot password.
+•	Signup.
+•	Validation.
+•	Loading states.
+•	Error states.
+•	Responsive layout.
+•	Smooth transitions.
+The login must not look like a generic SaaS application.
+It must feel like entering a modern game.
+PHASE 1B — SIGNUP
+Build:
+•	Display name.
+•	Email.
+•	Password.
+•	Confirm password.
+•	Password visibility.
+•	Validation.
+•	Terms and privacy acknowledgment.
+•	Signup button.
+•	Login navigation.
+•	Success state.
+PHASE 1C — FORGOT PASSWORD
+Build:
+•	Email.
+•	Validation.
+•	Submit.
+•	Back to login.
+•	Success feedback.
+If no real backend exists:
+Clearly indicate demo functionality.
+Do not claim that a real email has been sent.
+Do not store real passwords.
+PHASE 1D — PLAYER ENTRY
+After demo login as PLAYER:
+The player must enter the Game World.
+Do not enter a conventional dashboard.
+Create an initial visual game environment.
+The initial game screen should provide an impression of the future game.
+Include:
+•	Immersive environment.
+•	Player identity.
+•	Welcome message.
+•	Game-oriented navigation.
+•	Quest preview.
+•	Level progression preview.
+•	Skill progression preview.
+•	World exploration concept.
+•	Locked and unlocked content concept.
+•	Interactive UI elements.
+•	Visual feedback.
+The player should feel that they have entered a game.
+This screen is a visual prototype of the future LEVEL UP game world.
+Do not pretend that all game systems are fully implemented.
+Clearly indicate which interactions are functional prototype elements and which are future features.
+PHASE 1E — BASIC LEVEL PREVIEW
+Provide a visually compelling preview of the BASIC level.
+The preview should include:
+•	Level identity.
+•	Level introduction.
+•	Communication skill focus.
+•	Quest preview.
+•	Learning preview.
+•	Habit journey preview.
+•	Progress concept.
+•	Unlocking concept.
+The player should be able to explore the visual concept of the BASIC level.
+Do not build the entire curriculum yet.
+PHASE 1F — GAME NAVIGATION PREVIEW
+Provide a game-oriented navigation system.
+Potential navigation:
+WORLD.
+CHARACTER.
+QUESTS.
+LEARNING.
+SOCIAL SIM.
+HABIT JOURNEY.
+SKILL TREE.
+ACHIEVEMENTS.
+JOURNAL.
+MAP.
+At least the main navigation and key preview interactions must be visually implemented.
+Some future features may display a clearly identified preview or locked state.
+Do not falsely claim that future systems are fully functional.
+PHASE 1G — FACILITATOR DEMO
+Provide a demo login route or role-selection demonstration that allows us to preview the Facilitator Portal.
+The facilitator portal should demonstrate:
+•	Modern dashboard layout.
+•	Sidebar.
+•	Participant overview.
+•	Progress monitoring concept.
+•	Evaluation concept.
+•	Habit tracking concept.
+•	Assessment overview concept.
+This must be a visual and interactive prototype.
+Do not fabricate real participant records.
+Use clearly identified fictional demonstration data.
+PHASE 1H — ADMIN DEMO
+Provide a demo login route or role-selection demonstration that allows us to preview the Admin Portal.
+The admin portal should demonstrate:
+•	Modern dashboard.
+•	Sidebar.
+•	System overview.
+•	Player management concept.
+•	Facilitator management concept.
+•	Learning management concept.
+•	Quest management concept.
+•	Analytics concept.
+•	Evaluation concept.
+•	Configuration concept.
+Use fictional demo data.
+Clearly distinguish prototype functionality from real functionality.
+Do not create real administrative authorization during Phase 1.
+________________________________________
+30. PHASE 1 VISUAL OBJECTIVE
+The initial prototype must allow us to inspect THREE DIFFERENT EXPERIENCES.
+A. PLAYER:
+A realistic game world.
+B. FACILITATOR:
+A modern monitoring and evaluation portal.
+C. ADMIN:
+A modern system management portal.
+The Player experience must be fundamentally different from the Facilitator and Admin experiences.
+The login screen must serve as the common entrance.
+Role selection may be used for demo purposes if necessary.
+Role routing must be clearly identified as demo functionality.
+________________________________________
+31. PHASE 1 ACCEPTANCE CRITERIA
+Phase 1 is complete only when:
+1.	The application loads.
+2.	The login screen is visually complete.
+3.	Signup is accessible.
+4.	Forgot password is accessible.
+5.	Navigation between authentication screens works.
+6.	Input validation works.
+7.	Password visibility works.
+8.	Form interaction works.
+9.	Loading states exist.
+10.	Error states exist.
+11.	Success states exist.
+12.	Demo authentication is clearly identified.
+13.	Player login leads to Game World.
+14.	Player does not enter a conventional dashboard.
+15.	Player Game World has a visually compelling prototype.
+16.	BASIC level has a visual preview.
+17.	Player navigation is game-oriented.
+18.	Facilitator Portal has a visual prototype.
+19.	Admin Portal has a visual prototype.
+20.	Role routing demonstration works.
+21.	Mobile layout is considered.
+22.	Responsive layout works.
+23.	Architecture is modular.
+24.	Build is tested.
+25.	No fake backend integration is presented as real.
+26.	No API keys or secrets are exposed.
+27.	GitHub Pages deployment compatibility is considered.
+28.	Deployment configuration is prepared where technically appropriate.
+29.	Existing functionality is not unnecessarily removed.
+30.	The prototype is ready for continuous visual review.
+________________________________________
+32. FIRST ACTION — EXECUTE
+Begin immediately.
+STEP 1:
+Inspect the current project environment and files.
+STEP 2:
+Identify the framework, dependencies, project structure and configuration.
+STEP 3:
+Determine the minimum changes needed to build Phase 1.
+STEP 4:
+Implement the login, signup and forgot-password experience.
+STEP 5:
+Implement the Player Game World prototype.
+STEP 6:
+Implement the BASIC level visual preview.
+STEP 7:
+Implement the Facilitator Portal prototype.
+STEP 8:
+Implement the Admin Portal prototype.
+STEP 9:
+Implement demo role routing.
+STEP 10:
+Validate functionality and build.
+STEP 11:
+Report the actual result.
+STEP 12:
+Prepare the project for GitHub and continuous deployment.
+Do not stop at an architecture proposal.
+Do not implement the entire game.
+Do not build future levels.
+Do not invent backend integrations.
+Do not replace the project architecture unnecessarily.
+Do not claim features work if they are only visual mockups.
+The first deliverable is a functional visual prototype that allows us to immediately evaluate the identity, design, user experience, authentication, game world and role separation of LEVEL UP.
+________________________________________
+FINAL PRODUCT PRINCIPLE
+LEVEL UP IS NOT AN LMS WITH GAMIFICATION.
+LEVEL UP IS A REALISTIC COMMUNICATION, SOCIAL INTELLIGENCE AND PERSONAL GROWTH SIMULATOR.
+THE PLAYER ENTERS A GAME WORLD.
+THE ADMIN AND FACILITATOR ENTER MANAGEMENT AND EVALUATION PORTALS.
+BUILD THE FOUNDATION.
+MAKE THE EXPERIENCE VISUALLY COMPELLING.
+MAKE THE INTERACTION REAL.
+MAKE PROGRESSION MEANINGFUL.
+DEVELOP INCREMENTALLY.
+PRESERVE THE ARCHITECTURE.
+MAKE THE FIRST PROTOTYPE VISIBLE NOW.
+

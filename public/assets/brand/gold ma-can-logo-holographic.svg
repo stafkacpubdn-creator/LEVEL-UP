@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="440" viewBox="0 0 1600 440" xmlns:c2pa="http://c2pa.org/manifest">
+  <title>MA·CAN — Holographic Black Gold</title>
+  <desc>Polished gold MA monogram with black depth, black wordmark with gold rim light and holographic sheen, soft golden light rays, transparent background.</desc>
+  <defs>
+    <!-- Liquid gold with faint holographic tints (animated) -->
+    <linearGradient id="gold" gradientUnits="userSpaceOnUse" x1="42" y1="76" x2="694" y2="342">
+      <stop offset="0"    stop-color="#FFF0B8"/>
+      <stop offset="0.18" stop-color="#F5C542"/>
+      <stop offset="0.36" stop-color="#B8801A"/>
+      <stop offset="0.5"  stop-color="#FFE08A"/>
+      <stop offset="0.62" stop-color="#D6A528"/>
+      <stop offset="0.74" stop-color="#9FE0D0"/>
+      <stop offset="0.86" stop-color="#F5C542"/>
+      <stop offset="1"    stop-color="#8A5E10"/>
+      <animateTransform attributeName="gradientTransform" type="translate"
+        values="-120 0; 120 0; -120 0" dur="9s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <!-- Black with gold-violet sheen for the wordmark -->
+    <linearGradient id="black" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1600" y2="440">
+      <stop offset="0"    stop-color="#0A0A0D"/>
+      <stop offset="0.2"  stop-color="#16161C"/>
+      <stop offset="0.3"  stop-color="#6A4F1A"/>
+      <stop offset="0.38" stop-color="#3C2F66"/>
+      <stop offset="0.46" stop-color="#0D0D11"/>
+      <stop offset="0.62" stop-color="#0A0A0D"/>
+      <stop offset="0.72" stop-color="#8A6A22"/>
+      <stop offset="0.8"  stop-color="#1F5E58"/>
+      <stop offset="0.9"  stop-color="#121217"/>
+      <stop offset="1"    stop-color="#0A0A0D"/>
+      <animateTransform attributeName="gradientTransform" type="translate"
+        values="-450 0; 450 0; -450 0" dur="9s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <!-- Gold rim stroke for the wordmark -->
+    <linearGradient id="rim" gradientUnits="userSpaceOnUse" x1="800" y1="60" x2="1500" y2="200">
+      <stop offset="0"   stop-color="#FFE08A"/>
+      <stop offset="0.5" stop-color="#C58E1E"/>
+      <stop offset="1"   stop-color="#FFF0B8"/>
+    </linearGradient>
+
+    <linearGradient id="goldSoft" gradientUnits="userSpaceOnUse" x1="800" y1="0" x2="1500" y2="0">
+      <stop offset="0"   stop-color="#1A1408"/>
+      <stop offset="0.5" stop-color="#3A2A0C"/>
+      <stop offset="1"   stop-color="#1A1408"/>
+    </linearGradient>
+
+    <!-- Golden rays -->
+    <linearGradient id="ray" gradientUnits="objectBoundingBox" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#FFD66B" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#FFD66B" stop-opacity="0"/>
+    </linearGradient>
+
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0"    stop-color="#FFF6D6" stop-opacity="0.9"/>
+      <stop offset="0.4"  stop-color="#FFD66B" stop-opacity="0.4"/>
+      <stop offset="1"    stop-color="#F5C542" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Moving glint -->
+    <linearGradient id="glint" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="260" y2="-120">
+      <stop offset="0"   stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#fff" stop-opacity="0.85"/>
+      <stop offset="1"   stop-color="#fff" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate"
+        values="-400 300; 1800 300" dur="5s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <filter id="foil" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="9" result="n"/>
+      <feColorMatrix in="n" type="matrix"
+        values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.26 -0.06" result="grain"/>
+      <feComposite in="grain" in2="SourceGraphic" operator="in" result="grainIn"/>
+      <feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="grainIn"/></feMerge>
+    </filter>
+
+    <!-- Gold glow + black shadow depth -->
+    <filter id="goldGlow" x="-25%" y="-25%" width="150%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="8" result="b"/>
+      <feFlood flood-color="#F5C542" flood-opacity="0.5"/>
+      <feComposite in2="b" operator="in" result="g"/>
+      <feOffset in="SourceAlpha" dx="5" dy="7" result="o"/>
+      <feGaussianBlur in="o" stdDeviation="3" result="ob"/>
+      <feFlood flood-color="#000" flood-opacity="0.55"/>
+      <feComposite in2="ob" operator="in" result="s"/>
+      <feMerge><feMergeNode in="g"/><feMergeNode in="s"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <filter id="soften" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5"/>
+    </filter>
+
+    <g id="symbolShapes">
+      <path d="M42 342 L190 76 L338 342 L270 342 L190 198 L110 342 Z"/>
+      <path d="M220 342 L368 76 L516 342 L448 342 L368 198 L288 342 Z"/>
+      <path d="M398 342 L546 76 L694 342 L626 342 L546 198 L466 342 Z"/>
+    </g>
+    <clipPath id="symbolClip"><use href="#symbolShapes"/></clipPath>
+    <clipPath id="textClip">
+      <text x="800" y="192" font-size="142" font-weight="800" letter-spacing="2"
+            font-family="Montserrat, Arial, Helvetica, sans-serif">MA·CAN</text>
+    </clipPath>
+  </defs>
+
+  <!-- Golden light rays behind the symbol -->
+  <g filter="url(#soften)">
+    <polygon points="368,230 330,-20 356,-20" fill="url(#ray)"/>
+    <polygon points="368,230 372,-20 398,-20" fill="url(#ray)"/>
+    <polygon points="368,230 250,-10 290,-20" fill="url(#ray)"/>
+    <polygon points="368,230 450,-10 490,-20" fill="url(#ray)"/>
+    <polygon points="368,230 120,30 150,5" fill="url(#ray)"/>
+    <polygon points="368,230 600,30 630,5" fill="url(#ray)"/>
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="6s" repeatCount="indefinite"/>
+  </g>
+  <circle cx="368" cy="150" r="110" fill="url(#sun)" opacity="0.5">
+    <animate attributeName="opacity" values="0.35;0.65;0.35" dur="6s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Symbol: gold with black depth -->
+  <g filter="url(#goldGlow)">
+    <g fill="url(#gold)" filter="url(#foil)"><use href="#symbolShapes"/></g>
+  </g>
+  <g fill="none" stroke="#0A0A0D" stroke-opacity="0.55" stroke-width="2" stroke-linejoin="round" transform="translate(2 2)">
+    <use href="#symbolShapes"/>
+  </g>
+  <g fill="none" stroke="#FFF6D6" stroke-opacity="0.7" stroke-width="1.5" stroke-linejoin="round">
+    <use href="#symbolShapes"/>
+  </g>
+  <g clip-path="url(#symbolClip)">
+    <rect x="0" y="0" width="760" height="440" fill="url(#glint)"/>
+  </g>
+
+  <!-- Divider -->
+  <rect x="744" y="64" width="3" height="302" fill="url(#gold)"/>
+
+  <!-- Wordmark: black with gold rim -->
+  <g font-family="Montserrat, Arial, Helvetica, sans-serif">
+    <g filter="url(#goldGlow)">
+      <text x="800" y="192" font-size="142" font-weight="800" letter-spacing="2"
+            fill="url(#black)" stroke="url(#rim)" stroke-width="2.5" stroke-linejoin="round"
+            filter="url(#foil)">MA·CAN</text>
+    </g>
+    <g clip-path="url(#textClip)">
+      <rect x="780" y="40" width="780" height="180" fill="url(#glint)"/>
+    </g>
+    <text x="804" y="270" font-size="42" font-weight="500" letter-spacing="0.2" fill="url(#goldSoft)">Millah Abraham Communicators</text>
+    <text x="804" y="330" font-size="42" font-weight="500" letter-spacing="0.2" fill="url(#goldSoft)">Academy Network</text>
+  </g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTozNjk4NTAzMy1mMTAwLTQxZWQtODEyYS1lMGM1YTYzZGYwZjcAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaPpludZzxy1u4pV/Gf7MbWMAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo1MzA3MmFhOS0zZjdjLTQyOTAtODAyMi0yMDhhNmZjOWFiMDFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoz/iofufo1JymfYL55zh6NAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg/BwI+fY3XLlvr0vog8Fcd2pcnCD18YGctt8yD3LvfWWkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaKY0i0DH4OaQcnHO4aAPgUUAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIFRoSyBnTe1O7oOItjggd0CoGIVlP/K5oc5Axhub0QbOZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GR0iZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjM2OTg1MDMzLWYxMDAtNDFlZC04MTJhLWUwYzVhNjNkZjBmNy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjY5YjAyNzgzLTM3MzAtNDZjMy05OTY4LTJmNjc4NWRlYmIxNXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCD8HAj59jdcuW+vS+iDwVx3alycIPXxgZy23zIPcu99ZaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggXtryB1nk1I5QOaByS+nKalULzak2qFm49uBMr4z370CiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggsFYdHSIjzecBZrMTWoeoMk5YKsm4elBhgrFdyN/05ap0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQBU+99M/riY/iHzCtFe+O4PBZM3IzO3xiUtiktH39b7QoHWBTwNzrCK0d/u4uf/bp4F8mBKymGB9tEgJICMrAks=</c2pa:manifest></metadata></svg>
