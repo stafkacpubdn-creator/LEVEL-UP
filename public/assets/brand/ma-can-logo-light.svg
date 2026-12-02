@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="440" viewBox="0 0 1600 440">
+  <title>MA·CAN — Millah Abraham Communicators Academy Network</title>
+  <desc>Geometric gold MA monogram, white wordmark and subtitle on transparent background.</desc>
+  <g id="symbol" fill="#D6A528">
+    <!-- Angular M/A monogram built from three ascending/descending geometric peaks -->
+    <path d="M42 342 L190 76 L338 342 L270 342 L190 198 L110 342 Z"/>
+    <path d="M220 342 L368 76 L516 342 L448 342 L368 198 L288 342 Z"/>
+    <path d="M398 342 L546 76 L694 342 L626 342 L546 198 L466 342 Z"/>
+  </g>
+  <rect x="744" y="64" width="3" height="302" fill="#FFFFFF"/>
+  <g id="wordmark" fill="#FFFFFF" font-family="Montserrat, Arial, Helvetica, sans-serif">
+    <text x="800" y="192" font-size="142" font-weight="800" letter-spacing="2" textLength="640" lengthAdjust="spacingAndGlyphs">MA<tspan fill="#D6A528">·</tspan>CAN</text>
+    <text x="804" y="270" font-size="42" font-weight="500" letter-spacing="0.2" textLength="640" lengthAdjust="spacingAndGlyphs">Millah Abraham Communicators</text>
+    <text x="804" y="330" font-size="42" font-weight="500" letter-spacing="0.2">Academy Network</text>
+  </g>
+</svg>

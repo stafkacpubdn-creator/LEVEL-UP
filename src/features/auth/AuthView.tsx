@@ -201,16 +201,16 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
       <header className="absolute inset-x-0 top-0 z-50 flex items-center justify-between gap-4 px-5 py-4 sm:px-8 lg:px-12">
         <div className="flex items-center gap-3">
           <img
-            src={`${import.meta.env.BASE_URL}assets/brand/gold ma-can-logo-holographic.svg`}
+            src={`${import.meta.env.BASE_URL}assets/brand/ma-can-logo-light.svg`}
             alt="MA·CAN"
-            className="h-10 w-24 object-contain sm:h-12 sm:w-28"
+            className="h-auto w-28 drop-shadow-[0_2px_6px_rgba(0,0,0,.7)] sm:w-64 xl:w-80"
           />
-          <span className="hidden h-10 w-px bg-white/50 sm:block" />
+          <span className="hidden h-14 w-px bg-white/50 sm:block" />
           <div className="leading-tight">
             <div className="font-display text-xl font-extrabold italic tracking-[.12em] text-white sm:text-3xl">
               LEVEL UP
             </div>
-            <div className="mt-1 text-[8px] font-semibold tracking-[.28em] text-slate-200 sm:text-[10px]">
+            <div className="mt-1 text-[7px] font-semibold tracking-[.18em] sm:tracking-[.28em] text-slate-200 sm:text-[10px]">
               UNIT KHUSUS KOMUNIKATOR
             </div>
           </div>
@@ -222,28 +222,28 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
           <a href="#program" className="hover:text-amber-300">Program</a>
         </nav>
 
-        <span className="rounded-full border border-white/30 bg-[#061326]/40 px-3 py-2 text-xs text-white">
+        <span className="shrink-0 whitespace-nowrap rounded-full border border-white/30 bg-[#061326]/40 px-3 py-2 text-xs text-white">
           ◎ ID
         </span>
       </header>
 
-      <main className="relative z-10 flex min-h-[100svh] flex-col items-center justify-center gap-5 px-4 pb-24 pt-24 lg:items-end lg:pb-16 lg:pr-24">
-        <div className="flex w-full max-w-[330px] flex-col gap-4 lg:gap-5">
-          <section id="mission" aria-label="Misi Pekabaran" className="text-center drop-shadow-[0_2px_8px_rgba(0,0,0,.8)]">
-            <p className="text-xs font-semibold uppercase tracking-[.28em] text-amber-300">
+      <main className="relative z-10 flex min-h-[100svh] flex-col items-center justify-center gap-5 px-4 pb-24 pt-24 lg:items-end lg:pb-14 lg:pr-24">
+        <div className="flex w-full max-w-[430px] flex-col items-center gap-3">
+          <section id="mission" aria-label="Misi Pekabaran" className="text-center drop-shadow-[0_3px_10px_rgba(0,0,0,.9)]">
+            <p className="text-base font-bold uppercase tracking-[.28em] text-amber-300 lg:text-lg">
               Misi Pekabaran
             </p>
-            <h1 className="mt-2 font-display text-4xl font-semibold italic leading-[1.05] text-white">
-              PERADABAN<br /><span className="text-amber-200">BARU</span>
+            <h1 className="mt-2 font-display font-extrabold italic uppercase leading-[1.02] text-white text-[clamp(2.4rem,min(4.2vw,7.4vh),5rem)] max-lg:text-[2.6rem]">
+              Menuju<br />Peradaban<br /><span className="text-amber-300">Baru</span>
             </h1>
-            <p className="mt-2 text-sm italic leading-relaxed text-white/90">
+            <p className="mt-2 text-sm italic leading-snug text-white lg:text-base">
               Sampaikan Pesan.<br />
               Bangun Pemahaman.<br />
               Majukan Peradaban.
             </p>
           </section>
 
-          <div className="animate-lu-enter w-full rounded-2xl border border-amber-300/55 bg-[#061326]/75 p-5 shadow-[0_20px_60px_rgba(0,0,0,.5)] backdrop-blur-md">
+          <div className="animate-lu-enter w-full max-w-[330px] rounded-2xl border border-amber-300/55 bg-[#061326]/20 p-5 shadow-[0_20px_60px_rgba(0,0,0,.35)] backdrop-blur-[3px] [text-shadow:0_1px_4px_rgba(0,0,0,.9)]">
             {mode !== 'login' && (
               <button
                 type="button"
@@ -343,7 +343,7 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
                     value={nickname}
                     onChange={(e) => setNickname(e.target.value)}
                     placeholder="Nama panggilan dalam LEVEL UP"
-                    className="min-h-[44px] w-full rounded-xl border border-white/30 bg-slate-950/35 px-3.5 text-sm text-white placeholder:text-slate-300 focus:border-amber-400 focus:outline-none"
+                    className="min-h-[44px] w-full rounded-xl border border-white/30 bg-slate-950/20 px-3.5 text-sm text-white placeholder:text-slate-300 focus:border-amber-400 focus:outline-none"
                   />
                   <p className="mt-1 text-xs text-slate-300">
                     Maksimal 24 karakter. Hindari data pribadi yang sensitif.
@@ -498,7 +498,7 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
                       value={displayName}
                       onChange={(e) => setDisplayName(e.target.value)}
                       placeholder="Nama Anda"
-                      className="min-h-[44px] w-full rounded-xl border border-white/30 bg-slate-950/35 px-3.5 py-2.5 text-sm text-white placeholder:text-slate-300 focus:border-sky-400 focus:outline-none"
+                      className="min-h-[44px] w-full rounded-xl border border-white/30 bg-slate-950/20 px-3.5 py-2.5 text-sm text-white placeholder:text-slate-300 focus:border-sky-400 focus:outline-none"
                     />
                   </div>
                 )}
@@ -514,7 +514,7 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     placeholder="nama@contoh.id"
-                    className="min-h-[44px] w-full rounded-xl border border-white/30 bg-slate-950/35 px-3.5 py-2.5 text-sm text-white placeholder:text-slate-300 focus:border-sky-400 focus:outline-none"
+                    className="min-h-[44px] w-full rounded-xl border border-white/30 bg-slate-950/20 px-3.5 py-2.5 text-sm text-white placeholder:text-slate-300 focus:border-sky-400 focus:outline-none"
                   />
                 </div>
 
@@ -543,7 +543,7 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
                         value={password}
                         onChange={(e) => setPassword(e.target.value)}
                         placeholder="Minimal 6 karakter"
-                        className="min-h-[44px] w-full rounded-xl border border-white/30 bg-slate-950/35 py-2.5 pl-3.5 pr-11 text-sm text-white placeholder:text-slate-300 focus:border-sky-400 focus:outline-none"
+                        className="min-h-[44px] w-full rounded-xl border border-white/30 bg-slate-950/20 py-2.5 pl-3.5 pr-11 text-sm text-white placeholder:text-slate-300 focus:border-sky-400 focus:outline-none"
                       />
                       <button
                         type="button"
@@ -570,7 +570,7 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
                         value={confirmPassword}
                         onChange={(e) => setConfirmPassword(e.target.value)}
                         placeholder="Ulangi kata sandi"
-                        className="min-h-[44px] w-full rounded-xl border border-white/30 bg-slate-950/35 px-3.5 pr-11 text-sm text-white placeholder:text-slate-300 focus:border-sky-400 focus:outline-none"
+                        className="min-h-[44px] w-full rounded-xl border border-white/30 bg-slate-950/20 px-3.5 pr-11 text-sm text-white placeholder:text-slate-300 focus:border-sky-400 focus:outline-none"
                       />
                       <button
                         type="button"
@@ -639,7 +639,7 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
                 </button>
               </p>
             )}
-            <p className="mt-3 text-center text-[10px] leading-snug text-slate-400">
+            <p className="mt-3 text-center text-[10px] leading-snug text-slate-200">
               Mode Demo Fase 1: simulasi lokal, bukan keamanan produksi. Kata sandi tidak disimpan.
             </p>
           </div>
