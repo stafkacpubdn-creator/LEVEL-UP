@@ -53,7 +53,7 @@ export function BasicPreviewDrawer({
           <button
             type="button"
             onClick={onClose}
-            aria-label="Tutup pratinjau AWAL"
+            aria-label="Tutup pratinjau PEMULA"
             className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-slate-700/80 bg-slate-900 text-slate-300 hover:border-slate-500 hover:text-white focus-visible:outline-2 focus-visible:outline-sky-400"
           >
             <X className="h-4 w-4" aria-hidden="true" />
@@ -65,7 +65,7 @@ export function BasicPreviewDrawer({
           <div className="flex flex-wrap gap-1.5 rounded-xl bg-[#0D182E] p-1 border border-slate-800">
             {(
               [
-                { id: 'overview', label: 'Ringkasan AWAL' },
+                { id: 'overview', label: 'Ringkasan PEMULA' },
                 { id: 'habit', label: 'Perjalanan 21 Hari (Contoh)' },
                 { id: 'quest', label: 'Contoh Quest & Refleksi' },
               ] as { id: PlayerDrawerTab; label: string }[]
@@ -94,7 +94,7 @@ export function BasicPreviewDrawer({
           {activeTab === 'overview' && (
             <div className="space-y-6">
               <div>
-                <h3 className="text-sm font-semibold text-white">Tujuan Level AWAL</h3>
+                <h3 className="text-sm font-semibold text-white">Tujuan Level PEMULA</h3>
                 <p className="mt-2 text-sm leading-relaxed text-slate-300">
                   {basicLevel.summaryId} Kurikulum lengkap akan dikembangkan secara bertahap pada
                   fase berikutnya setelah peninjauan prototipe ini.
@@ -165,7 +165,7 @@ export function BasicPreviewDrawer({
             <div className="space-y-5">
               <div className="rounded-xl border border-amber-400/25 bg-amber-500/10 p-3.5 text-xs leading-relaxed text-amber-100">
                 <strong className="font-semibold text-amber-200">DATA ILUSTRASI:</strong> Struktur
-                21 hari di bawah ini adalah kerangka contoh konsep AWAL. Tidak ada hukuman streak
+                21 hari di bawah ini adalah kerangka contoh konsep PEMULA. Tidak ada hukuman streak
                 atau pengurangan XP jika peserta melewati hari tertentu—pemain selalu didukung untuk
                 melanjutkan kembali.
               </div>

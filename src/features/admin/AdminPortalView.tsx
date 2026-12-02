@@ -102,11 +102,11 @@ export function AdminPortalView({ session }: AdminPortalViewProps) {
             <div className="rounded-xl border border-slate-800 bg-[#0D182E] p-4">
               <div className="text-xs text-slate-400">Struktur Level Tetap</div>
               <div className="mt-1 font-mono-tabular text-2xl font-semibold text-white">5</div>
-              <div className="mt-1 text-[11px] text-slate-400">AWAL hingga PIAWAI</div>
+              <div className="mt-1 text-[11px] text-slate-400">PEMULA hingga PAKAR</div>
             </div>
             <div className="rounded-xl border border-slate-800 bg-[#0D182E] p-4">
               <div className="text-xs text-slate-400">Pratinjau Kurikulum Aktif</div>
-              <div className="mt-1 font-display text-2xl font-semibold text-sky-300">AWAL</div>
+              <div className="mt-1 font-display text-2xl font-semibold text-sky-300">PEMULA</div>
               <div className="mt-1 text-[11px] text-slate-400">Level 2–5: Segera Hadir</div>
             </div>
             <div className="rounded-xl border border-slate-800 bg-[#0D182E] p-4">

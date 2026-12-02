@@ -112,7 +112,7 @@ export function FacilitatorPortalView({ session }: FacilitatorPortalViewProps) {
             </div>
             <div className="rounded-xl border border-slate-800 bg-[#0D182E] p-4">
               <div className="text-xs text-slate-400">Fokus Level Aktif</div>
-              <div className="mt-1 font-display text-2xl font-semibold text-sky-300">AWAL</div>
+              <div className="mt-1 font-display text-2xl font-semibold text-sky-300">PEMULA</div>
               <div className="mt-1 text-[11px] text-slate-400">Know Yourself</div>
             </div>
             <div className="rounded-xl border border-slate-800 bg-[#0D182E] p-4">
@@ -196,7 +196,7 @@ export function FacilitatorPortalView({ session }: FacilitatorPortalViewProps) {
                     <thead className="border-b border-slate-800 bg-[#0A1324] text-slate-400">
                       <tr>
                         <th className="px-4 py-3 font-medium">Peserta (Contoh)</th>
-                        <th className="px-4 py-3 font-medium">Tahap AWAL</th>
+                        <th className="px-4 py-3 font-medium">Tahap PEMULA</th>
                         <th className="px-4 py-3 text-right font-medium">Refleksi</th>
                         <th className="px-4 py-3 font-medium">Status</th>
                       </tr>

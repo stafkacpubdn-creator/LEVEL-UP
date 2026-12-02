@@ -2,11 +2,11 @@ import type { LevelCode } from '../types/levelup';
 
 /** Participant-facing labels. Internal level codes and data keys remain unchanged. */
 export const LEVEL_DISPLAY_NAMES: Record<LevelCode, string> = {
-  BASIC: 'AWAL',
-  ABLE: 'DASAR',
-  FUN: 'BISA',
-  RUN: 'MAHIR',
-  EXPERT: 'PIAWAI',
+  BASIC: 'PEMULA',
+  ABLE: 'MANDIRI',
+  FUN: 'UTAMA',
+  RUN: 'MENTOR',
+  EXPERT: 'PAKAR',
 };
 
 export function displayLevelName(code: LevelCode | string): string {

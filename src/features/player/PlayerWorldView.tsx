@@ -168,7 +168,7 @@ export function PlayerWorldView({ session }: PlayerWorldViewProps) {
                 <span aria-hidden="true" className="text-slate-500">
                   ·
                 </span>
-                <span className="text-sky-300 whitespace-nowrap">AWAL · Kenali Diri</span>
+                <span className="text-sky-300 whitespace-nowrap">PEMULA · Kenali Diri</span>
               </div>
               <p className="truncate text-[11px] text-slate-300/85">
                 {BRAND_INFO.parentName} {BRAND_INFO.productName} · Identitas Avatar Sementara
@@ -310,7 +310,7 @@ export function PlayerWorldView({ session }: PlayerWorldViewProps) {
                   className="flex min-h-[46px] flex-col items-center justify-center gap-1 rounded-xl border border-slate-700/80 bg-[#0D182E] px-2.5 py-2 text-xs font-medium text-slate-100 transition-colors hover:border-sky-400/60 hover:bg-slate-800 focus-visible:outline-2 focus-visible:outline-sky-400"
                 >
                   <Layers className="h-4 w-4 text-sky-300" aria-hidden="true" />
-                  <span className="whitespace-nowrap">AWAL</span>
+                  <span className="whitespace-nowrap">PEMULA</span>
                 </button>
 
                 <button

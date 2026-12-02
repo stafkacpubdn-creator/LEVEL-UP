@@ -4,11 +4,11 @@ import type { LevelCode } from '../../types/levelup';
 import { Panel, PrimaryButton, GhostButton } from './ui';
 
 const BOOKS: Record<LevelCode, { title: string; subtitle: string; src: string }> = {
-  BASIC: { title: 'Communicator Bible · Kelas Awal', subtitle: 'THE KNOW HOW', src: `${import.meta.env.BASE_URL}assets/flipbooks/kelas-awal.html` },
-  ABLE: { title: 'Communicator Bible · Kelas Dasar', subtitle: 'THE DO HOW', src: `${import.meta.env.BASE_URL}assets/flipbooks/kelas-dasar.html` },
-  FUN: { title: 'Communicator Bible · Kelas Bisa', subtitle: 'THE SHOW HOW', src: `${import.meta.env.BASE_URL}assets/flipbooks/kelas-bisa.html` },
-  RUN: { title: 'Profiling dalam Komunikasi Persuasif', subtitle: 'KELAS MAHIR', src: `${import.meta.env.BASE_URL}assets/flipbooks/kelas-mahir.html` },
-  EXPERT: { title: 'Lompatan 30 Detik · Kuasai Elevator Pitch', subtitle: 'KELAS PIAWAI', src: `${import.meta.env.BASE_URL}assets/flipbooks/kelas-piawai.html` },
+  BASIC: { title: 'Communicator Bible · Kelas Pemula', subtitle: 'THE KNOW HOW', src: `${import.meta.env.BASE_URL}assets/flipbooks/kelas-awal.html` },
+  ABLE: { title: 'Communicator Bible · Kelas Mandiri', subtitle: 'THE DO HOW', src: `${import.meta.env.BASE_URL}assets/flipbooks/kelas-dasar.html` },
+  FUN: { title: 'Communicator Bible · Kelas Utama', subtitle: 'THE SHOW HOW', src: `${import.meta.env.BASE_URL}assets/flipbooks/kelas-bisa.html` },
+  RUN: { title: 'Profiling dalam Komunikasi Persuasif', subtitle: 'KELAS MENTOR', src: `${import.meta.env.BASE_URL}assets/flipbooks/kelas-mahir.html` },
+  EXPERT: { title: 'Lompatan 30 Detik · Kuasai Elevator Pitch', subtitle: 'KELAS PAKAR', src: `${import.meta.env.BASE_URL}assets/flipbooks/kelas-piawai.html` },
 };
 
 function getPresenterImage() {

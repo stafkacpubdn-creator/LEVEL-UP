@@ -48,7 +48,7 @@ export function WelcomeVideoStage({ identity, nickname, onContinue }: WelcomeVid
             <div className="flex items-center gap-2 text-xs text-slate-400"><Sparkles size={15} className="text-amber-300" /> Pilihan karakter Anda tersimpan sementara pada sesi ini.</div>
             <div className="flex flex-wrap gap-2">
               {(asset.status as string) === 'ready' && <span className="inline-flex min-h-10 items-center gap-2 rounded-xl border border-slate-600 px-4 text-xs font-semibold text-slate-300"><Play size={14}/>Gunakan tombol video untuk memutar ulang</span>}
-              <button type="button" onClick={onContinue} className="inline-flex min-h-10 items-center gap-2 rounded-xl bg-gradient-to-r from-amber-400 to-yellow-300 px-4 text-xs font-bold text-slate-950">Masuk ke AWAL <ArrowRight size={15}/></button>
+              <button type="button" onClick={onContinue} className="inline-flex min-h-10 items-center gap-2 rounded-xl bg-gradient-to-r from-amber-400 to-yellow-300 px-4 text-xs font-bold text-slate-950">Masuk ke PEMULA <ArrowRight size={15}/></button>
             </div>
           </div>
         </section>

@@ -132,7 +132,7 @@ function HubInner({ onClose }: { onClose: () => void }) {
         <div className="flex-1 overflow-y-auto px-5 py-5 sm:px-6">
           <div className="mb-4">
             <p className={`text-xs font-semibold ${st.text}`}>
-              LEVEL {def.order} · {def.stageEn.toUpperCase()}
+              {def.order > 3 ? 'KELAS KHUSUS PENGAJAR' : `KELAS ${def.order}`} · {def.stageEn.toUpperCase()}
             </p>
 
             <h3 className="font-display text-lg font-semibold text-white">

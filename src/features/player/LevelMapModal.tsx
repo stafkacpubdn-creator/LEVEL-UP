@@ -104,7 +104,7 @@ export function LevelMapModal({ isOpen, onClose, onOpenBasicPreview, onOpenLearn
                       }}
                       className="min-h-[36px] rounded-lg bg-sky-500 px-3.5 py-1.5 text-xs font-semibold text-slate-950 hover:bg-sky-400 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-sky-300"
                     >
-                      Buka Pratinjau AWAL
+                      Buka Pratinjau PEMULA
                     </button>
                   )}
                 </div>
