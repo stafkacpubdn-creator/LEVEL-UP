@@ -1,17 +1,11 @@
-# LEVEL UP — Nomenclature Update
+# Nama Jenjang Kelas
 
-## Approved display mapping
+| Urutan | Kode internal | Nama tampil | Jalur |
+|---|---|---|---|
+| 1 | BASIC | PEMULA | Kelas utama |
+| 2 | ABLE | MANDIRI | Kelas utama |
+| 3 | FUN | UTAMA | Kelas utama |
+| 4 | RUN | MENTOR | Kelas khusus pengajar (setelah lulus Utama) |
+| 5 | EXPERT | PAKAR | Kelas khusus pengajar |
 
-| Order | Internal code (unchanged) | Display name |
-|---:|---|---|
-| 1 | BASIC | AWAL |
-| 2 | ABLE | DASAR |
-| 3 | FUN | BISA |
-| 4 | RUN | MAHIR |
-| 5 | EXPERT | PIAWAI |
-
-## Scope
-
-This update changes presentation labels only. Internal `LevelCode` values, module IDs, module ownership, rubric groups, assessment logic, scoring, progression gates, progress storage keys, and participant progress structures remain unchanged.
-
-Curriculum module source files under `src/content/modules/` are intentionally untouched.
+Kode internal tidak diubah agar data progres yang tersimpan tetap terbaca.
