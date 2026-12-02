@@ -1,5 +1,11 @@
-import { useEffect, useRef, useState, type ReactNode } from "react";
-import "./LoginPanelShell.css";
+import { useEffect, useRef, useState, type ReactNode } from 'react';
+import './LoginPanelShell.css';
+
+interface LoginPanelShellProps {
+  children: ReactNode;
+  /** Kelas Tailwind untuk tata letak, mis. "mx-auto w-full max-w-[390px]" */
+  className?: string;
+}
 
 /**
  * Pembungkus tampilan saja (UI Transformation Only).
@@ -9,7 +15,7 @@ import "./LoginPanelShell.css";
  * Terbuka jika: cursor di atas panel (mouse), ATAU ada input yang fokus
  * (supaya panel tidak menutup saat mengetik), ATAU panel diketuk (mobile).
  */
-export function LoginPanelShell({ children }: { children: ReactNode }) {
+export function LoginPanelShell({ children, className = '' }: LoginPanelShellProps) {
   const rootRef = useRef<HTMLDivElement>(null);
   const leaveTimer = useRef<number | undefined>(undefined);
 
@@ -25,13 +31,13 @@ export function LoginPanelShell({ children }: { children: ReactNode }) {
       if (!rootRef.current?.contains(e.target as Node)) setTapped(false);
     };
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") setTapped(false);
+      if (e.key === 'Escape') setTapped(false);
     };
-    document.addEventListener("pointerdown", onDown);
-    document.addEventListener("keydown", onKey);
+    document.addEventListener('pointerdown', onDown);
+    document.addEventListener('keydown', onKey);
     return () => {
-      document.removeEventListener("pointerdown", onDown);
-      document.removeEventListener("keydown", onKey);
+      document.removeEventListener('pointerdown', onDown);
+      document.removeEventListener('keydown', onKey);
     };
   }, [tapped]);
 
@@ -40,14 +46,14 @@ export function LoginPanelShell({ children }: { children: ReactNode }) {
   return (
     <div
       ref={rootRef}
-      className={`lps${open ? " is-open" : ""}`}
+      className={`lps${open ? ' is-open' : ''} ${className}`.trim()}
       onPointerEnter={(e) => {
-        if (e.pointerType !== "mouse") return;
+        if (e.pointerType !== 'mouse') return;
         window.clearTimeout(leaveTimer.current);
         setHover(true);
       }}
       onPointerLeave={(e) => {
-        if (e.pointerType !== "mouse") return;
+        if (e.pointerType !== 'mouse') return;
         // jeda singkat agar tidak menutup karena cursor "tergelincir"
         leaveTimer.current = window.setTimeout(() => setHover(false), 180);
       }}
@@ -56,18 +62,18 @@ export function LoginPanelShell({ children }: { children: ReactNode }) {
         if (!e.currentTarget.contains(e.relatedTarget as Node | null)) setFocus(false);
       }}
     >
-      <div className="lps__surface">
-        <button
-          type="button"
-          className="lps__label"
-          aria-expanded={open}
-          onClick={() => setTapped(true)}
-        >
-          MASUK EKOSISTEM LEVEL UP - MA·CAN
-        </button>
+      {children}
 
-        <div className="lps__content">{children}</div>
-      </div>
+      {/* Penutup compact: menutupi panel saat kecil, memudar saat panel terbuka */}
+      <button
+        type="button"
+        className="lps__label"
+        tabIndex={-1}
+        aria-expanded={open}
+        onClick={() => setTapped(true)}
+      >
+        MASUK EKOSISTEM LEVEL UP - MA·CAN
+      </button>
     </div>
   );
 }

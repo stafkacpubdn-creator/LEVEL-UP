@@ -6,7 +6,7 @@ import {
 } from 'lucide-react';
 import { ROLE_DESCRIPTIONS } from '../../data/demoData';
 import type { AuthScreenMode, DemoSession, UserRole } from '../../types/levelup';
-
+import { LoginPanelShell } from '../../components/LoginPanelShell';
 interface AuthViewProps {
   onEnterDemo: (session: DemoSession) => void;
 }
@@ -282,6 +282,7 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
         </section>
 
         <main className="relative z-20 flex min-h-[100svh] items-center justify-center px-4 py-28 sm:px-8 lg:col-span-5 lg:col-start-8 lg:px-5 lg:py-24">
+          <LoginPanelShell className="mx-auto w-full max-w-[370px]"></LoginPanelShell>
           <div className="peace-login-panel mx-auto max-h-[calc(100svh-150px)] w-full max-w-[390px] overflow-y-auto overscroll-contain animate-lu-enter rounded-3xl border border-amber-300/55 p-5 shadow-[0_24px_80px_rgba(0,0,0,.55)] backdrop-blur-xl sm:p-7">
             <div className="mb-6 rounded-xl border border-amber-400/30 bg-amber-500/10 p-3.5 text-xs leading-relaxed text-amber-100">
               <div className="flex items-start gap-2.5">
