@@ -208,7 +208,7 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
     <div className="relative min-h-[100svh] overflow-hidden bg-[#061326] text-slate-100">
       <div className="absolute inset-0">
         <img
-          src="/assets/login-hero-poster.webp"
+          src={`${import.meta.env.BASE_URL}assets/login-hero-poster.webp`}
           alt=""
           aria-hidden="true"
           className="absolute inset-0 h-full min-h-[100svh] w-full object-cover object-center"
@@ -219,11 +219,11 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
           loop
           playsInline
           preload="auto"
-          poster="/assets/login-hero-poster.webp"
+          poster={`${import.meta.env.BASE_URL}assets/login-hero-poster.webp`}
           aria-hidden="true"
           className="absolute inset-0 h-full min-h-[100svh] w-full object-cover object-center"
         >
-          <source src="/assets/login-hero-background.mp4" type="video/mp4" />
+          <source src={`${import.meta.env.BASE_URL}assets/login-hero-background.mp4`} type="video/mp4" />
         </video>
         <div className="absolute inset-0 bg-gradient-to-r from-[#061326]/15 via-[#061326]/10 to-[#061326]/65" />
         <div className="absolute inset-0 bg-gradient-to-t from-[#061326]/80 via-transparent to-[#061326]/35" />
@@ -232,7 +232,7 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
       <header className="fixed inset-x-0 top-0 z-50 flex items-center justify-between gap-4 px-5 py-4 sm:px-8 lg:px-12">
         <div className="flex items-center gap-3">
           <img
-            src="/assets/brand/gold ma-can-logo-holographic.svg"
+            src={`${import.meta.env.BASE_URL}assets/brand/gold ma-can-logo-holographic.svg`}
             alt="MA·CAN"
             className="h-10 w-24 object-contain sm:h-12 sm:w-28"
           />
