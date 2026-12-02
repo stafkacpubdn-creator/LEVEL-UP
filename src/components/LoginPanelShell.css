@@ -1,0 +1,109 @@
+/* ---------- Compact-to-Expand login panel ---------- */
+.lps {
+  --lps-scale: 0.42;          /* 0.35 – 0.45 */
+  --lps-gold: 232, 185, 35;   /* RGB emas untuk glow & border */
+  --lps-radius: 28px;         /* samakan dengan radius panel login sekarang */
+
+  /* PINDAHKAN posisi panel yang sekarang (fixed/absolute, right, top, width)
+     dari komponen lama ke sini. Contoh: */
+  position: relative;
+  transform-origin: 100% 50%; /* membesar dari tepi kanan, titik yang sama */
+  transform: scale(var(--lps-scale));
+  opacity: 0.94;
+  filter: drop-shadow(0 6px 18px rgba(0, 0, 0, 0.35));
+  transition:
+    transform 600ms cubic-bezier(0.22, 0.8, 0.24, 1),
+    opacity 600ms ease,
+    filter 600ms ease;
+  will-change: transform;
+}
+
+/* "Cursor mendekat": zona sentuh tak terlihat di sekeliling panel compact */
+.lps:not(.is-open)::before {
+  content: "";
+  position: absolute;
+  inset: -64px;
+}
+
+.lps.is-open {
+  transform: scale(1);
+  opacity: 1;
+  filter:
+    drop-shadow(0 18px 40px rgba(0, 0, 0, 0.45))
+    drop-shadow(0 0 26px rgba(var(--lps-gold), 0.35));
+}
+
+/* Permukaan kaca: jadi latar saat compact. Jika panel login lama sudah punya
+   background/border sendiri, hapus salah satunya agar tidak dobel. */
+.lps__surface {
+  position: relative;
+  border-radius: var(--lps-radius);
+  background: rgba(8, 20, 48, 0.72);
+  border: 1px solid rgba(var(--lps-gold), 0.45);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+/* Tulisan compact. Ukuran dikompensasi agar tetap terbaca ~0.95rem setelah di-scale */
+.lps__label {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  padding: 0 8%;
+  border: 0;
+  border-radius: inherit;
+  background: transparent;
+  color: rgb(var(--lps-gold));
+  font: inherit;
+  font-weight: 700;
+  font-size: calc(0.95rem / var(--lps-scale));
+  letter-spacing: 0.06em;
+  line-height: 1.25;
+  text-align: center;
+  cursor: pointer;
+  opacity: 1;
+  transition: opacity 250ms ease 150ms;
+}
+
+.lps.is-open .lps__label {
+  opacity: 0;
+  pointer-events: none;
+  transition-delay: 0ms;
+}
+
+/* Isi panel login (tidak diubah) */
+.lps__content {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 250ms ease;
+}
+
+.lps.is-open .lps__content {
+  opacity: 1;
+  pointer-events: auto;
+  transition-delay: 200ms;
+}
+
+.lps__label:focus-visible {
+  outline: 2px solid rgb(var(--lps-gold));
+  outline-offset: -4px;
+}
+
+/* Mobile / layar sentuh: ketuk untuk buka-tutup */
+@media (max-width: 640px) {
+  .lps {
+    --lps-scale: 0.5;
+    transform-origin: 50% 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lps,
+  .lps__label,
+  .lps__content {
+    transition-duration: 1ms;
+    transition-delay: 0ms;
+  }
+}
