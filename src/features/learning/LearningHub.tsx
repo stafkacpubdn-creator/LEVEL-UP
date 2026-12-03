@@ -6,21 +6,17 @@ import { displayLevelName } from '../../content/levelDisplay';
 import { isLevelAccessible, modulesDoneCount, totalXp } from '../../state/selectors';
 import { useLearningProgress, type LearningApi } from '../../state/useLearningProgress';
 import type { LevelCode } from '../../types/levelup';
-import { AssessmentTab } from './AssessmentTab';
-import { GateTab } from './GateTab';
-import { HabitTab } from './HabitTab';
+import { PetaDiriTab } from './PetaDiriTab';
+import { KebiasaanTab } from './KebiasaanTab';
 import { ModulesTab } from './ModulesTab';
-import { ResultsTab } from './ResultsTab';
 import { GhostButton, LEVEL_STYLE, Notice, Panel, SectionTitle } from './ui';
 
-type Tab = 'modules' | 'assessment' | 'results' | 'habit' | 'gate' | 'mission';
+type Tab = 'modules' | 'assessment' | 'habit' | 'mission';
 
 const TABS: Array<{ id: Tab; label: string }> = [
   { id: 'modules', label: 'Materi' },
-  { id: 'assessment', label: 'Asesmen' },
-  { id: 'results', label: 'Hasil' },
-  { id: 'habit', label: 'Habit Quest' },
-  { id: 'gate', label: 'Gate' },
+  { id: 'assessment', label: 'Asesmen & Hasil' },
+  { id: 'habit', label: 'Kebiasaan' },
   { id: 'mission', label: 'Materi Misi Pekabaran' },
 ];
 
@@ -70,7 +66,7 @@ function HubInner({ onClose }: { onClose: () => void }) {
         <div className="flex items-start justify-between gap-4 border-b border-slate-800 px-5 py-4 sm:px-6">
           <div>
             <p className="text-xs font-medium text-amber-300">
-              Pusat Belajar · Kurikulum, Asesmen & Habit Quest
+              Pusat Belajar · Kurikulum, Asesmen & Kebiasaan
             </p>
 
             <h2 id="hub-title" className="mt-1 font-display text-xl font-semibold text-white">
@@ -197,32 +193,14 @@ function HubInner({ onClose }: { onClose: () => void }) {
               {/* Tab content */}
               {tab === 'modules' && <ModulesTab level={level} api={api} />}
 
-              {tab === 'assessment' && (
-                <AssessmentTab
-                  level={level}
-                  api={api}
-                  onShowResults={() => setTab('results')}
-                />
-              )}
+              {tab === 'assessment' && <PetaDiriTab />}
 
-              {tab === 'results' && (
-                <ResultsTab
-                  level={level}
-                  api={api}
-                  onGoAssessment={() => setTab('assessment')}
-                  onGoHabit={() => setTab('habit')}
-                />
-              )}
-
-              {tab === 'habit' && (
-                <HabitTab
-                  level={level}
-                  api={api}
-                  onGoAssessment={() => setTab('assessment')}
-                />
-              )}
-
-              {tab === 'gate' && <GateTab level={level} api={api} />}
+              {tab === 'habit' &&
+                (level === 'BASIC' ? (
+                  <KebiasaanTab onAsesmen={() => setTab('assessment')} />
+                ) : (
+                  <Notice>Habit tracking baru tersedia untuk kelas Pemula.</Notice>
+                ))}
 
               {tab === 'mission' && (
                 <MissionMaterials onBackToClass={() => setTab('modules')} />
@@ -438,7 +416,7 @@ function LockedLevel({
   return (
     <div className="space-y-3">
       <Notice>
-        Level {displayLevelName(level)} terbuka setelah kamu melewati Progression Gate {displayLevelName(prev.code)} → {displayLevelName(level)} dengan bukti nyata. Sementara itu kamu bisa melihat isinya lewat mode pratinjau di bagian bawah.
+        Kelas {displayLevelName(level)} terbuka setelah lulus kelas {displayLevelName(prev.code)}. Syarat kelulusan baru belum tersambung. Sementara itu kamu bisa melihat isinya lewat mode pratinjau di bagian bawah.
       </Notice>
 
       <ul className="grid gap-2 sm:grid-cols-2">
