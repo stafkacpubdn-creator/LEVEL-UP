@@ -32,8 +32,7 @@
         "hari_terisi_min": 30,
         "hari_total": 42,
         "asesmen_ulang": true,
-        "proyek": true,
-        "_catatan": "Dokumen menulis 26 dari 36 hari. 6 minggu = 42 hari, 70% = 30 hari. Konfirmasi."
+        "proyek": true
       }
     },
     {
@@ -50,13 +49,12 @@
         "hari_terisi_min": 40,
         "hari_total": 56,
         "asesmen_ulang": true,
-        "proyek": true,
-        "_catatan": "Dokumen menulis 39 dari 56 hari (69,6%). Untuk 70% dibutuhkan 40. Konfirmasi."
+        "proyek": true
       }
     },
     {
-      "kode": "PELATIH_MENTOR",
-      "nama": "Pelatih Level Mentor",
+      "kode": "MENTOR",
+      "nama": "Mentor",
       "urutan": 4,
       "durasi_minggu": 6,
       "syarat_lulus": {
@@ -69,8 +67,8 @@
       }
     },
     {
-      "kode": "PELATIH_PAKAR",
-      "nama": "Pelatih Level Pakar",
+      "kode": "PERUMUS",
+      "nama": "Perumus",
       "urutan": 5,
       "durasi_minggu": 8,
       "syarat_lulus": {

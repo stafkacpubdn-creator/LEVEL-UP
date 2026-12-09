@@ -4,10 +4,10 @@ begin;
 -- Kelas
 insert into public.kelas (kode, nama, urutan, durasi_minggu, syarat_lulus) values
   ('PEMULA', 'Pemula', 1, 4, '{"modul_min":12,"rata_kuis_mingguan_min_persen":70,"kuis_kelulusan":{"benar_min":6,"total":8},"hari_terisi_min":20,"hari_total":28,"asesmen_ulang":true}'::jsonb),
-  ('MANDIRI', 'Mandiri', 2, 6, '{"modul_min":18,"kuis_kelulusan":{"benar_min":7,"total":10},"hari_terisi_min":30,"hari_total":42,"asesmen_ulang":true,"proyek":true,"_catatan":"Dokumen menulis 26 dari 36 hari. 6 minggu = 42 hari, 70% = 30 hari. Konfirmasi."}'::jsonb),
-  ('UTAMA', 'Utama', 3, 8, '{"modul_min":24,"kuis_kelulusan":{"benar_min":9,"total":12},"hari_terisi_min":40,"hari_total":56,"asesmen_ulang":true,"proyek":true,"_catatan":"Dokumen menulis 39 dari 56 hari (69,6%). Untuk 70% dibutuhkan 40. Konfirmasi."}'::jsonb),
-  ('PELATIH_MENTOR', 'Pelatih Level Mentor', 4, 6, '{"modul_min":18,"asesmen_ulang":true,"praktik_wajib":true,"ulasan_positif":true,"ujian_etika":true,"verifikasi":true}'::jsonb),
-  ('PELATIH_PAKAR', 'Pelatih Level Pakar', 5, 8, '{"asesmen_ulang":true,"karya_pakar_disetujui":true,"praktik_membimbing":true,"verifikasi":true}'::jsonb)
+  ('MANDIRI', 'Mandiri', 2, 6, '{"modul_min":18,"kuis_kelulusan":{"benar_min":7,"total":10},"hari_terisi_min":30,"hari_total":42,"asesmen_ulang":true,"proyek":true}'::jsonb),
+  ('UTAMA', 'Utama', 3, 8, '{"modul_min":24,"kuis_kelulusan":{"benar_min":9,"total":12},"hari_terisi_min":40,"hari_total":56,"asesmen_ulang":true,"proyek":true}'::jsonb),
+  ('MENTOR', 'Mentor', 4, 6, '{"modul_min":18,"asesmen_ulang":true,"praktik_wajib":true,"ulasan_positif":true,"ujian_etika":true,"verifikasi":true}'::jsonb),
+  ('PERUMUS', 'Perumus', 5, 8, '{"asesmen_ulang":true,"karya_pakar_disetujui":true,"praktik_membimbing":true,"verifikasi":true}'::jsonb)
 on conflict (kode) do update set nama = excluded.nama, urutan = excluded.urutan,
   durasi_minggu = excluded.durasi_minggu, syarat_lulus = excluded.syarat_lulus;
 

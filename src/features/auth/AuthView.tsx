@@ -13,7 +13,7 @@ interface AuthViewProps {
 
 type AuthMode = 'login' | 'register' | 'forgot';
 
-const HERO_IMAGE_URL = '/assets/peace-mission-hero.webp';
+const HERO_IMAGE_URL = '/assets/login-hero-poster.webp';
 const MACAN_LOGO_URL = '';
 const LEVELUP_LOGO_URL = '';
 

@@ -8,6 +8,9 @@ export const ARCHETYPE_LABELS: Record<PlayerIdentity['archetypeId'], { name: str
   strategist: { name: 'STRATEGIST', title: 'The Planner', motto: 'Plan · Decide · Execute' },
 };
 
+export const OPENING_VIDEO_URL = '/assets/movies/opening.mp4';
+export const OPENING_VIDEO_DURATION = '4 menit';
+
 export interface WelcomeVideoAsset {
   id: string;
   archetypeId: PlayerIdentity['archetypeId'];
@@ -18,8 +21,6 @@ export interface WelcomeVideoAsset {
   status: 'coming_soon' | 'ready';
 }
 
-// Ten fixed slots: one pre-produced clip for each archetype and character presentation.
-// Add the finished local MP4 files at these paths when video production is complete.
 export const WELCOME_VIDEO_ASSETS: WelcomeVideoAsset[] = (
   ['explorer', 'scholar', 'communicator', 'creator', 'strategist'] as const
 ).flatMap((archetypeId) =>
@@ -27,10 +28,10 @@ export const WELCOME_VIDEO_ASSETS: WelcomeVideoAsset[] = (
     id: `${archetypeId}-${presentation}`,
     archetypeId,
     presentation,
-    src: `/assets/welcome/${archetypeId}-${presentation}.mp4`,
+    src: OPENING_VIDEO_URL,
     poster: `/assets/welcome/posters/${archetypeId}-${presentation}.jpg`,
-    durationLabel: '± 20 detik',
-    status: 'coming_soon' as const,
+    durationLabel: OPENING_VIDEO_DURATION,
+    status: 'ready' as const,
   })),
 );
 

@@ -23,7 +23,7 @@ describe('pembuat seed.sql', () => {
 
   it('memuat semua baris: 63 soal, 63 kunci, 5 kelas', () => {
     assert.equal((sql.match(/^  \('(peta|nalar|emosi|makna|kuis)-/gm) ?? []).length, 126);
-    assert.equal((sql.match(/^  \('(PEMULA|MANDIRI|UTAMA|PELATIH_MENTOR|PELATIH_PAKAR)',/gm) ?? []).length, 5);
+    assert.equal((sql.match(/^  \('(PEMULA|MANDIRI|UTAMA|MENTOR|PERUMUS)',/gm) ?? []).length, 5);
   });
 
   it('seed idempoten: memakai on conflict atau delete sebelum insert', () => {
