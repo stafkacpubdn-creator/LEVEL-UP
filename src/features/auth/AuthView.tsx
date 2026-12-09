@@ -218,7 +218,7 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
               <br />
               Bangun Pemahaman.
               <br />
-              Siapkan Peradaban.
+              Majukan Peradaban.
             </p>
           </section>
         </div>
