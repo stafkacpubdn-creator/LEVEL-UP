@@ -10,7 +10,7 @@ export interface HabitPhaseTemplate {
 
 /** Phase themes from "Habit Quest 21 Hari" (PDF slide 18). Daily quest texts are DRAFT content. */
 export const HABIT_PHASES: Record<LevelCode, HabitPhaseTemplate[]> = {
-  BASIC: [
+  PEMULA: [
     { key: 'awareness', name: 'Awareness', summary: 'Pola, kebiasaan, emosi.', quests: [
       ['B01', 'Catat 3 kebiasaan komunikasimu hari ini (cara menyapa, menjawab, menutup).'],
       ['B04', 'Amati ekspresi dan postur dirimu di cermin atau kamera selama satu percakapan singkat.'],
@@ -36,7 +36,7 @@ export const HABIT_PHASES: Record<LevelCode, HabitPhaseTemplate[]> = {
       ['B01', 'Tulis refleksi: apa yang berubah dari pola komunikasimu dalam tiga minggu ini?'],
     ] },
   ],
-  ABLE: [
+  MANDIRI: [
     { key: 'baseline', name: 'Baseline', summary: 'Baseline skill dan situasi.', quests: [
       ['A01', 'Catat tiga situasi saat kamu ragu memulai percakapan dan apa yang kamu lakukan.'],
       ['A02', 'Uji dirimu: paraphrase satu kali dalam obrolan hari ini dan catat apakah tepat.'],
@@ -62,7 +62,7 @@ export const HABIT_PHASES: Record<LevelCode, HabitPhaseTemplate[]> = {
       ['A03', 'Evaluasi: bandingkan kemampuan menjelaskanmu hari ini dengan minggu pertama.'],
     ] },
   ],
-  FUN: [
+  UTAMA: [
     { key: 'awareness', name: 'Awareness', summary: 'Koneksi, konteks, empati.', quests: [
       ['F01', 'Catat tiga orang di sekitarmu dan satu hal yang kamu ketahui tentang tiap orang.'],
       ['F02', 'Perhatikan siapa yang paling jarang bicara di kelompokmu hari ini.'],
@@ -88,7 +88,7 @@ export const HABIT_PHASES: Record<LevelCode, HabitPhaseTemplate[]> = {
       ['F04', 'Kumpulkan umpan balik peserta dan catat tiga pembelajaran.'],
     ] },
   ],
-  RUN: [
+  MENTOR: [
     { key: 'strategize', name: 'STRATEGIZE', summary: 'Tujuan, audiens, pesan, risiko.', quests: [
       ['R01', 'Tulis tujuan, audiens, dan risiko untuk satu pesan penting minggu ini.'],
       ['R01', 'Rancang dua versi pesan yang sama untuk dua audiens berbeda.'],
@@ -114,7 +114,7 @@ export const HABIT_PHASES: Record<LevelCode, HabitPhaseTemplate[]> = {
       ['R06', 'Tulis evaluasi: kapan kamu perlu mengganti gaya komunikasi dan bagaimana caranya?'],
     ] },
   ],
-  EXPERT: [
+  PERUMUS: [
     { key: 'master', name: 'MASTER', summary: 'Audit, analisis, strategi.', quests: [
       ['E01', 'Audit satu komunikasi pentingmu: tujuan, hasil, bukti, dan pelajaran.'],
       ['E01', 'Analisis satu masalah komunikasi dari sisi audiens, konteks, dan risiko.'],

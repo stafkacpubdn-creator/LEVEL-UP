@@ -2,7 +2,7 @@ import type { LearningModule } from '../../types/learning';
 
 export const EXPERT_MODULES: LearningModule[] = [
   {
-    id: 'E01', level: 'EXPERT', order: 1,
+    id: 'E01', level: 'PERUMUS', order: 1,
     title: 'Communication Mastery',
     hook: 'Penguasaan berarti mampu menganalisis situasi kompleks, membaca risikonya, dan merancang strategi komunikasi yang terukur.',
     keyPoints: [
@@ -28,7 +28,7 @@ export const EXPERT_MODULES: LearningModule[] = [
     microHabit: 'Tinjau satu komunikasi pentingmu hari ini: tulis satu hal yang berhasil dan satu yang perlu diubah.',
   },
   {
-    id: 'E02', level: 'EXPERT', order: 2,
+    id: 'E02', level: 'PERUMUS', order: 2,
     title: 'Mentoring & Coaching Communicators',
     hook: 'Keahlian paling matang terlihat saat kamu membantu orang lain berkembang dengan cara yang sesuai kebutuhan mereka.',
     keyPoints: [
@@ -54,7 +54,7 @@ export const EXPERT_MODULES: LearningModule[] = [
     microHabit: 'Ajukan satu pertanyaan coaching hari ini: "Menurutmu langkah berikutnya apa?".',
   },
   {
-    id: 'E03', level: 'EXPERT', order: 3,
+    id: 'E03', level: 'PERUMUS', order: 3,
     title: 'Facilitation Mastery',
     hook: 'Fasilitasi tingkat mahir mengelola kelompok besar atau beragam, merancang proses, dan mengadaptasinya saat berjalan.',
     keyPoints: [
@@ -80,7 +80,7 @@ export const EXPERT_MODULES: LearningModule[] = [
     microHabit: 'Rancang satu pertemuan hari ini dengan tujuan, alur, dan hasil yang diharapkan di atas kertas.',
   },
   {
-    id: 'E04', level: 'EXPERT', order: 4,
+    id: 'E04', level: 'PERUMUS', order: 4,
     title: 'Communication Leadership & Influence',
     hook: 'Kepemimpinan komunikasi berarti menyampaikan visi, menggerakkan orang, dan menjaga integritas pengaruhmu.',
     keyPoints: [
@@ -106,7 +106,7 @@ export const EXPERT_MODULES: LearningModule[] = [
     microHabit: 'Sampaikan satu pesan hari ini dengan format: mengapa penting, apa yang perlu dilakukan, apa dukungannya.',
   },
   {
-    id: 'E05', level: 'EXPERT', order: 5,
+    id: 'E05', level: 'PERUMUS', order: 5,
     title: 'Communication Systems & Culture',
     hook: 'Komunikasi yang baik bertahan karena sistem: standar, kebiasaan, dan budaya yang menopangnya.',
     keyPoints: [
@@ -132,7 +132,7 @@ export const EXPERT_MODULES: LearningModule[] = [
     microHabit: 'Catat satu kebiasaan komunikasi di timmu hari ini yang bisa dijadikan standar.',
   },
   {
-    id: 'E06', level: 'EXPERT', order: 6,
+    id: 'E06', level: 'PERUMUS', order: 6,
     title: 'Impact, Reflection & Legacy',
     hook: 'Tahap akhir bukan soal seberapa banyak kamu tahu, tetapi dampak apa yang bertahan setelah kamu dan bagaimana ilmunya berpindah.',
     keyPoints: [

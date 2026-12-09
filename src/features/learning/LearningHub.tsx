@@ -36,7 +36,7 @@ export function LearningHub({ isOpen, onClose }: LearningHubProps) {
 
 function HubInner({ onClose }: { onClose: () => void }) {
   const api = useLearningProgress();
-  const [level, setLevel] = useState<LevelCode>('BASIC');
+  const [level, setLevel] = useState<LevelCode>('PEMULA');
   const [tab, setTab] = useState<Tab>('modules');
   const [dataMsg, setDataMsg] = useState('');
   const [confirmReset, setConfirmReset] = useState(false);

@@ -4,7 +4,7 @@ import type { KnowledgeItem } from '../../types/learning';
 type K = [moduleId: string, question: string, options: string[], correct: number, explanation: string];
 
 const raw: Record<LevelCode, K[]> = {
-  BASIC: [
+  PEMULA: [
     ['B01', 'Apa fungsi utama merekam lalu mendengarkan ulang caramu berbicara?',
       ['Menilai suaramu bagus atau jelek', 'Mengamati pola seperti tempo, jeda, dan kata pengisi', 'Menghafal naskah', 'Membandingkan dirimu dengan orang lain'], 1,
       'Rekaman membantu mengamati pola yang bisa dilatih, bukan menghakimi diri.'],
@@ -24,7 +24,7 @@ const raw: Record<LevelCode, K[]> = {
       ['Langsung pergi tanpa pamit', 'Membuka topik baru yang panjang', 'Ucapan terima kasih, ringkasan singkat, atau rencana lanjutan', 'Diam sampai lawan bicara pergi'], 2,
       'Penutup yang jelas dan ramah menjaga kesan positif.'],
   ],
-  ABLE: [
+  MANDIRI: [
     ['A01', 'Cara terbaik menghadapi keraguan saat memulai percakapan adalah...',
       ['Menunggu sampai merasa sepenuhnya percaya diri', 'Menyiapkan kalimat pembuka sederhana dan memulai dengan langkah kecil', 'Menghindari orang baru', 'Menunggu orang lain menyapa duluan'], 1,
       'Percaya diri tumbuh dari tindakan kecil yang diulang.'],
@@ -44,7 +44,7 @@ const raw: Record<LevelCode, K[]> = {
       ['Mengakui bagian yang disetujui lalu menambah atau mengembangkannya', 'Mengulang idenya lalu mengklaimnya', 'Menolaknya dan mengajukan idemu', 'Diam supaya tidak berbeda'], 0,
       'Ide kolektif tumbuh ketika orang merasa ide mereka dihargai.'],
   ],
-  FUN: [
+  UTAMA: [
     ['F01', 'Pintu masuk percakapan yang membangun koneksi biasanya adalah...',
       ['Memamerkan pencapaian', 'Menanyakan data pribadi sensitif', 'Mencari kesamaan atau minat dan menunjukkan rasa ingin tahu yang tulus', 'Membahas keburukan orang lain'], 2,
       'Kesamaan dan rasa ingin tahu tulus membuat orang nyaman.'],
@@ -64,7 +64,7 @@ const raw: Record<LevelCode, K[]> = {
       ['Mencari siapa yang salah', 'Mempelajari apa yang berjalan baik dan apa yang diubah', 'Membagi nilai', 'Menutup proyek secepatnya'], 1,
       'Evaluasi adalah pembelajaran bersama, bukan pengadilan.'],
   ],
-  RUN: [
+  MENTOR: [
     ['R01', 'Langkah pertama komunikasi strategis adalah...',
       ['Menulis pesan seindah mungkin', 'Memilih saluran yang paling populer', 'Menyampaikan semua informasi yang ada', 'Merumuskan tujuan dan memahami audiens'], 3,
       'Tujuan dan audiens menentukan isi, bentuk, dan saluran pesan.'],
@@ -84,7 +84,7 @@ const raw: Record<LevelCode, K[]> = {
       ['Menyesuaikan gaya dengan konteks dan kebutuhan tim', 'Memakai satu gaya yang paling nyaman', 'Mengikuti keinginan orang paling vokal', 'Menunda keputusan sampai semua sepakat'], 0,
       'Konteks yang berubah menuntut gaya yang berubah.'],
   ],
-  EXPERT: [
+  PERUMUS: [
     ['E01', 'Strategi komunikasi tingkat mahir ditandai oleh...',
       ['Pesan yang panjang dan detail', 'Penggunaan saluran sebanyak-banyaknya', 'Analisis multidimensi dan indikator keberhasilan yang terukur', 'Gaya bicara paling karismatik'], 2,
       'Strategi yang baik bisa dievaluasi dengan indikator yang jelas.'],

@@ -2,7 +2,7 @@ import type { LearningModule } from '../../types/learning';
 
 export const BASIC_MODULES: LearningModule[] = [
   {
-    id: 'B01', level: 'BASIC', order: 1,
+    id: 'B01', level: 'PEMULA', order: 1,
     title: 'Mengenal Diri & Pola Komunikasi',
     hook: 'Sebelum memperbaiki cara bicara, kenali dulu cara bicaramu hari ini: apa yang sudah kuat dan apa yang sering luput.',
     keyPoints: [
@@ -28,7 +28,7 @@ export const BASIC_MODULES: LearningModule[] = [
     microHabit: 'Rekam 30 detik tentang harimu, dengarkan sekali, catat satu pola.',
   },
   {
-    id: 'B02', level: 'BASIC', order: 2,
+    id: 'B02', level: 'PEMULA', order: 2,
     title: 'Seni Mendengarkan',
     hook: 'Mendengar itu bukan menunggu giliran bicara. Mendengar adalah memastikan kamu benar-benar paham.',
     keyPoints: [
@@ -54,7 +54,7 @@ export const BASIC_MODULES: LearningModule[] = [
     microHabit: 'Dalam satu obrolan hari ini, rangkum ucapan lawan bicara satu kali sebelum merespons.',
   },
   {
-    id: 'B03', level: 'BASIC', order: 3,
+    id: 'B03', level: 'PEMULA', order: 3,
     title: 'Berbicara dengan Jelas',
     hook: 'Gagasan bagus yang disampaikan berputar-putar akan hilang. Jelas dan ringkas adalah bentuk menghargai pendengar.',
     keyPoints: [
@@ -80,7 +80,7 @@ export const BASIC_MODULES: LearningModule[] = [
     microHabit: 'Jawab satu pertanyaan hari ini dengan pola inti, alasan, contoh dalam 3 kalimat.',
   },
   {
-    id: 'B04', level: 'BASIC', order: 4,
+    id: 'B04', level: 'PEMULA', order: 4,
     title: 'Bahasa Tubuh & Ekspresi',
     hook: 'Tubuhmu ikut bicara. Kalau kata dan ekspresi tidak sejalan, orang cenderung percaya pada ekspresi.',
     keyPoints: [
@@ -106,7 +106,7 @@ export const BASIC_MODULES: LearningModule[] = [
     microHabit: 'Saat menyapa seseorang hari ini, tatap matanya sebentar dan tersenyum tipis.',
   },
   {
-    id: 'B05', level: 'BASIC', order: 5,
+    id: 'B05', level: 'PEMULA', order: 5,
     title: 'Mengenali Emosi & Empati',
     hook: 'Emosi yang tidak dikenali mudah meledak. Emosi yang dikenali bisa dikelola, dan membuatmu lebih peka pada orang lain.',
     keyPoints: [
@@ -132,7 +132,7 @@ export const BASIC_MODULES: LearningModule[] = [
     microHabit: 'Saat emosi muncul hari ini, beri nama emosinya dalam hati sebelum merespons.',
   },
   {
-    id: 'B06', level: 'BASIC', order: 6,
+    id: 'B06', level: 'PEMULA', order: 6,
     title: 'Membangun Interaksi Positif',
     hook: 'Interaksi yang baik punya awal, tengah, dan akhir. Membuka, menjaga, dan menutup percakapan adalah keterampilan yang bisa dilatih.',
     keyPoints: [

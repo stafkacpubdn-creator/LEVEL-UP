@@ -106,7 +106,7 @@ export function analyzeLevel(
   if (arSec) sections.archetype = arSec;
 
   const practiceIds = def.modules.map((m) => m.id);
-  if (level === 'EXPERT') {
+  if (level === 'PERUMUS') {
     const perf = practiceSection(practiceIds.filter((id) => id !== EXPERT_MENTORING_PRACTICE && id !== EXPERT_IMPACT_PRACTICE), practice);
     if (perf) sections.performance = perf;
     const men = practiceSection([EXPERT_MENTORING_PRACTICE], practice);

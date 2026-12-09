@@ -9,11 +9,11 @@ import type { AssessmentSectionId } from '../types/learning';
 export type WeightKey = AssessmentSectionId | 'performance' | 'mentoring' | 'impact';
 
 export const ASSESSMENT_WEIGHTS: Record<LevelCode, Partial<Record<WeightKey, number>>> = {
-  BASIC: { knowledge: 20, self: 25, eq: 20, archetype: 15, performance: 20 },
-  ABLE: { knowledge: 10, self: 10, eq: 10, archetype: 15, performance: 55 },
-  FUN: { knowledge: 10, self: 10, eq: 10, archetype: 15, performance: 55 },
-  RUN: { knowledge: 10, self: 10, eq: 10, archetype: 15, performance: 55 },
-  EXPERT: { knowledge: 10, self: 10, eq: 10, archetype: 10, performance: 35, mentoring: 15, impact: 10 },
+  PEMULA: { knowledge: 20, self: 25, eq: 20, archetype: 15, performance: 20 },
+  MANDIRI: { knowledge: 10, self: 10, eq: 10, archetype: 15, performance: 55 },
+  UTAMA: { knowledge: 10, self: 10, eq: 10, archetype: 15, performance: 55 },
+  MENTOR: { knowledge: 10, self: 10, eq: 10, archetype: 15, performance: 55 },
+  PERUMUS: { knowledge: 10, self: 10, eq: 10, archetype: 10, performance: 35, mentoring: 15, impact: 10 },
 };
 
 /** Target behaviour frequency is "Sering" to "Hampir selalu" (PDF slide 14) => 4/5 => 75/100. */

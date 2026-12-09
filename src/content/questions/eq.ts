@@ -127,7 +127,7 @@ export const EQ_ITEMS: EqItem[] = ([1, 2, 3] as ItemTier[]).flatMap((tier) =>
 );
 
 export function eqTierForLevel(level: LevelCode): ItemTier {
-  return level === 'RUN' ? 2 : level === 'EXPERT' ? 3 : 1;
+  return level === 'MENTOR' ? 2 : level === 'PERUMUS' ? 3 : 1;
 }
 
 export function eqForLevel(level: LevelCode): EqItem[] {

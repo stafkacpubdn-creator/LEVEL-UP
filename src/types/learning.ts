@@ -1,4 +1,4 @@
-import type { LevelCode } from './levelup';
+import type { DomainCode, LevelCode } from './levelup';
 
 /** All authored instrument content is a draft until reviewed (PDF slide 21, step 1). */
 export type ContentStatus = 'DRAFT_FOR_CONTENT_REVIEW';
@@ -12,15 +12,15 @@ export type EqDimensionId =
   | 'empathy'
   | 'social_skills';
 
-/** 1 = foundation (BASIC/ABLE/FUN), 2 = applied (RUN), 3 = expert (EXPERT). */
+/** 1 = foundation (PEMULA/MANDIRI/UTAMA), 2 = applied (MENTOR), 3 = expert (PERUMUS). */
 export type ItemTier = 1 | 2 | 3;
 
 export type RubricLevel = 1 | 2 | 3 | 4;
-export type RubricGroup = 'BASIC_ABLE' | 'FUN_RUN' | 'EXPERT';
+export type RubricGroup = 'PENGKABAR' | 'PEMBINA';
 export type RatedBy = 'self' | 'peer' | 'facilitator';
 
 export interface LearningModule {
-  id: string; // e.g. "B01"
+  id: string; // e.g. "P01"
   level: LevelCode;
   order: number;
   title: string;
@@ -35,10 +35,11 @@ export interface LearningModule {
 
 export interface LevelDefinition {
   code: LevelCode;
+  domain: DomainCode;
   order: number;
   stage: string; // Knowing, Doing, ...
   stageEn: string; // Know Yourself, ...
-  nameId: string; // Dasar, Bisa ...
+  nameId: string; // Pemula, Mandiri, Utama, Mentor, Perumus
   guidingQuestion: string;
   focus: string;
   mainEvidence: string;

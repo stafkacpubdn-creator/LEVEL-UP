@@ -4,11 +4,11 @@ import type { LevelCode } from '../../types/levelup';
 import { Panel, PrimaryButton, GhostButton } from './ui';
 
 const BOOKS: Record<LevelCode, { title: string; subtitle: string; src: string }> = {
-  BASIC: { title: 'Communicator Bible · Kelas Awal', subtitle: 'THE KNOW HOW', src: '/assets/flipbooks/kelas-awal.html' },
-  ABLE: { title: 'Communicator Bible · Kelas Dasar', subtitle: 'THE DO HOW', src: '/assets/flipbooks/kelas-dasar.html' },
-  FUN: { title: 'Communicator Bible · Kelas Bisa', subtitle: 'THE SHOW HOW', src: '/assets/flipbooks/kelas-bisa.html' },
-  RUN: { title: 'Profiling dalam Komunikasi Persuasif', subtitle: 'KELAS MAHIR', src: '/assets/flipbooks/kelas-mahir.html' },
-  EXPERT: { title: 'Lompatan 30 Detik · Kuasai Elevator Pitch', subtitle: 'KELAS PIAWAI', src: '/assets/flipbooks/kelas-piawai.html' },
+  PEMULA: { title: 'Communicator Bible · Pemula', subtitle: 'THE KNOW HOW', src: '/assets/flipbooks/pemula.html' },
+  MANDIRI: { title: 'Communicator Bible · Mandiri', subtitle: 'THE DO HOW', src: '/assets/flipbooks/mandiri.html' },
+  UTAMA: { title: 'Communicator Bible · Utama', subtitle: 'THE SHOW HOW', src: '/assets/flipbooks/utama.html' },
+  MENTOR: { title: 'Profiling dalam Komunikasi Persuasif', subtitle: 'KELAS MENTOR', src: '/assets/flipbooks/mentor.html' },
+  PERUMUS: { title: 'Lompatan 30 Detik · Kuasai Elevator Pitch', subtitle: 'KELAS PERUMUS', src: '/assets/flipbooks/perumus.html' },
 };
 
 function getPresenterImage() {

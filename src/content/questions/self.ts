@@ -3,7 +3,7 @@ import type { SelfItem } from '../../types/learning';
 
 /** Two frequency items per module. Items marked (PDF) come verbatim from the Master Instrumen slides 5 & 14. */
 const raw: Record<LevelCode, Array<[string, string, string]>> = {
-  BASIC: [
+  PEMULA: [
     ['B01', 'Saya menyadari kebiasaan bicara saya (tempo, jeda, kata pengisi).', 'Saya tahu kekuatan dan area pengembangan komunikasi saya.'],
     ['B02', 'Saya merangkum pesan sebelum merespons.', 'Saya menyimak tanpa memotong sampai lawan bicara selesai.'], // (PDF) item 1
     ['B03', 'Saya menyampaikan gagasan dengan inti yang jelas dan ringkas.', 'Saya mengatur tempo dan jeda saat berbicara.'],
@@ -11,7 +11,7 @@ const raw: Record<LevelCode, Array<[string, string, string]>> = {
     ['B05', 'Saya mengenali pemicu emosi saat berkomunikasi.', 'Saya bertanya tentang perasaan orang lain sebelum menilai.'], // (PDF) item 1
     ['B06', 'Saya membuka percakapan dengan sapaan atau pertanyaan terbuka.', 'Saya menutup percakapan dengan ramah dan jelas.'],
   ],
-  ABLE: [
+  MANDIRI: [
     ['A01', 'Saya memulai percakapan dengan orang yang belum akrab.', 'Saya tetap memulai percakapan walau merasa ragu.'],
     ['A02', 'Saya paraphrase untuk memastikan pemahaman.', 'Saya mengecek ketepatan pemahaman saya dengan bertanya.'], // (PDF) item 1
     ['A03', 'Saya menjelaskan ide atau instruksi secara berurutan dan jelas.', 'Saya menyesuaikan penjelasan dengan pemahaman pendengar.'],
@@ -19,7 +19,7 @@ const raw: Record<LevelCode, Array<[string, string, string]>> = {
     ['A05', 'Saya mengungkapkan perasaan dengan cara yang tidak menyalahkan.', 'Saya merespons kritik dengan tenang dan mencari isinya.'],
     ['A06', 'Saya menyumbang ide dan membangun ide orang lain dalam diskusi.', 'Saya menyepakati pembagian tugas dan tenggat dalam kerja bersama.'],
   ],
-  FUN: [
+  UTAMA: [
     ['F01', 'Saya mencari kesamaan atau minat untuk membangun obrolan.', 'Saya mengingat detail kecil dari obrolan sebelumnya.'],
     ['F02', 'Saya mengajak anggota pasif berpartisipasi.', 'Saya memvalidasi perasaan orang lain sebelum memberi solusi.'], // (PDF) item 1
     ['F03', 'Saya memberi apresiasi spesifik kepada orang lain.', 'Saya memakai humor yang tidak merendahkan siapa pun.'],
@@ -27,7 +27,7 @@ const raw: Record<LevelCode, Array<[string, string, string]>> = {
     ['F05', 'Saya mencari kepentingan di balik perbedaan pendapat.', 'Saya menyampaikan perbedaan pendapat tanpa menyerang pribadi.'],
     ['F06', 'Saya menghargai kontribusi beragam dalam kelompok.', 'Saya mengajak evaluasi bersama setelah kegiatan kelompok.'],
   ],
-  RUN: [
+  MENTOR: [
     ['R01', 'Saya merumuskan tujuan dan audiens sebelum menyampaikan pesan penting.', 'Saya mengantisipasi risiko salah paham atau penolakan.'],
     ['R02', 'Saya merespons keberatan dengan alasan dan bukti.', 'Saya menjaga persuasi tetap etis, tanpa menyesatkan atau menekan.'], // (PDF) item 1
     ['R03', 'Saya menetapkan tujuan dan aturan main saat memimpin diskusi.', 'Saya memberi ruang bagi yang pasif dan menata yang dominan.'],
@@ -35,7 +35,7 @@ const raw: Record<LevelCode, Array<[string, string, string]>> = {
     ['R05', 'Saya memberi feedback dengan format situasi, perilaku, dan dampak.', 'Saya memakai pertanyaan coaching sebelum memberi saran.'],
     ['R06', 'Saya menyesuaikan gaya komunikasi dengan situasi dan kesiapan tim.', 'Saya tetap tenang dan terstruktur saat rencana berubah.'],
   ],
-  EXPERT: [
+  PERUMUS: [
     ['E01', 'Saya mengaudit komunikasi dengan bukti sebelum menyusun strategi.', 'Saya menganalisis audiens, konteks, dan risiko secara menyeluruh.'],
     ['E02', 'Saya mendampingi orang lain berdasarkan kebutuhan mereka.', 'Saya mendokumentasikan kemajuan orang yang saya dampingi.'],
     ['E03', 'Saya merancang fasilitasi dengan tujuan, alur, dan rencana cadangan.', 'Saya mengadaptasi proses saat dinamika kelompok berubah.'],

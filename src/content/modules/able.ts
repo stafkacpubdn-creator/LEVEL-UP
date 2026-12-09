@@ -2,7 +2,7 @@ import type { LearningModule } from '../../types/learning';
 
 export const ABLE_MODULES: LearningModule[] = [
   {
-    id: 'A01', level: 'ABLE', order: 1,
+    id: 'A01', level: 'MANDIRI', order: 1,
     title: 'Initiating Communication',
     hook: 'Tahu caranya belum cukup. Level ini tentang berani memulai, bahkan saat belum merasa siap.',
     keyPoints: [
@@ -28,7 +28,7 @@ export const ABLE_MODULES: LearningModule[] = [
     microHabit: 'Sapa satu orang yang belum akrab dengan satu kalimat pembuka hari ini.',
   },
   {
-    id: 'A02', level: 'ABLE', order: 2,
+    id: 'A02', level: 'MANDIRI', order: 2,
     title: 'Active Listening in Action',
     hook: 'Di BASIC kamu belajar konsepnya. Di sini kamu membuktikan pemahamanmu dengan paraphrase dan cek akurasi.',
     keyPoints: [
@@ -54,7 +54,7 @@ export const ABLE_MODULES: LearningModule[] = [
     microHabit: 'Gunakan kalimat "Jadi maksudmu ... ya?" sekali dalam obrolan hari ini.',
   },
   {
-    id: 'A03', level: 'ABLE', order: 3,
+    id: 'A03', level: 'MANDIRI', order: 3,
     title: 'Clear & Effective Speaking',
     hook: 'Menjelaskan ide atau instruksi dengan jelas menghemat waktu semua orang.',
     keyPoints: [
@@ -80,7 +80,7 @@ export const ABLE_MODULES: LearningModule[] = [
     microHabit: 'Jelaskan satu hal kecil hari ini dalam tiga langkah berurutan.',
   },
   {
-    id: 'A04', level: 'ABLE', order: 4,
+    id: 'A04', level: 'MANDIRI', order: 4,
     title: 'Asking & Responding',
     hook: 'Pertanyaan yang baik membuka cerita. Respons yang baik membuat orang mau bercerita lagi.',
     keyPoints: [
@@ -106,7 +106,7 @@ export const ABLE_MODULES: LearningModule[] = [
     microHabit: 'Ajukan satu pertanyaan lanjutan ("Terus gimana?") dalam obrolan hari ini.',
   },
   {
-    id: 'A05', level: 'ABLE', order: 5,
+    id: 'A05', level: 'MANDIRI', order: 5,
     title: 'Emotional Communication',
     hook: 'Mengungkapkan perasaan dan menerima kritik adalah dua sisi dari komunikasi emosional yang sehat.',
     keyPoints: [
@@ -132,7 +132,7 @@ export const ABLE_MODULES: LearningModule[] = [
     microHabit: 'Ungkapkan satu perasaan hari ini dengan format "Aku merasa ... karena ...".',
   },
   {
-    id: 'A06', level: 'ABLE', order: 6,
+    id: 'A06', level: 'MANDIRI', order: 6,
     title: 'Constructive Interaction',
     hook: 'Diskusi dan kerja bersama membutuhkan keterampilan menyumbang ide sekaligus memberi ruang bagi orang lain.',
     keyPoints: [

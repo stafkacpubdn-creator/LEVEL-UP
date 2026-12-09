@@ -2,7 +2,7 @@ import type { LearningModule } from '../../types/learning';
 
 export const RUN_MODULES: LearningModule[] = [
   {
-    id: 'R01', level: 'RUN', order: 1,
+    id: 'R01', level: 'MENTOR', order: 1,
     title: 'Strategic Communication',
     hook: 'Komunikasi strategis dimulai dari pertanyaan: siapa audiensku, apa tujuanku, dan apa risikonya?',
     keyPoints: [
@@ -28,7 +28,7 @@ export const RUN_MODULES: LearningModule[] = [
     microHabit: 'Sebelum mengirim pesan penting hari ini, tulis tujuan dan audiensnya dalam satu kalimat.',
   },
   {
-    id: 'R02', level: 'RUN', order: 2,
+    id: 'R02', level: 'MENTOR', order: 2,
     title: 'Persuasive Communication',
     hook: 'Persuasi yang etis meyakinkan lewat alasan dan bukti, bukan tekanan atau manipulasi.',
     keyPoints: [
@@ -54,7 +54,7 @@ export const RUN_MODULES: LearningModule[] = [
     microHabit: 'Saat mengusulkan sesuatu hari ini, sertakan satu alasan dan satu bukti.',
   },
   {
-    id: 'R03', level: 'RUN', order: 3,
+    id: 'R03', level: 'MENTOR', order: 3,
     title: 'Facilitation & Group Dynamics',
     hook: 'Fasilitator tidak harus paling banyak bicara. Tugasnya membuat diskusi berjalan, adil, dan sampai pada hasil.',
     keyPoints: [
@@ -80,7 +80,7 @@ export const RUN_MODULES: LearningModule[] = [
     microHabit: 'Dalam rapat atau diskusi hari ini, undang satu suara yang belum terdengar.',
   },
   {
-    id: 'R04', level: 'RUN', order: 4,
+    id: 'R04', level: 'MENTOR', order: 4,
     title: 'Conflict Resolution & Negotiation',
     hook: 'Konflik tidak harus dihindari. Dikelola dengan baik, ia bisa menghasilkan kesepakatan yang lebih kuat.',
     keyPoints: [
@@ -106,7 +106,7 @@ export const RUN_MODULES: LearningModule[] = [
     microHabit: 'Saat berbeda kepentingan hari ini, sebutkan dulu kepentingan lawan bicara sebelum milikmu.',
   },
   {
-    id: 'R05', level: 'RUN', order: 5,
+    id: 'R05', level: 'MENTOR', order: 5,
     title: 'Feedback, Coaching & Mentoring',
     hook: 'Feedback yang baik membantu orang tumbuh. Coaching membantu mereka menemukan jawabannya sendiri.',
     keyPoints: [
@@ -132,7 +132,7 @@ export const RUN_MODULES: LearningModule[] = [
     microHabit: 'Berikan satu feedback spesifik yang positif hari ini dengan format situasi-perilaku-dampak.',
   },
   {
-    id: 'R06', level: 'RUN', order: 6,
+    id: 'R06', level: 'MENTOR', order: 6,
     title: 'Adaptive Communication & Leadership',
     hook: 'Pemimpin komunikasi membaca situasi, lalu menyesuaikan gaya: kapan mengarahkan, mendengarkan, atau memberi ruang.',
     keyPoints: [

@@ -125,9 +125,9 @@ export const ARCHETYPE_ITEMS: ArchetypeItem[] = ([1, 2, 3] as ItemTier[]).flatMa
   ),
 );
 
-/** BASIC/ABLE/FUN use tier 1 so growth is comparable across baseline levels; RUN tier 2; EXPERT tier 3. */
+/** PEMULA/MANDIRI/UTAMA use tier 1 so growth is comparable across baseline levels; MENTOR tier 2; PERUMUS tier 3. */
 export function archetypeTierForLevel(level: LevelCode): ItemTier {
-  return level === 'RUN' ? 2 : level === 'EXPERT' ? 3 : 1;
+  return level === 'MENTOR' ? 2 : level === 'PERUMUS' ? 3 : 1;
 }
 
 export function archetypeForLevel(level: LevelCode): ArchetypeItem[] {

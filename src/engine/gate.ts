@@ -50,22 +50,21 @@ export function evaluateGate(level: LevelCode, progress: LevelProgress, analysis
     reinforcement: 'Selesaikan bagian asesmen yang belum terisi. Kamu bisa melanjutkan kapan saja.',
   });
 
-  if (level === 'BASIC') {
+  if (level === 'PEMULA') {
     add({ id: 'modules', label: 'Modul wajib dipelajari', detail: `${modulesDone}/${ids.length} modul ditandai selesai.`, met: modulesDone === ids.length, reinforcement: 'Buka modul yang belum selesai dan tandai selesai setelah kamu mencoba praktiknya.' });
     add({ id: 'skills', label: 'Skill dasar tampak (minimal "Dengan Arahan")', detail: `${ids.filter((id) => practiceAtLeast(progress, id, T.minPracticeForBasic)).length}/${ids.length} praktik; target ${T.basicPracticesAtLevel}.`, met: ids.filter((id) => practiceAtLeast(progress, id, T.minPracticeForBasic)).length >= T.basicPracticesAtLevel, reinforcement: 'Ulangi praktik yang masih "Belum Tampak" dengan panduan langkah di modulnya, lalu nilai ulang.' });
     add({ id: 'habit', label: 'Program Habit Quest berjalan', detail: `${habitDaysLogged(progress)}/${HABIT_DAYS} hari tercatat; target ${T.habitDaysNeeded}. Hari terlewat boleh dikejar.`, met: habitDaysLogged(progress) >= T.habitDaysNeeded, reinforcement: 'Lanjutkan check-in. Hari yang terlewat bisa dicatat belakangan tanpa pengurangan XP.' });
     add({ id: 'reflection', label: 'Refleksi baseline', detail: `${reflectionCount(progress)}/${ids.length} modul punya refleksi; target ${T.reflectionsNeededBasic}.`, met: reflectionCount(progress) >= T.reflectionsNeededBasic, reinforcement: 'Tulis refleksi singkat (minimal beberapa kalimat) di modul yang sudah kamu praktikkan.' });
   }
 
-  if (level === 'ABLE') {
-    add({ id: 'practice_all', label: 'Seluruh skill practice dinilai, tidak ada "Belum Tampak"', detail: `${ratedCount}/${ids.length} dinilai.`, met: ratedCount === ids.length && ids.every((id) => practiceAtLeast(progress, id, 2)), reinforcement: 'Lakukan dan nilai praktik yang belum ada, atau ulangi praktik yang masih "Belum Tampak".' });
+  if (level === 'MANDIRI') {
+    add({ id: 'modules', label: 'Modul wajib dipelajari', detail: `${modulesDone}/${ids.length} modul ditandai selesai.`, met: modulesDone === ids.length, reinforcement: 'Buka modul yang belum selesai dan tandai selesai setelah kamu mencoba praktiknya.' });
     const independent = ids.filter((id) => practiceAtLeast(progress, id, T.independentLevel)).length;
     add({ id: 'independent', label: 'Bukti mandiri', detail: `${independent}/${ids.length} praktik "Mandiri"; target ${T.ableIndependentCount}.`, met: independent >= T.ableIndependentCount, reinforcement: 'Ulangi praktik tanpa melihat panduan, di situasi yang sedikit berbeda, lalu nilai ulang.' });
-    add({ id: 'roleplay', label: 'Role-play kritik/perbedaan terdokumentasi', detail: 'Praktik A05 dinilai minimal "Dengan Arahan" dan punya catatan bukti.', met: practiceAtLeast(progress, 'A05', 2) && hasNote(progress, 'A05'), reinforcement: 'Lakukan role-play dengan teman dan catat apa yang terjadi di kolom bukti A05.' });
     add({ id: 'reflection', label: 'Refleksi tertulis', detail: `${reflectionCount(progress)}/${ids.length} modul; target ${T.reflectionsNeededAble}.`, met: reflectionCount(progress) >= T.reflectionsNeededAble, reinforcement: 'Tambahkan refleksi pada modul yang belum punya catatan.' });
   }
 
-  if (level === 'FUN') {
+  if (level === 'UTAMA') {
     const core = (id: string, label: string) => ({ id: `core_${id}`, label, detail: `${nameOf(id)} dinilai minimal "Mandiri".`, met: practiceAtLeast(progress, id, T.independentLevel), reinforcement: `Ulangi ${MODULE_BY_ID[id].practice.title} dengan orang atau kelompok berbeda dan catat buktinya.` });
     add(core('F02', 'Evidence inklusi dan empati'));
     add(core('F04', 'Evidence trust'));
@@ -76,15 +75,15 @@ export function evaluateGate(level: LevelCode, progress: LevelProgress, analysis
     add({ id: 'reflection', label: 'Refleksi tertulis', detail: `${reflectionCount(progress)}/${ids.length} modul; target ${T.reflectionsNeededAble}.`, met: reflectionCount(progress) >= T.reflectionsNeededAble, reinforcement: 'Tambahkan refleksi pada modul yang belum punya catatan.' });
   }
 
-  if (level === 'RUN') {
+  if (level === 'MENTOR') {
     add({ id: 'sims', label: 'Enam simulasi dinilai (minimal "Dengan Arahan")', detail: `${ids.filter((id) => practiceAtLeast(progress, id, 2)).length}/${ids.length} simulasi.`, met: ids.every((id) => practiceAtLeast(progress, id, 2)), reinforcement: 'Lakukan simulasi yang belum ada, atau ulangi yang masih "Belum Tampak".' });
     const coreIds = ['R01', 'R02', 'R03', 'R04'];
     add({ id: 'core', label: 'Mandiri/adaptif pada kompetensi inti (strategi, persuasi, fasilitasi, negosiasi)', detail: `${coreIds.filter((id) => practiceAtLeast(progress, id, T.expertCoreIndependent)).length}/${coreIds.length} kompetensi inti minimal "Mandiri".`, met: coreIds.every((id) => practiceAtLeast(progress, id, T.expertCoreIndependent)), reinforcement: 'Ulangi simulasi kompetensi inti yang belum "Mandiri" dengan skenario audiens berbeda.' });
     add({ id: 'portfolio', label: 'Portfolio evidence', detail: `${ids.filter((id) => hasNote(progress, id)).length}/${ids.length} simulasi punya catatan bukti.`, met: ids.every((id) => hasNote(progress, id)), reinforcement: 'Lengkapi catatan bukti (strategi, keputusan, kesepakatan, action plan) untuk tiap simulasi.' });
-    add({ id: 'adaptive', label: 'Minimal satu simulasi "Adaptif" (disarankan)', detail: 'Tanda kesiapan menuju EXPERT.', met: ids.some((id) => practiceAtLeast(progress, id, 4)), advisory: true, reinforcement: 'Coba simulasi dengan perubahan situasi di tengah jalan, lalu nilai kemampuan adaptasimu.' });
+    add({ id: 'adaptive', label: 'Minimal satu simulasi "Adaptif" (disarankan)', detail: 'Tanda kesiapan menuju PERUMUS.', met: ids.some((id) => practiceAtLeast(progress, id, 4)), advisory: true, reinforcement: 'Coba simulasi dengan perubahan situasi di tengah jalan, lalu nilai kemampuan adaptasimu.' });
   }
 
-  if (level === 'EXPERT') {
+  if (level === 'PERUMUS') {
     add({ id: 'mentoring', label: 'Mentoring evidence', detail: 'E02 dinilai minimal "Mandiri" dan punya bukti sesi.', met: practiceAtLeast(progress, 'E02', 3) && hasNote(progress, 'E02'), reinforcement: 'Dokumentasikan sedikitnya tiga sesi mentoring (tanpa data sensitif mentee) dan nilai ulang.' });
     add({ id: 'impact', label: 'Impact & Legacy Project', detail: 'E06 dinilai minimal "Mandiri" dan punya bukti dampak.', met: practiceAtLeast(progress, 'E06', 3) && hasNote(progress, 'E06'), reinforcement: 'Lengkapi indikator, bukti dampak, dan dokumen transfer proyekmu.' });
     const rest = ['E01', 'E03', 'E04', 'E05'];
@@ -93,7 +92,7 @@ export function evaluateGate(level: LevelCode, progress: LevelProgress, analysis
     add({ id: 'transfer', label: 'Evaluasi dan transfer pembelajaran', detail: 'Modul E06 selesai dengan refleksi tertulis.', met: !!e06?.done && e06.reflection.trim().length >= MIN_REFLECTION_CHARS, reinforcement: 'Tandai E06 selesai dan tulis refleksi tentang evaluasi serta transfer pembelajaran.' });
   }
 
-  if (level !== 'BASIC') {
+  if (level !== 'PEMULA') {
     add({ id: 'habit_adv', label: 'Habit Quest berjalan (disarankan)', detail: `${habitDaysLogged(progress)}/${HABIT_DAYS} hari tercatat.`, met: habitDaysLogged(progress) >= T.habitDaysNeeded, advisory: true, reinforcement: 'Lanjutkan Habit Quest agar kebiasaan benar-benar menetap.' });
   }
 

@@ -16,40 +16,40 @@ import { RUN_MODULES } from './modules/run';
 /** Source: "LEVEL UP — Master Instrumen 5 Level" slides 2, 3, 9-13. Module texts are DRAFT. */
 export const LEVELS: LevelDefinition[] = [
   {
-    code: 'BASIC', order: 1, stage: 'Knowing', stageEn: 'Know Yourself', nameId: 'AWAL',
+    code: 'PEMULA', domain: 'PENGKABAR', order: 1, stage: 'Knowing', stageEn: 'Know Yourself', nameId: 'Pemula',
     guidingQuestion: 'Bagaimana pola komunikasiku?',
     focus: 'Awareness & baseline',
     mainEvidence: 'Refleksi, rekaman, observasi dasar',
     tagline: 'Mengenali pola komunikasi, emosi, kekuatan dan area pengembangan.',
-    rubricGroup: 'BASIC_ABLE',
+    rubricGroup: 'PENGKABAR',
     finalChallenge: {
-      title: 'Tantangan Akhir AWAL',
+      title: 'Tantangan Akhir Pemula',
       evidence: ['Audit diri', 'Listening/paraphrase', 'Pesan 60 detik', 'Refleksi emosi', 'Interaksi positif'],
       note: 'Baseline rekaman/refleksi, self-assessment, observasi dasar, dan case kritik, cerita, perbedaan pendapat.',
     },
     modules: BASIC_MODULES,
   },
   {
-    code: 'ABLE', order: 2, stage: 'Doing', stageEn: 'Take Action', nameId: 'DASAR',
+    code: 'MANDIRI', domain: 'PENGKABAR', order: 2, stage: 'Doing', stageEn: 'Take Action', nameId: 'Mandiri',
     guidingQuestion: 'Apakah aku mampu melakukannya?',
     focus: 'Skill dalam tindakan',
     mainEvidence: 'Praktik terstruktur dan rubrik',
     tagline: 'Mengubah pengetahuan dasar menjadi keterampilan yang dilakukan mandiri.',
-    rubricGroup: 'BASIC_ABLE',
+    rubricGroup: 'PENGKABAR',
     finalChallenge: {
-      title: 'Tantangan Akhir DASAR',
+      title: 'Tantangan Akhir Mandiri',
       evidence: ['Opening conversation', 'Active listening', 'Clear speaking', 'Questioning', 'Respons kritik', 'Constructive interaction'],
       note: '25 butir archetype, 25 butir EQ, skill practice, role-play dan bukti mandiri.',
     },
     modules: ABLE_MODULES,
   },
   {
-    code: 'FUN', order: 3, stage: 'Connecting', stageEn: 'Make Connections', nameId: 'BISA',
+    code: 'UTAMA', domain: 'PENGKABAR', order: 3, stage: 'Connecting', stageEn: 'Make Connections', nameId: 'Utama',
     guidingQuestion: 'Apakah komunikasiku membangun koneksi?',
     focus: 'Relasi, empati, inklusi',
     mainEvidence: 'Interaksi sosial dan kolaborasi',
     tagline: 'Membangun hubungan, kepercayaan, inklusi, empati dan kolaborasi.',
-    rubricGroup: 'FUN_RUN',
+    rubricGroup: 'PENGKABAR',
     finalChallenge: {
       title: 'Connection Project',
       evidence: ['Kelompok merancang aktivitas', 'Diobservasi: inklusi, empati, trust, konflik, kolaborasi'],
@@ -58,28 +58,28 @@ export const LEVELS: LevelDefinition[] = [
     modules: FUN_MODULES,
   },
   {
-    code: 'RUN', order: 4, stage: 'Applying Adaptively', stageEn: 'Apply Skills', nameId: 'MAHIR',
+    code: 'MENTOR', domain: 'PEMBINA', order: 4, stage: 'Applying Adaptively', stageEn: 'Apply Skills', nameId: 'Mentor',
     guidingQuestion: 'Apakah aku efektif dan adaptif?',
     focus: 'Strategi, fasilitasi, persuasi, konflik',
     mainEvidence: 'Simulasi kompleks',
     tagline: 'Menerapkan komunikasi secara terarah, strategis, efektif dan adaptif.',
-    rubricGroup: 'FUN_RUN',
+    rubricGroup: 'PEMBINA',
     finalChallenge: {
-      title: 'Enam Simulasi MAHIR',
+      title: 'Enam Simulasi Mentor',
       evidence: ['Strategi untuk audiens berbeda', 'Persuasi dan objection', 'Fasilitasi', 'Negosiasi', 'Coaching', 'Adaptive leadership'],
       note: '6 simulasi; evidence strategi, performa, keputusan, agreement dan action plan.',
     },
     modules: RUN_MODULES,
   },
   {
-    code: 'EXPERT', order: 5, stage: 'Developing Others & Impact', stageEn: 'Master Communication', nameId: 'PIAWAI',
+    code: 'PERUMUS', domain: 'PEMBINA', order: 5, stage: 'Developing Others & Impact', stageEn: 'Master Communication', nameId: 'Perumus',
     guidingQuestion: 'Apakah aku mengembangkan orang dan sistem?',
     focus: 'Mastery, mentoring, leadership, impact',
     mainEvidence: 'Proyek autentik dan transfer',
     tagline: 'Mengembangkan komunikator, strategi, budaya, sistem dan dampak berkelanjutan.',
-    rubricGroup: 'EXPERT',
+    rubricGroup: 'PEMBINA',
     finalChallenge: {
-      title: 'Portofolio PIAWAI',
+      title: 'Portofolio Perumus',
       evidence: ['Strategi', 'Mentoring dan coaching', 'Fasilitasi', 'Leadership', 'Culture blueprint', 'Impact project, evaluasi dan transfer'],
       note: 'Portfolio, proyek, bukti mentoring dan impact, evaluasi, refleksi dan transfer pembelajaran.',
     },
@@ -108,19 +108,13 @@ export function nextLevelCode(code: LevelCode): LevelCode | null {
 
 /** Rubric anchors L1-L4 per level group (PDF slide 7). */
 export const RUBRIC_ANCHORS: Record<RubricGroup, Record<RubricLevel, string>> = {
-  BASIC_ABLE: {
+  PENGKABAR: {
     1: 'Belum mengenali atau menunjukkan skill.',
     2: 'Skill dengan panduan.',
     3: 'Mengenali dan menerapkan skill.',
     4: 'Mengintegrasikan skill secara fleksibel.',
   },
-  FUN_RUN: {
-    1: 'Belum membangun koneksi atau menjalankan tugas.',
-    2: 'Interaksi dengan prompt.',
-    3: 'Relasi atau strategi dalam konteks familiar.',
-    4: 'Menyesuaikan respons dengan dinamika.',
-  },
-  EXPERT: {
+  PEMBINA: {
     1: 'Belum mampu merancang, membimbing, mengevaluasi.',
     2: 'Strategi atau mentoring sebagian dengan arahan.',
     3: 'Merancang dan menjalankan secara mandiri.',
@@ -136,34 +130,34 @@ export const RUBRIC_GENERAL: Record<RubricLevel, { name: string; text: string }>
   4: { name: 'Adaptif', text: 'Menyesuaikan strategi dengan konteks, perubahan, dan dinamika berbeda.' },
 };
 
-export const ARCHETYPES: Record<ArchetypeId, { name: string; essence: string; growth: Record<'BASIC' | 'RUN' | 'EXPERT', string>; style: string; stretch: string }> = {
+export const ARCHETYPES: Record<ArchetypeId, { name: string; essence: string; growth: Record<'PEMULA' | 'MANDIRI' | 'UTAMA' | 'MENTOR' | 'PERUMUS', string>; style: string; stretch: string }> = {
   observer: {
     name: 'Observer', essence: 'Mengamati detail dan konteks',
-    growth: { BASIC: 'Mengamati detail dan konteks', RUN: 'Analisis konteks, timing, risiko', EXPERT: 'Analisis multidimensi dan risiko' },
+    growth: { PEMULA: 'Mengamati detail dan konteks', MANDIRI: 'Mengamati detail dan konteks', UTAMA: 'Mengamati detail dan konteks', MENTOR: 'Analisis konteks, timing, risiko', PERUMUS: 'Analisis multidimensi dan risiko' },
     style: 'Kamu cenderung paling nyaman latihan lewat pengamatan dulu. Beri dirimu waktu mencatat sebelum berlatih.',
     stretch: 'Ubah satu pengamatanmu hari ini menjadi satu ucapan langsung kepada seseorang.',
   },
   connector: {
     name: 'Connector', essence: 'Memperhatikan relasi dan perasaan',
-    growth: { BASIC: 'Memperhatikan relasi dan perasaan', RUN: 'Menjembatani kepentingan', EXPERT: 'Mengembangkan kepercayaan dan jaringan' },
+    growth: { PEMULA: 'Memperhatikan relasi dan perasaan', MANDIRI: 'Memperhatikan relasi dan perasaan', UTAMA: 'Memperhatikan relasi dan perasaan', MENTOR: 'Menjembatani kepentingan', PERUMUS: 'Mengembangkan kepercayaan dan jaringan' },
     style: 'Kamu cenderung berkembang lewat latihan bersama orang lain. Ajak satu partner latihan.',
     stretch: 'Sampaikan satu pendapat jujur hari ini, bahkan jika berisiko tidak populer.',
   },
   expressor: {
     name: 'Expressor', essence: 'Aktif mengungkap gagasan',
-    growth: { BASIC: 'Aktif mengungkap gagasan', RUN: 'Persuasi berbasis alasan dan bukti', EXPERT: 'Menyampaikan visi' },
+    growth: { PEMULA: 'Aktif mengungkap gagasan', MANDIRI: 'Aktif mengungkap gagasan', UTAMA: 'Aktif mengungkap gagasan', MENTOR: 'Persuasi berbasis alasan dan bukti', PERUMUS: 'Menyampaikan visi' },
     style: 'Kamu cenderung bersemangat bicara. Latihan terbaik: berbicara lalu sengaja berhenti untuk mendengar.',
     stretch: 'Dalam satu obrolan, tahan diri bicara sampai orang lain selesai dua kali.',
   },
   structurer: {
     name: 'Structurer', essence: 'Sistematis',
-    growth: { BASIC: 'Sistematis', RUN: 'Mengelola alur dan keputusan', EXPERT: 'Membangun sistem, standar, metode' },
+    growth: { PEMULA: 'Sistematis', MANDIRI: 'Sistematis', UTAMA: 'Sistematis', MENTOR: 'Mengelola alur dan keputusan', PERUMUS: 'Membangun sistem, standar, metode' },
     style: 'Kamu cenderung suka rencana. Gunakan daftar periksa kecil untuk setiap latihan.',
     stretch: 'Lakukan satu percakapan tanpa naskah atau rencana, lalu catat apa yang terjadi.',
   },
   initiator: {
     name: 'Initiator', essence: 'Menggerakkan percakapan',
-    growth: { BASIC: 'Menggerakkan percakapan', RUN: 'Koordinasi dan tindakan', EXPERT: 'Menggerakkan perubahan dan penerus' },
+    growth: { PEMULA: 'Menggerakkan percakapan', MANDIRI: 'Menggerakkan percakapan', UTAMA: 'Menggerakkan percakapan', MENTOR: 'Koordinasi dan tindakan', PERUMUS: 'Menggerakkan perubahan dan penerus' },
     style: 'Kamu cenderung cepat memulai. Tambahkan jeda untuk memastikan semua ikut.',
     stretch: 'Biarkan orang lain memulai dan memimpin satu percakapan hari ini, lalu kamu hanya mendukung.',
   },

@@ -2,7 +2,9 @@ export type UserRole = 'PLAYER' | 'FACILITATOR' | 'ADMIN';
 
 export type AuthScreenMode = 'login' | 'signup' | 'forgot';
 
-export type LevelCode = 'BASIC' | 'ABLE' | 'FUN' | 'RUN' | 'EXPERT';
+export type DomainCode = 'PENGKABAR' | 'PEMBINA';
+
+export type LevelCode = 'PEMULA' | 'MANDIRI' | 'UTAMA' | 'MENTOR' | 'PERUMUS';
 
 export type WorldZoneId = 'lounge' | 'discussion' | 'reflection';
 

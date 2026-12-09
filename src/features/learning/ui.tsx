@@ -3,11 +3,11 @@ import type { LevelCode } from '../../types/levelup';
 import { DEVELOPING_SCORE, TARGET_SCORE } from '../../engine/config';
 
 export const LEVEL_STYLE: Record<LevelCode, { text: string; border: string; bg: string; solid: string; bar: string }> = {
-  BASIC: { text: 'text-sky-300', border: 'border-sky-400/50', bg: 'bg-sky-500/10', solid: 'bg-sky-500 text-slate-950', bar: 'bg-sky-400' },
-  ABLE: { text: 'text-emerald-300', border: 'border-emerald-400/50', bg: 'bg-emerald-500/10', solid: 'bg-emerald-500 text-slate-950', bar: 'bg-emerald-400' },
-  FUN: { text: 'text-orange-300', border: 'border-orange-400/50', bg: 'bg-orange-500/10', solid: 'bg-orange-400 text-slate-950', bar: 'bg-orange-400' },
-  RUN: { text: 'text-violet-300', border: 'border-violet-400/50', bg: 'bg-violet-500/10', solid: 'bg-violet-400 text-slate-950', bar: 'bg-violet-400' },
-  EXPERT: { text: 'text-amber-300', border: 'border-amber-400/50', bg: 'bg-amber-500/10', solid: 'bg-amber-400 text-slate-950', bar: 'bg-amber-400' },
+  PEMULA: { text: 'text-sky-300', border: 'border-sky-400/50', bg: 'bg-sky-500/10', solid: 'bg-sky-500 text-slate-950', bar: 'bg-sky-400' },
+  MANDIRI: { text: 'text-emerald-300', border: 'border-emerald-400/50', bg: 'bg-emerald-500/10', solid: 'bg-emerald-500 text-slate-950', bar: 'bg-emerald-400' },
+  UTAMA: { text: 'text-orange-300', border: 'border-orange-400/50', bg: 'bg-orange-500/10', solid: 'bg-orange-400 text-slate-950', bar: 'bg-orange-400' },
+  MENTOR: { text: 'text-violet-300', border: 'border-violet-400/50', bg: 'bg-violet-500/10', solid: 'bg-violet-400 text-slate-950', bar: 'bg-violet-400' },
+  PERUMUS: { text: 'text-amber-300', border: 'border-amber-400/50', bg: 'bg-amber-500/10', solid: 'bg-amber-400 text-slate-950', bar: 'bg-amber-400' },
 };
 
 export function Panel({ children, className = '' }: { children: ReactNode; className?: string }) {

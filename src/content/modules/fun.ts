@@ -2,7 +2,7 @@ import type { LearningModule } from '../../types/learning';
 
 export const FUN_MODULES: LearningModule[] = [
   {
-    id: 'F01', level: 'FUN', order: 1,
+    id: 'F01', level: 'UTAMA', order: 1,
     title: 'The Art of Connection',
     hook: 'Koneksi bukan soal jadi paling populer, tetapi membuat orang merasa dilihat dan nyaman bersamamu.',
     keyPoints: [
@@ -28,7 +28,7 @@ export const FUN_MODULES: LearningModule[] = [
     microHabit: 'Tanyakan satu hal personal yang ringan ke seseorang hari ini, lalu simak jawabannya.',
   },
   {
-    id: 'F02', level: 'FUN', order: 2,
+    id: 'F02', level: 'UTAMA', order: 2,
     title: 'Empathy in Action',
     hook: 'Empati yang tidak diwujudkan hanya perasaan. Di sini kamu belajar menunjukkannya lewat tindakan nyata dan inklusi.',
     keyPoints: [
@@ -54,7 +54,7 @@ export const FUN_MODULES: LearningModule[] = [
     microHabit: 'Ajak satu anggota yang pasif untuk berpendapat dengan cara yang nyaman baginya.',
   },
   {
-    id: 'F03', level: 'FUN', order: 3,
+    id: 'F03', level: 'UTAMA', order: 3,
     title: 'Positive Social Energy',
     hook: 'Energi positif itu menular, tetapi tidak perlu dipaksakan. Humor yang baik menghangatkan, tidak merendahkan.',
     keyPoints: [
@@ -80,7 +80,7 @@ export const FUN_MODULES: LearningModule[] = [
     microHabit: 'Berikan satu apresiasi spesifik ("Aku suka caramu ...") kepada seseorang hari ini.',
   },
   {
-    id: 'F04', level: 'FUN', order: 4,
+    id: 'F04', level: 'UTAMA', order: 4,
     title: 'Trust & Relationship Building',
     hook: 'Kepercayaan dibangun dari hal kecil yang konsisten: menepati janji, jujur, dan menjaga rahasia.',
     keyPoints: [
@@ -106,7 +106,7 @@ export const FUN_MODULES: LearningModule[] = [
     microHabit: 'Tepati satu janji kecil hari ini, atau kabari lebih awal jika tidak bisa.',
   },
   {
-    id: 'F05', level: 'FUN', order: 5,
+    id: 'F05', level: 'UTAMA', order: 5,
     title: 'Navigating Differences',
     hook: 'Perbedaan pandangan dan latar adalah hal wajar dalam kelompok. Cara menanganinya menentukan kualitas hubungan.',
     keyPoints: [
@@ -132,7 +132,7 @@ export const FUN_MODULES: LearningModule[] = [
     microHabit: 'Saat tidak sependapat hari ini, ajukan dulu pertanyaan "Apa yang paling penting buatmu di sini?".',
   },
   {
-    id: 'F06', level: 'FUN', order: 6,
+    id: 'F06', level: 'UTAMA', order: 6,
     title: 'Community & Collaboration',
     hook: 'Kolaborasi yang baik membuat hasil kelompok lebih besar dari jumlah kontribusi individu.',
     keyPoints: [
