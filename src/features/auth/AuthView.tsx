@@ -13,8 +13,8 @@ interface AuthViewProps {
 
 type AuthMode = 'login' | 'register' | 'forgot';
 
-// Ganti ke path file di /public jika sudah tersedia, mis. '/hero-bg.jpg', '/macan-logo.png', '/levelup-logo.png'
-const HERO_IMAGE_URL = '';
+// File berada di public/assets/peace-mission-hero.webp (atau ganti ke '/assets/login-hero-poster.webp')
+const HERO_IMAGE_URL = '/assets/peace-mission-hero.webp';
 const MACAN_LOGO_URL = '';
 const LEVELUP_LOGO_URL = '';
 
@@ -136,21 +136,21 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
 
   return (
     <div className="relative flex min-h-screen w-full flex-col justify-between overflow-hidden bg-[#060E1F] text-slate-100">
-      {/* Latar Belakang */}
+      {/* Latar Belakang Wallpaper dari public/assets */}
       <div className="pointer-events-none absolute inset-0 z-0">
         {HERO_IMAGE_URL ? (
           <img
             src={HERO_IMAGE_URL}
-            alt="Latar Belakang LEVEL UP — MA·CAN"
+            alt="Misi Perdamaian LEVEL UP — MA·CAN"
             loading="eager"
             decoding="async"
-            className="h-full w-full object-cover object-center opacity-75"
+            className="h-full w-full object-cover object-center opacity-80"
           />
         ) : (
           <div className="h-full w-full bg-[radial-gradient(circle_at_68%_32%,rgba(56,189,248,0.22),transparent_42%),radial-gradient(circle_at_20%_25%,rgba(245,184,46,0.16),transparent_38%),linear-gradient(135deg,#050B18_0%,#0B1933_52%,#060E1F_100%)]" />
         )}
-        <div className="absolute inset-0 bg-gradient-to-r from-[#060E1F]/85 via-[#060E1F]/35 to-[#060E1F]/65" />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#050A16]/90 via-transparent to-[#050A16]/65" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#060E1F]/70 via-[#060E1F]/25 to-[#060E1F]/55" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#050A16]/85 via-transparent to-[#050A16]/55" />
       </div>
 
       {/* Header: Logo MA·CAN + LEVEL UP di Kiri, Navigasi + ID di Kanan */}
