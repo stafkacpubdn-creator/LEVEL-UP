@@ -13,7 +13,6 @@ interface AuthViewProps {
 
 type AuthMode = 'login' | 'register' | 'forgot';
 
-// File berada di public/assets/peace-mission-hero.webp (atau ganti ke '/assets/login-hero-poster.webp')
 const HERO_IMAGE_URL = '/assets/peace-mission-hero.webp';
 const MACAN_LOGO_URL = '';
 const LEVELUP_LOGO_URL = '';
@@ -136,21 +135,21 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
 
   return (
     <div className="relative flex min-h-screen w-full flex-col justify-between overflow-hidden bg-[#060E1F] text-slate-100">
-      {/* Latar Belakang Wallpaper dari public/assets */}
+      {/* Latar Belakang Wallpaper */}
       <div className="pointer-events-none absolute inset-0 z-0">
         {HERO_IMAGE_URL ? (
           <img
             src={HERO_IMAGE_URL}
-            alt="Misi Perdamaian LEVEL UP — MA·CAN"
+            alt="Misi Pekabaran LEVEL UP — MA·CAN"
             loading="eager"
             decoding="async"
-            className="h-full w-full object-cover object-center opacity-80"
+            className="h-full w-full object-cover object-center opacity-85"
           />
         ) : (
           <div className="h-full w-full bg-[radial-gradient(circle_at_68%_32%,rgba(56,189,248,0.22),transparent_42%),radial-gradient(circle_at_20%_25%,rgba(245,184,46,0.16),transparent_38%),linear-gradient(135deg,#050B18_0%,#0B1933_52%,#060E1F_100%)]" />
         )}
-        <div className="absolute inset-0 bg-gradient-to-r from-[#060E1F]/70 via-[#060E1F]/25 to-[#060E1F]/55" />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#050A16]/85 via-transparent to-[#050A16]/55" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#060E1F]/65 via-[#060E1F]/20 to-[#060E1F]/45" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#050A16]/80 via-transparent to-[#050A16]/50" />
       </div>
 
       {/* Header: Logo MA·CAN + LEVEL UP di Kiri, Navigasi + ID di Kanan */}
@@ -159,10 +158,10 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
           <div className="flex items-center gap-2.5">
             <MacanEmblem />
             <div className="leading-tight">
-              <div className="text-lg font-extrabold tracking-wide text-white sm:text-xl">
+              <div className="text-lg font-extrabold tracking-wide text-white drop-shadow sm:text-xl">
                 MA·CAN
               </div>
-              <div className="text-[10px] leading-snug text-slate-200/90">
+              <div className="text-[10px] leading-snug text-slate-100/95 drop-shadow">
                 Millah Abraham Communicators
                 <br />
                 Academy Network
@@ -170,13 +169,13 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
             </div>
           </div>
 
-          <div className="hidden h-8 w-px bg-white/20 sm:block" />
+          <div className="hidden h-8 w-px bg-white/25 sm:block" />
 
           <LevelUpBrandMark />
         </div>
 
         <div className="flex items-center gap-4 sm:gap-6">
-          <nav className="hidden items-center gap-5 text-xs font-medium text-slate-200 md:flex">
+          <nav className="hidden items-center gap-5 text-xs font-medium text-slate-100 drop-shadow md:flex">
             <a href="#tentang-misi" className="transition hover:text-amber-300">
               Tentang Misi
             </a>
@@ -188,7 +187,7 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
             </a>
           </nav>
 
-          <div className="rounded-full border border-white/20 bg-white/10 px-3 py-1 text-xs font-semibold text-white backdrop-blur-md">
+          <div className="rounded-full border border-white/20 bg-white/10 px-3 py-1 text-xs font-semibold text-white backdrop-blur-[2px]">
             ID
           </div>
         </div>
@@ -200,20 +199,20 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
         <div className="flex justify-start lg:justify-end">
           <section
             id="tentang-misi"
-            className="max-w-md rounded-2xl border border-white/15 bg-[#081329]/35 px-5 py-4 backdrop-blur-md lg:text-right"
+            className="max-w-md rounded-2xl border border-white/15 bg-[#081329]/15 px-5 py-4 backdrop-blur-[2px] lg:text-right"
           >
             <div
               id="tim-kami"
-              className="text-[11px] font-bold tracking-[0.22em] text-amber-300 uppercase"
+              className="text-[11px] font-bold tracking-[0.22em] text-amber-300 drop-shadow uppercase"
             >
-              MISI PERDAMAIAN
+              MISI PEKABARAN
             </div>
-            <h1 className="mt-1 text-3xl font-black italic tracking-tight text-amber-300 drop-shadow sm:text-4xl">
+            <h1 className="mt-1 text-3xl font-black italic tracking-tight text-amber-300 drop-shadow-[0_2px_10px_rgba(0,0,0,0.75)] sm:text-4xl">
               PERADABAN BARU
             </h1>
             <p
               id="program"
-              className="mt-1.5 text-xs leading-relaxed text-slate-100 sm:text-sm"
+              className="mt-1.5 text-xs leading-relaxed text-white drop-shadow-[0_1px_6px_rgba(0,0,0,0.85)] sm:text-sm"
             >
               Sampaikan Pesan.
               <br />
@@ -224,7 +223,7 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
           </section>
         </div>
 
-        {/* Bagian Bawah: Tombol "KLIK ➔ MASUK" atau Panel Sign In Kecil & Transparan */}
+        {/* Bagian Bawah: Tombol "KLIK ➔ MASUK" atau Panel Sign In Kecil & Sangat Transparan */}
         <div className="flex items-end justify-end">
           <section
             aria-label="Akses Masuk Peserta"
@@ -235,7 +234,7 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
                 type="button"
                 onMouseEnter={() => setIsPanelOpen(true)}
                 onClick={() => setIsPanelOpen(true)}
-                className="group inline-flex items-center gap-2 rounded-full border border-amber-300/60 bg-[#081329]/45 px-4 py-2.5 text-xs font-bold tracking-wider text-amber-200 shadow-lg shadow-black/30 backdrop-blur-md transition hover:scale-[1.02] hover:border-amber-300 hover:bg-amber-400 hover:text-slate-950"
+                className="group inline-flex items-center gap-2 rounded-full border border-amber-300/60 bg-[#081329]/25 px-4 py-2.5 text-xs font-bold tracking-wider text-amber-200 shadow-lg shadow-black/25 backdrop-blur-[2px] transition hover:scale-[1.02] hover:border-amber-300 hover:bg-amber-400 hover:text-slate-950"
               >
                 <span>KLIK</span>
                 <span aria-hidden="true" className="text-sm leading-none">
@@ -244,9 +243,9 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
                 <span>MASUK</span>
               </button>
             ) : (
-              <div className="w-full max-w-[320px] rounded-2xl border border-amber-300/35 bg-[#081329]/35 p-4 shadow-2xl shadow-black/45 backdrop-blur-md">
-                <div className="mb-3 flex items-center justify-between gap-2 border-b border-white/10 pb-2">
-                  <h2 className="text-xs font-bold tracking-[0.16em] text-amber-300 uppercase">
+              <div className="w-full max-w-[320px] rounded-2xl border border-amber-300/35 bg-[#081329]/15 p-4 shadow-xl shadow-black/30 backdrop-blur-[2px]">
+                <div className="mb-3 flex items-center justify-between gap-2 border-b border-white/15 pb-2">
+                  <h2 className="text-xs font-bold tracking-[0.16em] text-amber-300 drop-shadow uppercase">
                     {mode === 'login' && 'MASUK KE LEVEL UP'}
                     {mode === 'register' && 'DAFTAR AKUN PESERTA'}
                     {mode === 'forgot' && 'PULIHKAN KATA SANDI'}
@@ -255,7 +254,7 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
                   <button
                     type="button"
                     onClick={() => setIsPanelOpen(false)}
-                    className="rounded-md border border-white/15 bg-white/10 px-2 py-0.5 text-[10px] font-medium text-slate-100 transition hover:bg-white/20 hover:text-white"
+                    className="rounded-md border border-white/20 bg-white/10 px-2 py-0.5 text-[10px] font-medium text-white transition hover:bg-white/20"
                   >
                     Tutup
                   </button>
@@ -264,7 +263,7 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
                 <form onSubmit={handleSubmit} className="space-y-2.5">
                   {mode === 'register' && (
                     <div>
-                      <label className="mb-1 block text-[11px] font-medium text-slate-100">
+                      <label className="mb-1 block text-[11px] font-medium text-white drop-shadow">
                         Nama Lengkap
                       </label>
                       <input
@@ -272,13 +271,13 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
                         value={fullName}
                         onChange={(e) => setFullName(e.target.value)}
                         placeholder="Nama Lengkap Peserta"
-                        className="w-full rounded-lg border border-white/20 bg-[#050C1A]/45 px-3 py-2 text-xs text-white placeholder-slate-200/60 outline-none backdrop-blur-sm transition focus:border-amber-400"
+                        className="w-full rounded-lg border border-white/25 bg-[#050C1A]/20 px-3 py-2 text-xs text-white placeholder-slate-200/75 outline-none transition focus:border-amber-400 focus:bg-[#050C1A]/40"
                       />
                     </div>
                   )}
 
                   <div>
-                    <label className="mb-1 block text-[11px] font-medium text-slate-100">
+                    <label className="mb-1 block text-[11px] font-medium text-white drop-shadow">
                       {mode === 'forgot'
                         ? 'Email Peserta'
                         : 'Email atau Nama Pengguna'}
@@ -292,13 +291,13 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
                           ? 'nama@email.com'
                           : 'Email atau Nama Pengguna'
                       }
-                      className="w-full rounded-lg border border-white/20 bg-[#050C1A]/45 px-3 py-2 text-xs text-white placeholder-slate-200/60 outline-none backdrop-blur-sm transition focus:border-amber-400"
+                      className="w-full rounded-lg border border-white/25 bg-[#050C1A]/20 px-3 py-2 text-xs text-white placeholder-slate-200/75 outline-none transition focus:border-amber-400 focus:bg-[#050C1A]/40"
                     />
                   </div>
 
                   {mode !== 'forgot' && (
                     <div>
-                      <label className="mb-1 block text-[11px] font-medium text-slate-100">
+                      <label className="mb-1 block text-[11px] font-medium text-white drop-shadow">
                         Kata Sandi
                       </label>
                       <div className="relative">
@@ -307,12 +306,12 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
                           value={password}
                           onChange={(e) => setPassword(e.target.value)}
                           placeholder="Kata Sandi"
-                          className="w-full rounded-lg border border-white/20 bg-[#050C1A]/45 px-3 py-2 pr-8 text-xs text-white placeholder-slate-200/60 outline-none backdrop-blur-sm transition focus:border-amber-400"
+                          className="w-full rounded-lg border border-white/25 bg-[#050C1A]/20 px-3 py-2 pr-8 text-xs text-white placeholder-slate-200/75 outline-none transition focus:border-amber-400 focus:bg-[#050C1A]/40"
                         />
                         <button
                           type="button"
                           onClick={() => setShowPassword((prev) => !prev)}
-                          className="absolute inset-y-0 right-0 flex items-center pr-2.5 text-slate-200/80 hover:text-white"
+                          className="absolute inset-y-0 right-0 flex items-center pr-2.5 text-slate-100/85 hover:text-white"
                           aria-label={
                             showPassword
                               ? 'Sembunyikan kata sandi'
@@ -330,13 +329,13 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
                   )}
 
                   {mode === 'login' && (
-                    <div className="flex items-center justify-between pt-0.5 text-[11px]">
-                      <label className="inline-flex cursor-pointer items-center gap-1.5 text-slate-100/90">
+                    <div className="flex items-center justify-between pt-0.5 text-[11px] drop-shadow">
+                      <label className="inline-flex cursor-pointer items-center gap-1.5 text-white">
                         <input
                           type="checkbox"
                           checked={rememberMe}
                           onChange={(e) => setRememberMe(e.target.checked)}
-                          className="h-3 w-3 rounded border-white/25 bg-[#050C1A]/50 accent-amber-400"
+                          className="h-3 w-3 rounded border-white/30 bg-[#050C1A]/30 accent-amber-400"
                         />
                         <span>Ingat saya</span>
                       </label>
@@ -352,7 +351,7 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
                   )}
 
                   {statusMessage && (
-                    <div className="rounded-lg border border-amber-400/35 bg-amber-400/15 px-2.5 py-1.5 text-[11px] text-amber-100">
+                    <div className="rounded-lg border border-amber-400/35 bg-amber-400/20 px-2.5 py-1.5 text-[11px] text-amber-100">
                       {statusMessage}
                     </div>
                   )}
@@ -375,7 +374,7 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
                   </button>
                 </form>
 
-                <div className="mt-2.5 border-t border-white/15 pt-2 text-center text-[11px] text-slate-100/90">
+                <div className="mt-2.5 border-t border-white/15 pt-2 text-center text-[11px] text-white drop-shadow">
                   {mode === 'login' ? (
                     <>
                       Belum punya akun?{' '}
@@ -404,8 +403,8 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
       </main>
 
       {/* Bilah Bawah Pilar */}
-      <footer className="relative z-30 border-t border-white/15 bg-[#050A16]/55 px-5 py-3 pr-28 text-[11px] tracking-wider text-slate-200 backdrop-blur-md sm:px-8 sm:pr-36">
-        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2">
+      <footer className="relative z-30 border-t border-white/15 bg-[#050A16]/25 px-5 py-3 pr-28 text-[11px] tracking-wider text-white backdrop-blur-[2px] sm:px-8 sm:pr-36">
+        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2 drop-shadow">
           <div className="flex flex-wrap items-center gap-x-4 gap-y-1 font-semibold">
             <span>AMATI</span>
             <span>·</span>
