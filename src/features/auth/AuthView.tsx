@@ -4,7 +4,7 @@
  */
 
 import { useEffect, useState, type FormEvent } from 'react';
-import { Eye, EyeOff, ArrowRight, Sparkles, ShieldCheck } from 'lucide-react';
+import { Eye, EyeOff, ArrowRight } from 'lucide-react';
 import type { DemoSession, UserRole } from '../../types/levelup';
 
 interface AuthViewProps {
@@ -13,9 +13,77 @@ interface AuthViewProps {
 
 type AuthMode = 'login' | 'register' | 'forgot';
 
-const HERO_IMAGE_URL =
-  'https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1600&q=75';
-const HERO_IMAGE_ALT = 'Kolaborasi Komunikator Muda LEVEL UP';
+// Ganti ke path file di /public jika sudah tersedia, mis. '/hero-bg.jpg', '/macan-logo.png', '/levelup-logo.png'
+const HERO_IMAGE_URL = '';
+const MACAN_LOGO_URL = '';
+const LEVELUP_LOGO_URL = '';
+
+function MacanEmblem() {
+  if (MACAN_LOGO_URL) {
+    return (
+      <img
+        src={MACAN_LOGO_URL}
+        alt="Logo MA·CAN"
+        className="h-9 w-auto object-contain"
+      />
+    );
+  }
+
+  return (
+    <svg
+      viewBox="0 0 64 40"
+      className="h-8 w-auto shrink-0"
+      aria-label="Logo MA·CAN"
+      fill="none"
+    >
+      <path
+        d="M4 34L15 8L26 27L37 8L48 27L59 8"
+        stroke="#F5B82E"
+        strokeWidth="5.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M15 34L21 20L27 34M37 34L43 20L49 34"
+        stroke="#F5B82E"
+        strokeWidth="4"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
+
+function LevelUpBrandMark() {
+  if (LEVELUP_LOGO_URL) {
+    return (
+      <img
+        src={LEVELUP_LOGO_URL}
+        alt="Logo LEVEL UP"
+        className="h-9 w-auto object-contain"
+      />
+    );
+  }
+
+  return (
+    <div className="leading-none">
+      <div className="relative inline-flex items-baseline gap-0.5 text-xl font-black italic tracking-wider text-white sm:text-2xl">
+        <span className="text-amber-400">LEV</span>
+        <span className="text-amber-300">EL</span>
+        <span className="ml-0.5 text-white">UP</span>
+        <span
+          aria-hidden="true"
+          className="ml-1 inline-block text-xs not-italic text-amber-400"
+        >
+          ★
+        </span>
+      </div>
+      <div className="mt-0.5 text-[9px] font-semibold tracking-[0.2em] text-slate-200/90 uppercase">
+        COMMUNICATOR SPECIAL UNIT
+      </div>
+    </div>
+  );
+}
 
 export function AuthView({ onEnterDemo }: AuthViewProps) {
   const [isPanelOpen, setIsPanelOpen] = useState(false);
@@ -67,267 +135,278 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
   };
 
   return (
-    <div className="relative flex min-h-screen w-full flex-col justify-between overflow-hidden bg-[#070D1A] text-slate-100">
-      {/* Latar Belakang Foto Ringan */}
+    <div className="relative flex min-h-screen w-full flex-col justify-between overflow-hidden bg-[#060E1F] text-slate-100">
+      {/* Latar Belakang */}
       <div className="pointer-events-none absolute inset-0 z-0">
-        <img
-          src={HERO_IMAGE_URL}
-          alt={HERO_IMAGE_ALT}
-          loading="eager"
-          decoding="async"
-          className="h-full w-full object-cover object-center opacity-65"
-        />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#070D1A]/80 via-[#070D1A]/40 to-[#070D1A]/55" />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#070D1A]/90 via-transparent to-[#070D1A]/55" />
+        {HERO_IMAGE_URL ? (
+          <img
+            src={HERO_IMAGE_URL}
+            alt="Latar Belakang LEVEL UP — MA·CAN"
+            loading="eager"
+            decoding="async"
+            className="h-full w-full object-cover object-center opacity-75"
+          />
+        ) : (
+          <div className="h-full w-full bg-[radial-gradient(circle_at_68%_32%,rgba(56,189,248,0.22),transparent_42%),radial-gradient(circle_at_20%_25%,rgba(245,184,46,0.16),transparent_38%),linear-gradient(135deg,#050B18_0%,#0B1933_52%,#060E1F_100%)]" />
+        )}
+        <div className="absolute inset-0 bg-gradient-to-r from-[#060E1F]/85 via-[#060E1F]/35 to-[#060E1F]/65" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#050A16]/90 via-transparent to-[#050A16]/65" />
       </div>
 
-      {/* Bilah Atas Ringkas */}
-      <header className="relative z-20 mx-auto flex w-full max-w-7xl items-center justify-between px-5 py-4 sm:px-8">
-        <div className="flex items-center gap-3">
-          <div className="flex h-9 w-9 items-center justify-center rounded-lg border border-amber-400/40 bg-amber-400/15 font-bold text-amber-300">
-            M
-          </div>
-          <div>
-            <div className="text-sm font-bold tracking-wider text-white">
-              LEVEL UP
+      {/* Header: Logo MA·CAN + LEVEL UP di Kiri, Navigasi + ID di Kanan */}
+      <header className="relative z-20 mx-auto flex w-full max-w-7xl items-center justify-between gap-4 px-5 py-4 sm:px-8">
+        <div className="flex flex-wrap items-center gap-3 sm:gap-4">
+          <div className="flex items-center gap-2.5">
+            <MacanEmblem />
+            <div className="leading-tight">
+              <div className="text-lg font-extrabold tracking-wide text-white sm:text-xl">
+                MA·CAN
+              </div>
+              <div className="text-[10px] leading-snug text-slate-200/90">
+                Millah Abraham Communicators
+                <br />
+                Academy Network
+              </div>
             </div>
-            <div className="text-[10px] tracking-widest text-amber-300/90 uppercase">
-              UNIT KHUSUS KOMUNIKATOR · MA·CAN
-            </div>
           </div>
+
+          <div className="hidden h-8 w-px bg-white/20 sm:block" />
+
+          <LevelUpBrandMark />
         </div>
 
-        <nav className="hidden items-center gap-6 text-xs font-medium text-slate-200 md:flex">
-          <a href="#tentang-misi" className="transition hover:text-amber-300">
-            Tentang Misi
-          </a>
-          <a href="#tim-kami" className="transition hover:text-amber-300">
-            Tim Kami
-          </a>
-          <a href="#program" className="transition hover:text-amber-300">
-            Program
-          </a>
-        </nav>
+        <div className="flex items-center gap-4 sm:gap-6">
+          <nav className="hidden items-center gap-5 text-xs font-medium text-slate-200 md:flex">
+            <a href="#tentang-misi" className="transition hover:text-amber-300">
+              Tentang Misi
+            </a>
+            <a href="#tim-kami" className="transition hover:text-amber-300">
+              Tim Kami
+            </a>
+            <a href="#program" className="transition hover:text-amber-300">
+              Program
+            </a>
+          </nav>
 
-        <div className="rounded-full border border-white/20 bg-white/10 px-3 py-1 text-xs font-semibold text-slate-100 backdrop-blur-md">
-          ID
+          <div className="rounded-full border border-white/20 bg-white/10 px-3 py-1 text-xs font-semibold text-white backdrop-blur-md">
+            ID
+          </div>
         </div>
       </header>
 
       {/* Konten Utama */}
-      <main className="relative z-20 mx-auto flex w-full max-w-7xl flex-1 flex-col justify-between gap-8 px-5 py-6 sm:px-8 lg:flex-row lg:items-end lg:py-10">
-        {/* Teks Misi Kiri Bawah */}
-        <section
-          id="tentang-misi"
-          className="max-w-xl space-y-3 rounded-2xl border border-white/15 bg-[#091224]/35 p-5 shadow-lg shadow-black/25 backdrop-blur-md sm:p-6"
-        >
-          <div className="inline-flex items-center gap-2 text-xs font-semibold tracking-widest text-amber-300 uppercase">
-            <Sparkles className="h-3.5 w-3.5" />
-            <span>MISI PERDAMAIAN</span>
-          </div>
-          <h1
-            id="tim-kami"
-            className="text-3xl font-extrabold tracking-tight text-white drop-shadow sm:text-5xl"
+      <main className="relative z-20 mx-auto flex w-full max-w-7xl flex-1 flex-col justify-between gap-8 px-5 py-4 sm:px-8 lg:py-6">
+        {/* Blok Judul Misi di Kanan Atas */}
+        <div className="flex justify-start lg:justify-end">
+          <section
+            id="tentang-misi"
+            className="max-w-md rounded-2xl border border-white/15 bg-[#081329]/35 px-5 py-4 backdrop-blur-md lg:text-right"
           >
-            PERADABAN BARU
-          </h1>
-          <p id="program" className="text-sm leading-relaxed text-slate-100 sm:text-base">
-            Sampaikan Pesan. Bangun Pemahaman. Majukan Peradaban.
-          </p>
-        </section>
-
-        {/* Tombol Ringkas "KLIK ➔ MASUK" atau Panel Sign In Kecil & Sangat Transparan */}
-        <section className="flex flex-col items-start lg:items-end">
-          {!isPanelOpen ? (
-            <button
-              type="button"
-              onClick={() => setIsPanelOpen(true)}
-              className="group inline-flex items-center gap-2 rounded-full border border-amber-300/50 bg-[#0A1428]/45 px-4 py-2.5 text-xs font-bold tracking-wider text-amber-200 shadow-lg shadow-black/25 backdrop-blur-md transition hover:scale-[1.02] hover:border-amber-300 hover:bg-amber-400 hover:text-slate-950"
+            <div
+              id="tim-kami"
+              className="text-[11px] font-bold tracking-[0.22em] text-amber-300 uppercase"
             >
-              <span>KLIK</span>
-              <span aria-hidden="true" className="text-sm leading-none">
-                ➔
-              </span>
-              <span>MASUK</span>
-            </button>
-          ) : (
-            <div className="w-full max-w-[325px] rounded-xl border border-white/20 bg-[#0A1428]/35 p-4 shadow-xl shadow-black/35 backdrop-blur-md">
-              <div className="mb-3 flex items-start justify-between gap-2">
-                <div>
-                  <div className="inline-flex items-center gap-1 text-[10px] font-semibold tracking-wider text-amber-300 uppercase">
-                    <ShieldCheck className="h-3 w-3" />
-                    <span>AKSES PESERTA</span>
-                  </div>
-                  <h2 className="mt-0.5 text-base font-bold text-white">
+              MISI PERDAMAIAN
+            </div>
+            <h1 className="mt-1 text-3xl font-black italic tracking-tight text-amber-300 drop-shadow sm:text-4xl">
+              PERADABAN BARU
+            </h1>
+            <p
+              id="program"
+              className="mt-1.5 text-xs leading-relaxed text-slate-100 sm:text-sm"
+            >
+              Sampaikan Pesan.
+              <br />
+              Bangun Pemahaman.
+              <br />
+              Majukan Peradaban.
+            </p>
+          </section>
+        </div>
+
+        {/* Bagian Bawah: Tombol "KLIK ➔ MASUK" atau Panel Sign In Kecil & Transparan */}
+        <div className="flex items-end justify-end">
+          <section
+            aria-label="Akses Masuk Peserta"
+            className="flex flex-col items-end"
+          >
+            {!isPanelOpen ? (
+              <button
+                type="button"
+                onMouseEnter={() => setIsPanelOpen(true)}
+                onClick={() => setIsPanelOpen(true)}
+                className="group inline-flex items-center gap-2 rounded-full border border-amber-300/60 bg-[#081329]/45 px-4 py-2.5 text-xs font-bold tracking-wider text-amber-200 shadow-lg shadow-black/30 backdrop-blur-md transition hover:scale-[1.02] hover:border-amber-300 hover:bg-amber-400 hover:text-slate-950"
+              >
+                <span>KLIK</span>
+                <span aria-hidden="true" className="text-sm leading-none">
+                  ➔
+                </span>
+                <span>MASUK</span>
+              </button>
+            ) : (
+              <div className="w-full max-w-[320px] rounded-2xl border border-amber-300/35 bg-[#081329]/35 p-4 shadow-2xl shadow-black/45 backdrop-blur-md">
+                <div className="mb-3 flex items-center justify-between gap-2 border-b border-white/10 pb-2">
+                  <h2 className="text-xs font-bold tracking-[0.16em] text-amber-300 uppercase">
                     {mode === 'login' && 'MASUK KE LEVEL UP'}
                     {mode === 'register' && 'DAFTAR AKUN PESERTA'}
                     {mode === 'forgot' && 'PULIHKAN KATA SANDI'}
                   </h2>
-                  <p className="mt-0.5 text-[11px] leading-snug text-slate-100/85">
-                    {mode === 'login' &&
-                      'Masuk untuk melanjutkan perjalanan belajar Anda.'}
-                    {mode === 'register' &&
-                      'Buat profil peserta baru untuk memulai latihan.'}
-                    {mode === 'forgot' &&
-                      'Masukkan email peserta untuk mengatur ulang kata sandi.'}
-                  </p>
+
+                  <button
+                    type="button"
+                    onClick={() => setIsPanelOpen(false)}
+                    className="rounded-md border border-white/15 bg-white/10 px-2 py-0.5 text-[10px] font-medium text-slate-100 transition hover:bg-white/20 hover:text-white"
+                  >
+                    Tutup
+                  </button>
                 </div>
 
-                <button
-                  type="button"
-                  onClick={() => setIsPanelOpen(false)}
-                  className="shrink-0 rounded-md border border-white/20 bg-white/10 px-2 py-0.5 text-[11px] font-medium text-slate-100 transition hover:bg-white/20 hover:text-white"
-                  title="Perkecil panel masuk"
-                >
-                  Perkecil
-                </button>
-              </div>
+                <form onSubmit={handleSubmit} className="space-y-2.5">
+                  {mode === 'register' && (
+                    <div>
+                      <label className="mb-1 block text-[11px] font-medium text-slate-100">
+                        Nama Lengkap
+                      </label>
+                      <input
+                        type="text"
+                        value={fullName}
+                        onChange={(e) => setFullName(e.target.value)}
+                        placeholder="Nama Lengkap Peserta"
+                        className="w-full rounded-lg border border-white/20 bg-[#050C1A]/45 px-3 py-2 text-xs text-white placeholder-slate-200/60 outline-none backdrop-blur-sm transition focus:border-amber-400"
+                      />
+                    </div>
+                  )}
 
-              <form onSubmit={handleSubmit} className="space-y-2.5">
-                {mode === 'register' && (
                   <div>
                     <label className="mb-1 block text-[11px] font-medium text-slate-100">
-                      Nama Lengkap Peserta
+                      {mode === 'forgot'
+                        ? 'Email Peserta'
+                        : 'Email atau Nama Pengguna'}
                     </label>
                     <input
                       type="text"
-                      value={fullName}
-                      onChange={(e) => setFullName(e.target.value)}
-                      placeholder="Contoh: Raka Pratama"
-                      className="w-full rounded-lg border border-white/20 bg-[#060C18]/45 px-3 py-2 text-xs text-white placeholder-slate-200/65 outline-none backdrop-blur-sm transition focus:border-amber-400"
+                      value={identifier}
+                      onChange={(e) => setIdentifier(e.target.value)}
+                      placeholder={
+                        mode === 'forgot'
+                          ? 'nama@email.com'
+                          : 'Email atau Nama Pengguna'
+                      }
+                      className="w-full rounded-lg border border-white/20 bg-[#050C1A]/45 px-3 py-2 text-xs text-white placeholder-slate-200/60 outline-none backdrop-blur-sm transition focus:border-amber-400"
                     />
                   </div>
-                )}
 
-                <div>
-                  <label className="mb-1 block text-[11px] font-medium text-slate-100">
-                    {mode === 'forgot'
-                      ? 'Alamat Email Peserta'
-                      : 'Email atau Nama Pengguna'}
-                  </label>
-                  <input
-                    type="text"
-                    value={identifier}
-                    onChange={(e) => setIdentifier(e.target.value)}
-                    placeholder={
-                      mode === 'forgot'
-                        ? 'nama@email.com'
-                        : 'Email atau Nama Pengguna'
-                    }
-                    className="w-full rounded-lg border border-white/20 bg-[#060C18]/45 px-3 py-2 text-xs text-white placeholder-slate-200/65 outline-none backdrop-blur-sm transition focus:border-amber-400"
-                  />
-                </div>
+                  {mode !== 'forgot' && (
+                    <div>
+                      <label className="mb-1 block text-[11px] font-medium text-slate-100">
+                        Kata Sandi
+                      </label>
+                      <div className="relative">
+                        <input
+                          type={showPassword ? 'text' : 'password'}
+                          value={password}
+                          onChange={(e) => setPassword(e.target.value)}
+                          placeholder="Kata Sandi"
+                          className="w-full rounded-lg border border-white/20 bg-[#050C1A]/45 px-3 py-2 pr-8 text-xs text-white placeholder-slate-200/60 outline-none backdrop-blur-sm transition focus:border-amber-400"
+                        />
+                        <button
+                          type="button"
+                          onClick={() => setShowPassword((prev) => !prev)}
+                          className="absolute inset-y-0 right-0 flex items-center pr-2.5 text-slate-200/80 hover:text-white"
+                          aria-label={
+                            showPassword
+                              ? 'Sembunyikan kata sandi'
+                              : 'Lihat kata sandi'
+                          }
+                        >
+                          {showPassword ? (
+                            <EyeOff className="h-3.5 w-3.5" />
+                          ) : (
+                            <Eye className="h-3.5 w-3.5" />
+                          )}
+                        </button>
+                      </div>
+                    </div>
+                  )}
 
-                {mode !== 'forgot' && (
-                  <div>
-                    <label className="mb-1 block text-[11px] font-medium text-slate-100">
-                      Kata Sandi
-                    </label>
-                    <div className="relative">
-                      <input
-                        type={showPassword ? 'text' : 'password'}
-                        value={password}
-                        onChange={(e) => setPassword(e.target.value)}
-                        placeholder="Kata Sandi"
-                        className="w-full rounded-lg border border-white/20 bg-[#060C18]/45 px-3 py-2 pr-8 text-xs text-white placeholder-slate-200/65 outline-none backdrop-blur-sm transition focus:border-amber-400"
-                      />
+                  {mode === 'login' && (
+                    <div className="flex items-center justify-between pt-0.5 text-[11px]">
+                      <label className="inline-flex cursor-pointer items-center gap-1.5 text-slate-100/90">
+                        <input
+                          type="checkbox"
+                          checked={rememberMe}
+                          onChange={(e) => setRememberMe(e.target.checked)}
+                          className="h-3 w-3 rounded border-white/25 bg-[#050C1A]/50 accent-amber-400"
+                        />
+                        <span>Ingat saya</span>
+                      </label>
+
                       <button
                         type="button"
-                        onClick={() => setShowPassword((prev) => !prev)}
-                        className="absolute inset-y-0 right-0 flex items-center pr-2.5 text-slate-200/80 hover:text-white"
-                        aria-label={
-                          showPassword
-                            ? 'Sembunyikan kata sandi'
-                            : 'Lihat kata sandi'
-                        }
+                        onClick={() => setMode('forgot')}
+                        className="font-medium text-amber-300 hover:underline"
                       >
-                        {showPassword ? (
-                          <EyeOff className="h-3.5 w-3.5" />
-                        ) : (
-                          <Eye className="h-3.5 w-3.5" />
-                        )}
+                        Lupa kata sandi?
                       </button>
                     </div>
-                  </div>
-                )}
+                  )}
 
-                {mode === 'login' && (
-                  <div className="flex items-center justify-between pt-0.5 text-[11px]">
-                    <label className="inline-flex cursor-pointer items-center gap-1.5 text-slate-100/90">
-                      <input
-                        type="checkbox"
-                        checked={rememberMe}
-                        onChange={(e) => setRememberMe(e.target.checked)}
-                        className="h-3 w-3 rounded border-white/25 bg-[#060C18]/50 accent-amber-400"
-                      />
-                      <span>Ingat saya</span>
-                    </label>
+                  {statusMessage && (
+                    <div className="rounded-lg border border-amber-400/35 bg-amber-400/15 px-2.5 py-1.5 text-[11px] text-amber-100">
+                      {statusMessage}
+                    </div>
+                  )}
 
+                  <button
+                    type="submit"
+                    disabled={isSubmitting}
+                    className="mt-1 flex w-full items-center justify-center gap-1.5 rounded-lg bg-gradient-to-r from-amber-400 to-amber-300 px-3.5 py-2 text-xs font-extrabold tracking-wide text-slate-950 shadow transition hover:brightness-105 disabled:opacity-60"
+                  >
+                    <span>
+                      {isSubmitting
+                        ? 'MEMPROSES...'
+                        : mode === 'login'
+                          ? 'MASUK KE AKADEMI'
+                          : mode === 'register'
+                            ? 'DAFTAR PESERTA'
+                            : 'KIRIM TAUTAN'}
+                    </span>
+                    <ArrowRight className="h-3.5 w-3.5" />
+                  </button>
+                </form>
+
+                <div className="mt-2.5 border-t border-white/15 pt-2 text-center text-[11px] text-slate-100/90">
+                  {mode === 'login' ? (
+                    <>
+                      Belum punya akun?{' '}
+                      <button
+                        type="button"
+                        onClick={() => setMode('register')}
+                        className="font-semibold text-amber-300 hover:underline"
+                      >
+                        Daftar di sini
+                      </button>
+                    </>
+                  ) : (
                     <button
                       type="button"
-                      onClick={() => setMode('forgot')}
-                      className="font-medium text-amber-300 hover:underline"
-                    >
-                      Lupa kata sandi?
-                    </button>
-                  </div>
-                )}
-
-                {statusMessage && (
-                  <div className="rounded-lg border border-amber-400/35 bg-amber-400/15 px-2.5 py-1.5 text-[11px] text-amber-100">
-                    {statusMessage}
-                  </div>
-                )}
-
-                <button
-                  type="submit"
-                  disabled={isSubmitting}
-                  className="mt-1 flex w-full items-center justify-center gap-1.5 rounded-lg bg-amber-400/90 px-3.5 py-2 text-xs font-bold text-slate-950 transition hover:bg-amber-300 disabled:opacity-60"
-                >
-                  <span>
-                    {isSubmitting
-                      ? 'Memproses...'
-                      : mode === 'login'
-                        ? 'MASUK KE AKADEMI'
-                        : mode === 'register'
-                          ? 'DAFTAR PESERTA'
-                          : 'KIRIM TAUTAN PULIH'}
-                  </span>
-                  <ArrowRight className="h-3.5 w-3.5" />
-                </button>
-              </form>
-
-              <div className="mt-3 border-t border-white/15 pt-2.5 text-center text-[11px] text-slate-100/85">
-                {mode === 'login' ? (
-                  <>
-                    Belum punya akun peserta?{' '}
-                    <button
-                      type="button"
-                      onClick={() => setMode('register')}
+                      onClick={() => setMode('login')}
                       className="font-semibold text-amber-300 hover:underline"
                     >
-                      Daftar di sini
+                      Kembali ke masuk
                     </button>
-                  </>
-                ) : (
-                  <button
-                    type="button"
-                    onClick={() => setMode('login')}
-                    className="font-semibold text-amber-300 hover:underline"
-                  >
-                    Kembali ke halaman masuk
-                  </button>
-                )}
+                  )}
+                </div>
               </div>
-            </div>
-          )}
-        </section>
+            )}
+          </section>
+        </div>
       </main>
 
       {/* Bilah Bawah Pilar */}
-      <footer className="relative z-30 border-t border-white/15 bg-[#060B16]/55 px-5 py-3 pr-28 text-[11px] tracking-wider text-slate-200 backdrop-blur-md sm:px-8 sm:pr-36">
+      <footer className="relative z-30 border-t border-white/15 bg-[#050A16]/55 px-5 py-3 pr-28 text-[11px] tracking-wider text-slate-200 backdrop-blur-md sm:px-8 sm:pr-36">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2">
-          <div className="flex flex-wrap items-center gap-x-4 gap-y-1 font-medium">
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-1 font-semibold">
             <span>AMATI</span>
             <span>·</span>
             <span>TEMUKAN</span>
@@ -340,7 +419,7 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
             <span>·</span>
             <span>BANGUN</span>
           </div>
-          <div className="shrink-0 text-amber-300">
+          <div className="shrink-0 italic text-amber-300">
             DUNIA MENANTIKAN PEKABARAN.
           </div>
         </div>
