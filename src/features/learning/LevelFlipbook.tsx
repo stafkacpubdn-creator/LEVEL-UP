@@ -1,61 +1,94 @@
-import { useMemo, useState } from 'react';
-import { BookOpen, Maximize2, Minimize2, X } from 'lucide-react';
+import { useState } from 'react';
+import { BookOpen, ExternalLink, RotateCcw } from 'lucide-react';
+import { displayLevelName } from '../../content/levelDisplay';
 import type { LevelCode } from '../../types/levelup';
-import { Panel, PrimaryButton, GhostButton } from './ui';
+import { LEVEL_STYLE, Panel } from './ui';
 
 const BOOKS: Record<LevelCode, { title: string; subtitle: string; src: string }> = {
-  PEMULA: { title: 'Communicator Bible · Pemula', subtitle: 'THE KNOW HOW', src: '/assets/flipbooks/pemula.html' },
-  MANDIRI: { title: 'Communicator Bible · Mandiri', subtitle: 'THE DO HOW', src: '/assets/flipbooks/mandiri.html' },
-  UTAMA: { title: 'Communicator Bible · Utama', subtitle: 'THE SHOW HOW', src: '/assets/flipbooks/utama.html' },
-  MENTOR: { title: 'Profiling dalam Komunikasi Persuasif', subtitle: 'KELAS MENTOR', src: '/assets/flipbooks/mentor.html' },
-  PERUMUS: { title: 'Lompatan 30 Detik · Kuasai Elevator Pitch', subtitle: 'KELAS PERUMUS', src: '/assets/flipbooks/perumus.html' },
+  PEMULA: {
+    title: 'Flipbook Interaktif · Level Pemula',
+    subtitle: 'Eksplorasi awal kesadaran diri, menyimak aktif, dan kejelasan komunikasi.',
+    src: '/assets/flipbooks/kelas-pemula.html',
+  },
+  MANDIRI: {
+    title: 'Flipbook Interaktif · Level Mandiri',
+    subtitle: 'Latihan inisiatif percakapan, penyampaian gagasan, dan kepercayaan diri praktis.',
+    src: '/assets/flipbooks/kelas-mandiri.html',
+  },
+  UTAMA: {
+    title: 'Flipbook Interaktif · Level Utama',
+    subtitle: 'Membangun koneksi sosial, alur dialog yang hangat, dan adaptabilitas.',
+    src: '/assets/flipbooks/kelas-utama.html',
+  },
+  MENTOR: {
+    title: 'Flipbook Interaktif · Level Mentor',
+    subtitle: 'Persuasi etis, pengelolaan konflik, dan komunikasi tim strategis.',
+    src: '/assets/flipbooks/kelas-mentor.html',
+  },
+  PERUMUS: {
+    title: 'Flipbook Interaktif · Level Perumus',
+    subtitle: 'Komunikasi publik, pendampingan, dan kepemimpinan komunikasi.',
+    src: '/assets/flipbooks/kelas-perumus.html',
+  },
 };
 
-function getPresenterImage() {
-  try {
-    const keys = Object.keys(localStorage).filter((key) => key.startsWith('levelup_demo_profile_'));
-    const profiles = keys.map((key) => {
-      try { return JSON.parse(localStorage.getItem(key) || '{}'); } catch { return {}; }
-    });
-    const profile = profiles[profiles.length - 1];
-    const female = ['nova', 'aura', 'creator-female', 'female'].includes(String(profile?.characterId || '').toLowerCase());
-    const male = ['atlas', 'kai', 'creator-male', 'male'].includes(String(profile?.characterId || '').toLowerCase());
-    if (female) return { src: '/assets/characters/creator-male.webp', label: 'Creator pria · presenter pendamping' };
-    if (male) return { src: '/assets/characters/creator-female.webp', label: 'Creator wanita · presenter pendamping' };
-  } catch { /* local storage may be unavailable */ }
-  return { src: '/assets/characters/creator-male.webp', label: 'Creator pria · presenter demo' };
-}
-
 export function LevelFlipbook({ level }: { level: LevelCode }) {
-  const book = BOOKS[level];
-  const [open, setOpen] = useState(false);
-  const [fullscreen, setFullscreen] = useState(false);
-  const presenter = useMemo(() => getPresenterImage(), []);
+  const book = BOOKS[level] ?? BOOKS.PEMULA;
+  const st = LEVEL_STYLE[level] ?? LEVEL_STYLE.PEMULA;
+  const [reloadKey, setReloadKey] = useState(0);
+  const [expanded, setExpanded] = useState(false);
 
-  return <Panel className="overflow-hidden border-sky-500/30">
-    <div className="flex flex-wrap items-center justify-between gap-3">
-      <div className="flex items-center gap-3">
-        <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-amber-400/30 bg-amber-400/10 text-amber-300"><BookOpen className="h-5 w-5" /></div>
-        <div><p className="text-sm font-semibold text-white">Presentasi Buku Kelas</p><p className="text-xs text-slate-400">{book.title} · {book.subtitle}</p></div>
-      </div>
-      <PrimaryButton level={level} onClick={() => setOpen((v) => !v)}>{open ? 'Tutup Flipbook' : 'Buka Flipbook Kelas'}</PrimaryButton>
-    </div>
-    {open && <div className="mt-4 space-y-3">
-      <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-violet-500/25 bg-violet-950/20 p-3">
-        <div className="flex items-center gap-3">
-          <img src={presenter.src} alt="Karakter Creator presenter virtual" className="h-16 w-14 rounded-lg border border-violet-400/30 object-cover object-top" />
-          <div><p className="text-xs font-semibold text-violet-200">Presenter Virtual Creator</p><p className="text-[11px] text-slate-300">{presenter.label}</p><p className="mt-1 text-[10px] text-slate-500">Pasangan gender berlawanan dari arketipe Creator. Avatar visual pendamping; audio/narasi otomatis belum diaktifkan.</p></div>
+  return (
+    <Panel className={`${st.border} ${st.bg} space-y-3`}>
+      <div className="flex flex-wrap items-start justify-between gap-2">
+        <div className="min-w-0">
+          <div className="flex items-center gap-2">
+            <BookOpen className={`h-4 w-4 shrink-0 ${st.text}`} aria-hidden="true" />
+            <h3 className="font-display text-sm font-semibold text-white">
+              {book.title}
+            </h3>
+          </div>
+          <p className="mt-1 text-xs text-slate-300">{book.subtitle}</p>
         </div>
-        <div className="flex gap-2">
-          <GhostButton onClick={() => setFullscreen((v) => !v)}>{fullscreen ? <Minimize2 className="h-4 w-4" /> : <Maximize2 className="h-4 w-4" />}{fullscreen ? 'Kecilkan' : 'Perbesar'}</GhostButton>
-          <GhostButton onClick={() => setOpen(false)}><X className="h-4 w-4"/>Tutup</GhostButton>
+
+        <div className="flex flex-wrap items-center gap-1.5">
+          <button
+            type="button"
+            onClick={() => setExpanded((v) => !v)}
+            className="inline-flex min-h-[32px] items-center rounded-lg border border-slate-700 bg-[#091122] px-2.5 py-1 text-[11px] font-medium text-slate-200 hover:border-slate-500 hover:text-white"
+          >
+            {expanded ? 'Ukuran normal' : 'Perbesar'}
+          </button>
+          <button
+            type="button"
+            onClick={() => setReloadKey((k) => k + 1)}
+            aria-label={`Muat ulang flipbook ${displayLevelName(level)}`}
+            className="inline-flex min-h-[32px] items-center gap-1 rounded-lg border border-slate-700 bg-[#091122] px-2.5 py-1 text-[11px] font-medium text-slate-200 hover:border-slate-500 hover:text-white"
+          >
+            <RotateCcw className="h-3 w-3" aria-hidden="true" />
+            <span>Muat ulang</span>
+          </button>
+          <a
+            href={book.src}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex min-h-[32px] items-center gap-1 rounded-lg border border-slate-700 bg-[#091122] px-2.5 py-1 text-[11px] font-medium text-sky-300 hover:border-sky-400/60 hover:text-sky-200"
+          >
+            <span>Tab baru</span>
+            <ExternalLink className="h-3 w-3" aria-hidden="true" />
+          </a>
         </div>
       </div>
-      <div className={`overflow-hidden rounded-xl border border-slate-700 bg-black ${fullscreen ? 'fixed inset-3 z-[80]' : ''}`}>
-        {fullscreen && <div className="flex h-10 items-center justify-between bg-[#0D182E] px-3"><span className="text-xs text-slate-300">{book.title}</span><button type="button" onClick={() => setFullscreen(false)} className="text-xs text-white">Kembali</button></div>}
-        <iframe title={book.title} src={book.src} className={`w-full bg-black ${fullscreen ? 'h-[calc(100%-40px)]' : 'h-[72vh] min-h-[520px]'}`} allow="fullscreen" />
+
+      <div className="overflow-hidden rounded-xl border border-slate-800 bg-[#070D1A]">
+        <iframe
+          key={`${level}-${reloadKey}`}
+          src={book.src}
+          title={book.title}
+          loading="lazy"
+          className={`w-full border-0 transition-all ${expanded ? 'h-[620px]' : 'h-[420px]'}`}
+        />
       </div>
-      <p className="text-[11px] text-slate-500">Flipbook menggunakan file HTML asli yang diberikan. Materi kelas, latihan, asesmen, refleksi, progres, dan gate LEVEL UP tetap terpisah dan tidak diganti.</p>
-    </div>}
-  </Panel>;
+    </Panel>
+  );
 }

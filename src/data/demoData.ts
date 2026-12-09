@@ -25,7 +25,7 @@ export const ROLE_DESCRIPTIONS: Record<
   PLAYER: {
     label: 'PLAYER',
     titleId: 'Peserta / Pemain',
-    summaryId: 'Masuk ke Dunia Game MA·CAN untuk menjelajahi level AWAL dan misi komunikasi.',
+    summaryId: 'Masuk ke Dunia Game MA·CAN untuk menjelajahi level Pemula dan misi komunikasi.',
     destinationLabel: 'Masuk ke Game World',
   },
   FACILITATOR: {
@@ -123,8 +123,8 @@ export const WORLD_ZONES: WorldZone[] = [
     imageAlt:
       'Suasana Lounge Kampus MA·CAN dengan sofa biru modern, meja kayu bundar, jendela kaca tinggi, dan logo MA·CAN Millah Abraham Communicators Academy Next-Gen di dinding kayu.',
     description:
-      'Titik awal saat Player memasuki dunia LEVEL UP di kampus MA·CAN. Jelajahi sudut ruangan untuk melihat misi level AWAL atau berpindah ke zona latihan.',
-    recommendedAction: 'Klik titik interaksi pada layar atau buka pratinjau level AWAL.',
+      'Titik awal saat Player memasuki dunia LEVEL UP di kampus MA·CAN. Jelajahi sudut ruangan untuk melihat misi level Pemula atau berpindah ke zona latihan.',
+    recommendedAction: 'Klik titik interaksi pada layar atau buka pratinjau level Pemula.',
     hotspots: [
       {
         id: 'hs-lounge-sofa',
@@ -132,7 +132,7 @@ export const WORLD_ZONES: WorldZone[] = [
         xPercent: 56,
         yPercent: 72,
         label: 'Sapa Rekan di Lounge',
-        contextTag: 'Misi Contoh · BASIC',
+        contextTag: 'Misi Contoh · Pemula',
         description:
           'Latih kepekaan menyimak dan cara membuka obrolan singkat yang natural bersama rekan baru di area santai MA·CAN.',
         actionLabel: 'Coba Contoh Quest',
@@ -146,7 +146,7 @@ export const WORLD_ZONES: WorldZone[] = [
         label: 'Dinding Identitas MA·CAN',
         contextTag: 'Peta 5 Level',
         description:
-          'Lihat perjalanan lengkap lima level komunikasi dalam ekosistem MA·CAN dari AWAL hingga PIAWAI.',
+          'Lihat perjalanan lengkap lima level komunikasi dalam ekosistem MA·CAN dari Pemula hingga Perumus.',
         actionLabel: 'Buka Peta Level',
         actionType: 'open_level_map',
       },
@@ -176,7 +176,7 @@ export const WORLD_ZONES: WorldZone[] = [
       'Ruang Area Diskusi MA·CAN dengan meja persegi panjang kayu terang, kursi kerja ergonomis, atrium kaca bertingkat, dan emblem MA·CAN di dinding panel kayu.',
     description:
       'Ruang kolaborasi terstruktur untuk melatih kejelasan verbal, mendengarkan tanpa memotong, dan menyampaikan pendapat secara konstruktif.',
-    recommendedAction: 'Tinjau fokus kompetensi BASIC atau coba simulasi dialog contoh.',
+    recommendedAction: 'Tinjau fokus kompetensi Pemula atau coba simulasi dialog contoh.',
     hotspots: [
       {
         id: 'hs-discussion-table',
@@ -184,10 +184,10 @@ export const WORLD_ZONES: WorldZone[] = [
         xPercent: 54,
         yPercent: 74,
         label: 'Meja Simulasi Dialog',
-        contextTag: 'Pratinjau AWAL',
+        contextTag: 'Pratinjau Pemula',
         description:
           'Lihat bagaimana siklus DISCOVER → REFLECT → GROW bekerja pada topik Active Listening dan Kejelasan Verbal.',
-        actionLabel: 'Buka Pratinjau AWAL',
+        actionLabel: 'Buka Pratinjau Pemula',
         actionType: 'open_basic_overview',
       },
       {
@@ -215,7 +215,7 @@ export const WORLD_ZONES: WorldZone[] = [
       'Sudut Refleksi MA·CAN dengan rak buku kayu penuh literatur, kursi lounge kulit hitam, pencahayaan alami di sisi jendela pepohonan, dan plakat MA·CAN di dinding beton.',
     description:
       'Ruang tenang untuk merangkum pengalaman interaksi, mencatat kesadaran diri, dan meninjau kerangka perjalanan kebiasaan tanpa tekanan angka.',
-    recommendedAction: 'Jelajahi kerangka 21 hari level AWAL (Data Ilustrasi).',
+    recommendedAction: 'Jelajahi kerangka 21 hari level Pemula (Data Ilustrasi).',
     hotspots: [
       {
         id: 'hs-reflection-chairs',
@@ -223,7 +223,7 @@ export const WORLD_ZONES: WorldZone[] = [
         xPercent: 46,
         yPercent: 75,
         label: 'Kerangka Kebiasaan 21 Hari',
-        contextTag: 'Data Ilustrasi · AWAL',
+        contextTag: 'Data Ilustrasi · Pemula',
         description:
           'Tinjau ilustrasi tahapan Kesadaran, Praktik, dan Integrasi yang dirancang suportif tanpa hukuman streak.',
         actionLabel: 'Lihat Perjalanan 21 Hari',
@@ -258,7 +258,7 @@ export const FUTURE_PLAYER_NAV_CONCEPTS: FutureNavConcept[] = [
     label: 'LEARNING',
     phaseNote: 'Segera Hadir · Fase Kurikulum',
     description:
-      'Modul pembelajaran interaktif terstruktur setelah kurikulum resmi level AWAL disetujui.',
+      'Modul pembelajaran interaktif terstruktur setelah kurikulum resmi level Pemula disetujui.',
   },
   {
     id: 'social-sim',
@@ -335,7 +335,7 @@ export const BASIC_HABIT_ARC_ILLUSTRATION: HabitArcPhase[] = [
 
 export const SAMPLE_BASIC_QUEST: SampleQuestScenario = {
   id: 'quest-demo-basic-01',
-  title: 'Contoh Misi BASIC: Menyimak Sebelum Menanggapi',
+  title: 'Contoh Misi Pemula: Menyimak Sebelum Menanggapi',
   locationLabel: 'Lounge Kampus MA·CAN · Contoh Interaksi Fase 1',
   context:
     'Rekan satu kelompokmu terlihat ragu saat menjelaskan idenya di Lounge Kampus karena takut dianggap kurang relevan. Bagaimana respons komunikasimu?',
