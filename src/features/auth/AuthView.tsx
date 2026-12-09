@@ -195,30 +195,30 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
 
       {/* Konten Utama */}
       <main className="relative z-20 mx-auto flex w-full max-w-7xl flex-1 flex-col justify-between gap-8 px-5 py-4 sm:px-8 lg:py-6">
-        {/* Blok Judul Misi di Kanan Atas */}
+        {/* Tagline Ikonik Tanpa Panel */}
         <div className="flex justify-start lg:justify-end">
           <section
             id="tentang-misi"
-            className="max-w-md rounded-2xl border border-white/15 bg-[#081329]/15 px-5 py-4 backdrop-blur-[2px] lg:text-right"
+            className="pointer-events-none max-w-md px-1 py-2 lg:text-right"
           >
             <div
               id="tim-kami"
-              className="text-[11px] font-bold tracking-[0.22em] text-amber-300 drop-shadow uppercase"
+              className="text-xs font-extrabold italic tracking-[0.26em] text-amber-300 drop-shadow-[0_2px_10px_rgba(0,0,0,0.85)] uppercase"
             >
               MISI PEKABARAN
             </div>
-            <h1 className="mt-1 text-3xl font-black italic tracking-tight text-amber-300 drop-shadow-[0_2px_10px_rgba(0,0,0,0.75)] sm:text-4xl">
+            <h1 className="mt-1 bg-gradient-to-b from-amber-100 via-amber-300 to-amber-500 bg-clip-text text-4xl font-black italic tracking-tighter text-transparent drop-shadow-[0_4px_18px_rgba(0,0,0,0.9)] sm:text-5xl">
               PERADABAN BARU
             </h1>
             <p
               id="program"
-              className="mt-1.5 text-xs leading-relaxed text-white drop-shadow-[0_1px_6px_rgba(0,0,0,0.85)] sm:text-sm"
+              className="mt-2 text-xs font-medium italic leading-relaxed tracking-wide text-white drop-shadow-[0_2px_10px_rgba(0,0,0,0.95)] sm:text-sm"
             >
               Sampaikan Pesan.
               <br />
               Bangun Pemahaman.
               <br />
-              Majukan Peradaban.
+              Siapkan Peradaban.
             </p>
           </section>
         </div>
