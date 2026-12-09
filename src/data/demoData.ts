@@ -119,7 +119,7 @@ export const WORLD_ZONES: WorldZone[] = [
     name: 'Lounge Kampus MA·CAN',
     roleLabel: 'Area Masuk Utama Game World',
     imagePath:
-      `${import.meta.env.BASE_URL}assets/aistudio/01._Lounge_Kampus_Lingkungan_utama_saat_Player_memasuki_Game_World_022788d0.jpg`,
+      '/assets/aistudio/01._Lounge_Kampus_Lingkungan_utama_saat_Player_memasuki_Game_World_022788d0.jpg',
     imageAlt:
       'Suasana Lounge Kampus MA·CAN dengan sofa biru modern, meja kayu bundar, jendela kaca tinggi, dan logo MA·CAN Millah Abraham Communicators Academy Next-Gen di dinding kayu.',
     description:
@@ -171,7 +171,7 @@ export const WORLD_ZONES: WorldZone[] = [
     name: 'Area Diskusi Modern',
     roleLabel: 'Zona Interaksi & Latihan Komunikasi',
     imagePath:
-      `${import.meta.env.BASE_URL}assets/aistudio/02_Area_Diskusi_Tempat_interaksi_dan_latihan_komunikasi_8653b4dc.jpg`,
+      '/assets/aistudio/02_Area_Diskusi_Tempat_interaksi_dan_latihan_komunikasi_8653b4dc.jpg',
     imageAlt:
       'Ruang Area Diskusi MA·CAN dengan meja persegi panjang kayu terang, kursi kerja ergonomis, atrium kaca bertingkat, dan emblem MA·CAN di dinding panel kayu.',
     description:
@@ -210,7 +210,7 @@ export const WORLD_ZONES: WorldZone[] = [
     code: '03',
     name: 'Sudut Refleksi',
     roleLabel: 'Zona Refleksi & Pengembangan Diri',
-    imagePath: `${import.meta.env.BASE_URL}assets/aistudio/03_Sudut_Refleksi_232b3115.jpg`,
+    imagePath: '/assets/aistudio/03_Sudut_Refleksi_232b3115.jpg',
     imageAlt:
       'Sudut Refleksi MA·CAN dengan rak buku kayu penuh literatur, kursi lounge kulit hitam, pencahayaan alami di sisi jendela pepohonan, dan plakat MA·CAN di dinding beton.',
     description:

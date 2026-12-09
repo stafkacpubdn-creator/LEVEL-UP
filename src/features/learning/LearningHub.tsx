@@ -360,7 +360,7 @@ function MissionMaterials({
 
           <div className="overflow-hidden rounded-lg bg-black">
             <img
-              src={`${import.meta.env.BASE_URL}${selected.path.slice(1)}`}
+              src={selected.path}
               alt={selected.file}
               className="mx-auto block h-auto max-h-[80vh] w-full object-contain"
             />

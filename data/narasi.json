@@ -1,0 +1,599 @@
+{
+  "versi": "1.0.0",
+  "blok": [
+    {
+      "jenis": "ARCHETYPE",
+      "kode": "nama",
+      "archetype": "PJ",
+      "tingkat": null,
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Penjelajah"
+    },
+    {
+      "jenis": "ARCHETYPE",
+      "kode": "julukan",
+      "archetype": "PJ",
+      "tingkat": null,
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Pembuka Jalan"
+    },
+    {
+      "jenis": "ARCHETYPE",
+      "kode": "kekuatan",
+      "archetype": "PJ",
+      "tingkat": null,
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Kekuatanmu: berani memulai percakapan, cepat beradaptasi, peka terhadap peluang, dan membuat orang merasa ada gerak maju."
+    },
+    {
+      "jenis": "ARCHETYPE",
+      "kode": "sisi_bayangan",
+      "archetype": "PJ",
+      "tingkat": null,
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Sisi bayanganmu: bisa terlalu cepat sehingga melewatkan detail, kurang menyimak, dan mudah bosan jika harus mengulang."
+    },
+    {
+      "jenis": "ARCHETYPE",
+      "kode": "area_tumbuh",
+      "archetype": "PJ",
+      "tingkat": null,
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Kamu punya potensi untuk lebih berani mencoba. Mulai dari langkah kecil dan tidak perlu menunggu siap sempurna."
+    },
+    {
+      "jenis": "ARCHETYPE",
+      "kode": "tantangan",
+      "archetype": "PJ",
+      "tingkat": null,
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Tantangan 7 hari: setiap hari mulai satu percakapan dengan orang yang belum akrab. Sebagai penyeimbang, sebelum menjawab, ulangi inti ucapan lawan bicaramu dengan kata-katamu sendiri."
+    },
+    {
+      "jenis": "ARCHETYPE",
+      "kode": "nama",
+      "archetype": "PM",
+      "tingkat": null,
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Pemikir"
+    },
+    {
+      "jenis": "ARCHETYPE",
+      "kode": "julukan",
+      "archetype": "PM",
+      "tingkat": null,
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Penjaga Ketepatan"
+    },
+    {
+      "jenis": "ARCHETYPE",
+      "kode": "kekuatan",
+      "archetype": "PM",
+      "tingkat": null,
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Kekuatanmu: isi pesan jelas dan runtut, dipercaya karena dasar yang kuat, dan mampu menyederhanakan hal rumit."
+    },
+    {
+      "jenis": "ARCHETYPE",
+      "kode": "sisi_bayangan",
+      "archetype": "PM",
+      "tingkat": null,
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Sisi bayanganmu: bisa terkesan kaku atau menggurui, terlalu lama menimbang, dan melupakan sisi perasaan lawan bicara."
+    },
+    {
+      "jenis": "ARCHETYPE",
+      "kode": "area_tumbuh",
+      "archetype": "PM",
+      "tingkat": null,
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Kamu punya potensi untuk menata isi pesan dengan lebih rapi. Latih menimbang alasan sebelum bicara."
+    },
+    {
+      "jenis": "ARCHETYPE",
+      "kode": "tantangan",
+      "archetype": "PM",
+      "tingkat": null,
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Tantangan 7 hari: setiap hari ringkas satu gagasan dalam tiga kalimat. Sebagai penyeimbang, tanyakan \"apa yang kamu rasakan?\" kepada satu orang."
+    },
+    {
+      "jenis": "ARCHETYPE",
+      "kode": "nama",
+      "archetype": "PH",
+      "tingkat": null,
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Penghubung"
+    },
+    {
+      "jenis": "ARCHETYPE",
+      "kode": "julukan",
+      "archetype": "PH",
+      "tingkat": null,
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Perajut Hubungan"
+    },
+    {
+      "jenis": "ARCHETYPE",
+      "kode": "kekuatan",
+      "archetype": "PH",
+      "tingkat": null,
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Kekuatanmu: menyimak dengan tulus, berempati, dan membangun kepercayaan sehingga orang nyaman terbuka."
+    },
+    {
+      "jenis": "ARCHETYPE",
+      "kode": "sisi_bayangan",
+      "archetype": "PH",
+      "tingkat": null,
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Sisi bayanganmu: sulit menyampaikan hal yang tidak enak, terlalu ingin disukai, dan mudah lelah secara emosional."
+    },
+    {
+      "jenis": "ARCHETYPE",
+      "kode": "area_tumbuh",
+      "archetype": "PH",
+      "tingkat": null,
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Kamu punya potensi untuk lebih hangat dalam berhubungan. Latih menyimak aktif dan bertanya tentang perasaan."
+    },
+    {
+      "jenis": "ARCHETYPE",
+      "kode": "tantangan",
+      "archetype": "PH",
+      "tingkat": null,
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Tantangan 7 hari: setiap hari tanyakan kabar dengan tulus kepada satu orang. Sebagai penyeimbang, sampaikan satu hal jujur dengan sopan."
+    },
+    {
+      "jenis": "ARCHETYPE",
+      "kode": "nama",
+      "archetype": "PC",
+      "tingkat": null,
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Pencipta"
+    },
+    {
+      "jenis": "ARCHETYPE",
+      "kode": "julukan",
+      "archetype": "PC",
+      "tingkat": null,
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Penyalur Gagasan"
+    },
+    {
+      "jenis": "ARCHETYPE",
+      "kode": "kekuatan",
+      "archetype": "PC",
+      "tingkat": null,
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Kekuatanmu: gagasan segar, cara menyampaikan yang menarik, dan kemampuan mencairkan suasana."
+    },
+    {
+      "jenis": "ARCHETYPE",
+      "kode": "sisi_bayangan",
+      "archetype": "PC",
+      "tingkat": null,
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Sisi bayanganmu: terlalu fokus pada gaya, kurang menindaklanjuti, dan kadang melenceng dari inti pesan."
+    },
+    {
+      "jenis": "ARCHETYPE",
+      "kode": "area_tumbuh",
+      "archetype": "PC",
+      "tingkat": null,
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Kamu punya potensi untuk lebih kreatif dalam menyampaikan pesan. Latih memakai cerita atau perumpamaan sederhana."
+    },
+    {
+      "jenis": "ARCHETYPE",
+      "kode": "tantangan",
+      "archetype": "PC",
+      "tingkat": null,
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Tantangan 7 hari: setiap hari sampaikan satu pesan dalam bentuk cerita atau perumpamaan. Sebagai penyeimbang, tulis satu kalimat inti sebelum mulai berkreasi."
+    },
+    {
+      "jenis": "ARCHETYPE",
+      "kode": "nama",
+      "archetype": "PR",
+      "tingkat": null,
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Perencana"
+    },
+    {
+      "jenis": "ARCHETYPE",
+      "kode": "julukan",
+      "archetype": "PR",
+      "tingkat": null,
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Penyusun Arah"
+    },
+    {
+      "jenis": "ARCHETYPE",
+      "kode": "kekuatan",
+      "archetype": "PR",
+      "tingkat": null,
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Kekuatanmu: terarah, tegas, rapi, dan selalu menyiapkan langkah sehingga orang merasa aman mengikuti."
+    },
+    {
+      "jenis": "ARCHETYPE",
+      "kode": "sisi_bayangan",
+      "archetype": "PR",
+      "tingkat": null,
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Sisi bayanganmu: terlalu terikat pada rencana, kurang spontan, dan membuat orang lain merasa diatur."
+    },
+    {
+      "jenis": "ARCHETYPE",
+      "kode": "area_tumbuh",
+      "archetype": "PR",
+      "tingkat": null,
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Kamu punya potensi untuk lebih terarah. Latih menyusun tujuan dan langkah sebelum berbicara."
+    },
+    {
+      "jenis": "ARCHETYPE",
+      "kode": "tantangan",
+      "archetype": "PR",
+      "tingkat": null,
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Tantangan 7 hari: setiap hari tulis tujuan satu percakapan penting sebelum memulainya. Sebagai penyeimbang, biarkan satu percakapan mengalir tanpa agenda."
+    },
+    {
+      "jenis": "BAROMETER_NAMA",
+      "kode": "NALAR",
+      "archetype": null,
+      "tingkat": null,
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Ketajaman Nalar"
+    },
+    {
+      "jenis": "BAROMETER",
+      "kode": "NALAR",
+      "archetype": null,
+      "tingkat": "BERKEMBANG",
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Nalarmu masih bisa diasah. Latihan kecil tiap hari akan membuatnya makin tajam."
+    },
+    {
+      "jenis": "BAROMETER",
+      "kode": "NALAR",
+      "archetype": null,
+      "tingkat": "KUAT",
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Nalarmu sudah baik. Tantang dirimu dengan soal yang sedikit lebih sulit."
+    },
+    {
+      "jenis": "BAROMETER",
+      "kode": "NALAR",
+      "archetype": null,
+      "tingkat": "SANGAT_KUAT",
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Nalarmu sangat tajam. Gunakan untuk membantu orang lain memahami hal yang rumit."
+    },
+    {
+      "jenis": "LATIHAN",
+      "kode": "NALAR",
+      "archetype": null,
+      "tingkat": null,
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Kerjakan satu soal logika atau teka-teki singkat, lalu jelaskan jawabanmu dengan satu kalimat."
+    },
+    {
+      "jenis": "BAROMETER_NAMA",
+      "kode": "EMOSI",
+      "archetype": null,
+      "tingkat": null,
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Kecerdasan Emosi"
+    },
+    {
+      "jenis": "BAROMETER",
+      "kode": "EMOSI",
+      "archetype": null,
+      "tingkat": "BERKEMBANG",
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Mengenali dan mengelola emosi adalah otot yang bisa dilatih. Kamu sedang memulainya."
+    },
+    {
+      "jenis": "BAROMETER",
+      "kode": "EMOSI",
+      "archetype": null,
+      "tingkat": "KUAT",
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Kamu cukup peka terhadap emosi diri dan orang lain. Tingkatkan dengan lebih sering bertanya dan menyimak."
+    },
+    {
+      "jenis": "BAROMETER",
+      "kode": "EMOSI",
+      "archetype": null,
+      "tingkat": "SANGAT_KUAT",
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Kamu sangat peka dan tenang saat emosi naik. Jaga keseimbangan agar tidak menanggung beban orang lain terlalu banyak."
+    },
+    {
+      "jenis": "LATIHAN",
+      "kode": "EMOSI",
+      "archetype": null,
+      "tingkat": null,
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Sebelum tidur, tulis satu emosi yang kamu rasakan hari ini dan apa pemicunya."
+    },
+    {
+      "jenis": "BAROMETER_NAMA",
+      "kode": "MAKNA",
+      "archetype": null,
+      "tingkat": null,
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Kecerdasan Makna & Nilai"
+    },
+    {
+      "jenis": "BAROMETER",
+      "kode": "MAKNA",
+      "archetype": null,
+      "tingkat": "BERKEMBANG",
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Kamu sedang mencari pegangan nilai. Itu awal yang baik; mulailah dari janji-janji kecil."
+    },
+    {
+      "jenis": "BAROMETER",
+      "kode": "MAKNA",
+      "archetype": null,
+      "tingkat": "KUAT",
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Nilai-nilai kebaikan sudah tampak dalam sikapmu. Teruskan dengan konsisten dan terus bertanya untuk apa kamu melakukannya."
+    },
+    {
+      "jenis": "BAROMETER",
+      "kode": "MAKNA",
+      "archetype": null,
+      "tingkat": "SANGAT_KUAT",
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Nilai dan tujuanmu terasa kuat. Bagikan kepada orang lain lewat teladan, bukan sekadar ucapan."
+    },
+    {
+      "jenis": "LATIHAN",
+      "kode": "MAKNA",
+      "archetype": null,
+      "tingkat": null,
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Tulis satu hal yang kamu syukuri dan satu janji kecil yang berhasil kamu tepati."
+    },
+    {
+      "jenis": "KERANGKA",
+      "kode": "sapaan",
+      "archetype": null,
+      "tingkat": null,
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "{nama}, hasilmu sudah siap. Ada banyak hal baik di dalamnya."
+    },
+    {
+      "jenis": "KERANGKA",
+      "kode": "tipe",
+      "archetype": null,
+      "tingkat": null,
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Kamu seorang {Utama}-{Pendamping}, dengan julukan {Julukan}."
+    },
+    {
+      "jenis": "KERANGKA",
+      "kode": "tipe_ganda",
+      "archetype": null,
+      "tingkat": null,
+      "varian": 1,
+      "asal": "usulan",
+      "teks": "Kamu punya dua tipe yang sama kuat: {A} dan {B}."
+    },
+    {
+      "jenis": "KERANGKA",
+      "kode": "serbaguna",
+      "archetype": null,
+      "tingkat": null,
+      "varian": 1,
+      "asal": "usulan",
+      "teks": "Kamu seorang Serbaguna. Kemampuanmu cukup merata di kelima peran. Kita mulai melatih {Dilatih} lebih dulu."
+    },
+    {
+      "jenis": "KERANGKA",
+      "kode": "selaras",
+      "archetype": null,
+      "tingkat": null,
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Pilihanmu selaras dengan dirimu. Kamu sudah cukup mengenal dirimu sendiri."
+    },
+    {
+      "jenis": "KERANGKA",
+      "kode": "selaras",
+      "archetype": null,
+      "tingkat": null,
+      "varian": 2,
+      "asal": "dokumen",
+      "teks": "Pilihan avatarmu selaras dengan dirimu. Kamu sudah mengenal dirimu dengan baik."
+    },
+    {
+      "jenis": "KERANGKA",
+      "kode": "berbeda",
+      "archetype": null,
+      "tingkat": null,
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Kamu memilih {Pilihan}, tetapi jawabanmu paling dekat dengan {Utama}. Ini bukan kesalahan. Bisa jadi {Pilihan} adalah sosok yang ingin kamu tuju, dan {Utama} adalah kekuatan yang sudah kamu bawa. Keduanya jadi bahan latihanmu."
+    },
+    {
+      "jenis": "KERANGKA",
+      "kode": "berbeda",
+      "archetype": null,
+      "tingkat": null,
+      "varian": 2,
+      "asal": "dokumen",
+      "teks": "Kamu memilih {Pilihan}, tetapi jawabanmu paling dekat dengan {Utama}. Ini bukan kesalahan. Keduanya bahan latihan yang menarik."
+    },
+    {
+      "jenis": "KERANGKA",
+      "kode": "jembatan_kekuatan",
+      "archetype": null,
+      "tingkat": null,
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Itu kekuatanmu. Sekarang bagian yang tidak kalah penting."
+    },
+    {
+      "jenis": "KERANGKA",
+      "kode": "masuk_bayangan",
+      "archetype": null,
+      "tingkat": null,
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Setiap kekuatan punya sisi bayangan. Ini bukan kekurangan, hanya hal yang perlu dijaga."
+    },
+    {
+      "jenis": "KERANGKA",
+      "kode": "masuk_area_tumbuh",
+      "archetype": null,
+      "tingkat": null,
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Bagian ini peluang terbesarmu untuk berkembang. Kita latih pelan-pelan."
+    },
+    {
+      "jenis": "KERANGKA",
+      "kode": "kaitan_habit",
+      "archetype": null,
+      "tingkat": null,
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Tiga kebiasaan harian berikut kupilih khusus untukmu. Mari mulai dari yang paling kecil."
+    },
+    {
+      "jenis": "KERANGKA",
+      "kode": "penutup",
+      "archetype": null,
+      "tingkat": null,
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Puji Tuan Semesta Alam, sampai jumpa besok."
+    },
+    {
+      "jenis": "KERANGKA",
+      "kode": "disclaimer",
+      "archetype": null,
+      "tingkat": null,
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Hasil ini adalah cermin untuk mengenali diri, bukan penilaian atau diagnosis. Gunakan sebagai awal perjalanan, bukan sebagai label."
+    },
+    {
+      "jenis": "KUALITAS",
+      "kode": "posisi_seragam",
+      "archetype": null,
+      "tingkat": null,
+      "varian": 1,
+      "asal": "dokumen",
+      "teks": "Jawabanmu terlihat sangat seragam. Mau mengulang beberapa soal agar hasilnya lebih tepat?"
+    },
+    {
+      "jenis": "KUALITAS",
+      "kode": "terlalu_cepat",
+      "archetype": null,
+      "tingkat": null,
+      "varian": 1,
+      "asal": "usulan",
+      "teks": "Jawabanmu terasa sangat cepat. Mau mengulang beberapa soal dengan lebih pelan agar hasilnya lebih tepat?"
+    },
+    {
+      "jenis": "KUALITAS",
+      "kode": "makna_tertinggi",
+      "archetype": null,
+      "tingkat": null,
+      "varian": 1,
+      "asal": "usulan",
+      "teks": "Kejujuran lebih berharga daripada nilai tinggi. Mau membaca ulang pernyataan di bagian terakhir?"
+    },
+    {
+      "jenis": "PERBANDINGAN",
+      "kode": "naik",
+      "archetype": null,
+      "tingkat": null,
+      "varian": 1,
+      "asal": "usulan",
+      "teks": "{barometer} naik dari {dari} ke {ke}."
+    },
+    {
+      "jenis": "PERBANDINGAN",
+      "kode": "turun",
+      "archetype": null,
+      "tingkat": null,
+      "varian": 1,
+      "asal": "usulan",
+      "teks": "{barometer} kini di level {ke}, sebelumnya {dari}. Itu wajar. Mari kita latih lagi."
+    },
+    {
+      "jenis": "PERBANDINGAN",
+      "kode": "archetype_naik",
+      "archetype": null,
+      "tingkat": null,
+      "varian": 1,
+      "asal": "usulan",
+      "teks": "Skor {archetype} bertambah {selisih} poin sejak asesmen sebelumnya."
+    },
+    {
+      "jenis": "PERBANDINGAN",
+      "kode": "jeda_ulang",
+      "archetype": null,
+      "tingkat": null,
+      "varian": 1,
+      "asal": "usulan",
+      "teks": "Asesmen terakhirmu baru {hari} hari lalu. Menunggu beberapa hari lagi membuat perubahannya lebih bermakna."
+    }
+  ]
+}

@@ -4,11 +4,11 @@ import type { LevelCode } from '../../types/levelup';
 import { Panel, PrimaryButton, GhostButton } from './ui';
 
 const BOOKS: Record<LevelCode, { title: string; subtitle: string; src: string }> = {
-  BASIC: { title: 'Communicator Bible · Kelas Awal', subtitle: 'THE KNOW HOW', src: `${import.meta.env.BASE_URL}assets/flipbooks/kelas-awal.html` },
-  ABLE: { title: 'Communicator Bible · Kelas Dasar', subtitle: 'THE DO HOW', src: `${import.meta.env.BASE_URL}assets/flipbooks/kelas-dasar.html` },
-  FUN: { title: 'Communicator Bible · Kelas Bisa', subtitle: 'THE SHOW HOW', src: `${import.meta.env.BASE_URL}assets/flipbooks/kelas-bisa.html` },
-  RUN: { title: 'Profiling dalam Komunikasi Persuasif', subtitle: 'KELAS MAHIR', src: `${import.meta.env.BASE_URL}assets/flipbooks/kelas-mahir.html` },
-  EXPERT: { title: 'Lompatan 30 Detik · Kuasai Elevator Pitch', subtitle: 'KELAS PIAWAI', src: `${import.meta.env.BASE_URL}assets/flipbooks/kelas-piawai.html` },
+  BASIC: { title: 'Communicator Bible · Kelas Awal', subtitle: 'THE KNOW HOW', src: '/assets/flipbooks/kelas-awal.html' },
+  ABLE: { title: 'Communicator Bible · Kelas Dasar', subtitle: 'THE DO HOW', src: '/assets/flipbooks/kelas-dasar.html' },
+  FUN: { title: 'Communicator Bible · Kelas Bisa', subtitle: 'THE SHOW HOW', src: '/assets/flipbooks/kelas-bisa.html' },
+  RUN: { title: 'Profiling dalam Komunikasi Persuasif', subtitle: 'KELAS MAHIR', src: '/assets/flipbooks/kelas-mahir.html' },
+  EXPERT: { title: 'Lompatan 30 Detik · Kuasai Elevator Pitch', subtitle: 'KELAS PIAWAI', src: '/assets/flipbooks/kelas-piawai.html' },
 };
 
 function getPresenterImage() {
@@ -20,10 +20,10 @@ function getPresenterImage() {
     const profile = profiles[profiles.length - 1];
     const female = ['nova', 'aura', 'creator-female', 'female'].includes(String(profile?.characterId || '').toLowerCase());
     const male = ['atlas', 'kai', 'creator-male', 'male'].includes(String(profile?.characterId || '').toLowerCase());
-    if (female) return { src: `${import.meta.env.BASE_URL}assets/characters/creator-male.webp`, label: 'Creator pria · presenter pendamping' };
-    if (male) return { src: `${import.meta.env.BASE_URL}assets/characters/creator-female.webp`, label: 'Creator wanita · presenter pendamping' };
+    if (female) return { src: '/assets/characters/creator-male.webp', label: 'Creator pria · presenter pendamping' };
+    if (male) return { src: '/assets/characters/creator-female.webp', label: 'Creator wanita · presenter pendamping' };
   } catch { /* local storage may be unavailable */ }
-  return { src: `${import.meta.env.BASE_URL}assets/characters/creator-male.webp`, label: 'Creator pria · presenter demo' };
+  return { src: '/assets/characters/creator-male.webp', label: 'Creator pria · presenter demo' };
 }
 
 export function LevelFlipbook({ level }: { level: LevelCode }) {

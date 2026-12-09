@@ -1,0 +1,2019 @@
+{
+  "versi": "1.0.0",
+  "soal": [
+    {
+      "id": "peta-01",
+      "nomor": 1,
+      "jenis": "PETA_DIRI",
+      "kelompok": "PETA_DIRI",
+      "kelas": null,
+      "sesi": 1,
+      "teks": "Kamu bergabung dengan kelompok baru yang penuh orang asing. Apa yang paling mungkin kamu lakukan?",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "Berkeliling menyapa siapa saja yang tampak menarik"
+        },
+        {
+          "id": "b",
+          "teks": "Mengamati dinamika kelompok dulu sebelum bicara"
+        },
+        {
+          "id": "c",
+          "teks": "Mencari orang yang tampak canggung lalu mengajaknya ngobrol"
+        },
+        {
+          "id": "d",
+          "teks": "Mencairkan suasana dengan candaan atau permainan kecil"
+        },
+        {
+          "id": "e",
+          "teks": "Menanyakan tujuan acara dan peran yang bisa kuambil"
+        }
+      ],
+      "acak": true,
+      "gambar": "sc-peta-01.webp",
+      "gambar_alt": "Seseorang berdiri di pintu ruangan yang berisi beberapa kelompok kecil yang sedang berbincang"
+    },
+    {
+      "id": "peta-02",
+      "nomor": 2,
+      "jenis": "PETA_DIRI",
+      "kelompok": "PETA_DIRI",
+      "kelas": null,
+      "sesi": 1,
+      "teks": "Kamu harus menjelaskan topik rumit kepada orang awam.",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "Mengajak mereka langsung mencoba agar paham lewat pengalaman"
+        },
+        {
+          "id": "b",
+          "teks": "Menjelaskan runtut dari dasar dengan istilah yang tepat"
+        },
+        {
+          "id": "c",
+          "teks": "Menanyakan dulu apa yang sudah mereka pahami, lalu menyesuaikan"
+        },
+        {
+          "id": "d",
+          "teks": "Memakai perumpamaan atau cerita yang mudah diingat"
+        },
+        {
+          "id": "e",
+          "teks": "Membagi penjelasan jadi beberapa langkah dengan ringkasan tiap akhir"
+        }
+      ],
+      "acak": true,
+      "gambar": "sc-peta-02.webp",
+      "gambar_alt": "Dua orang di meja, satu membawa papan tulis kecil berisi diagram, satu mencatat"
+    },
+    {
+      "id": "peta-03",
+      "nomor": 3,
+      "jenis": "PETA_DIRI",
+      "kelompok": "PETA_DIRI",
+      "kelas": null,
+      "sesi": 1,
+      "teks": "Rencana presentasimu berubah mendadak beberapa menit sebelum tampil.",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "Menganggapnya tantangan dan menyesuaikan sambil jalan"
+        },
+        {
+          "id": "b",
+          "teks": "Menyusun ulang argumen utama supaya tetap logis"
+        },
+        {
+          "id": "c",
+          "teks": "Menenangkan diri dan audiens agar suasana tetap nyaman"
+        },
+        {
+          "id": "d",
+          "teks": "Mengubah gaya penyampaian agar terasa lebih segar"
+        },
+        {
+          "id": "e",
+          "teks": "Memangkas materi dan menetapkan poin yang paling penting"
+        }
+      ],
+      "acak": true,
+      "gambar": "sc-peta-03.webp",
+      "gambar_alt": "Seseorang di lorong memegang laptop dan kertas, jam dinding menunjukkan waktu mepet, peserta menunggu di balik kaca"
+    },
+    {
+      "id": "peta-04",
+      "nomor": 4,
+      "jenis": "PETA_DIRI",
+      "kelompok": "PETA_DIRI",
+      "kelas": null,
+      "sesi": 1,
+      "teks": "Seorang teman salah paham terhadapmu.",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "Menemuinya langsung dan membicarakannya secara terbuka"
+        },
+        {
+          "id": "b",
+          "teks": "Menyusun kronologi kejadian agar bisa dijelaskan dengan jernih"
+        },
+        {
+          "id": "c",
+          "teks": "Mendengarkan perasaannya dulu sebelum menjelaskan"
+        },
+        {
+          "id": "d",
+          "teks": "Mengajaknya ke suasana santai agar ketegangan mencair"
+        },
+        {
+          "id": "e",
+          "teks": "Menentukan waktu dan cara bicara yang tepat agar tidak memperburuk"
+        }
+      ],
+      "acak": true,
+      "gambar": "sc-peta-04.webp",
+      "gambar_alt": "Dua orang duduk di kafe dengan jarak di antara mereka, tubuh menghadap arah berbeda"
+    },
+    {
+      "id": "peta-05",
+      "nomor": 5,
+      "jenis": "PETA_DIRI",
+      "kelompok": "PETA_DIRI",
+      "kelas": null,
+      "sesi": 1,
+      "teks": "Diskusi kelompok buntu dan belum ada kesepakatan.",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "Mengusulkan mencoba satu opsi dulu lalu melihat hasilnya"
+        },
+        {
+          "id": "b",
+          "teks": "Menimbang kelebihan dan kekurangan tiap opsi dengan data"
+        },
+        {
+          "id": "c",
+          "teks": "Memastikan setiap orang sempat menyampaikan pendapatnya"
+        },
+        {
+          "id": "d",
+          "teks": "Menawarkan opsi baru yang memadukan ide-ide yang ada"
+        },
+        {
+          "id": "e",
+          "teks": "Menyusun kriteria keputusan lalu menilai tiap opsi"
+        }
+      ],
+      "acak": true,
+      "gambar": "sc-peta-05.webp",
+      "gambar_alt": "Lima orang mengelilingi meja dengan kertas berserakan dan papan berisi beberapa opsi"
+    },
+    {
+      "id": "peta-06",
+      "nomor": 6,
+      "jenis": "PETA_DIRI",
+      "kelompok": "PETA_DIRI",
+      "kelas": null,
+      "sesi": 1,
+      "teks": "Kamu mendapat kesempatan berbicara di depan 100 orang minggu depan.",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "Menerimanya dan membayangkan peluang yang akan terbuka"
+        },
+        {
+          "id": "b",
+          "teks": "Mendalami materi sampai benar-benar kukuasai"
+        },
+        {
+          "id": "c",
+          "teks": "Memikirkan siapa audiensnya dan apa yang mereka butuhkan"
+        },
+        {
+          "id": "d",
+          "teks": "Memikirkan pembuka yang unik dan berkesan"
+        },
+        {
+          "id": "e",
+          "teks": "Membuat jadwal latihan dan daftar persiapan harian"
+        }
+      ],
+      "acak": true,
+      "gambar": "sc-peta-06.webp",
+      "gambar_alt": "Seseorang memandang aula besar berisi barisan kursi kosong dari belakang ruangan"
+    },
+    {
+      "id": "peta-07",
+      "nomor": 7,
+      "jenis": "PETA_DIRI",
+      "kelompok": "PETA_DIRI",
+      "kelas": null,
+      "sesi": 1,
+      "teks": "Kamu sedang belajar keterampilan komunikasi baru. Caramu belajar?",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "Langsung praktik lalu belajar dari kesalahan"
+        },
+        {
+          "id": "b",
+          "teks": "Membaca dan memahami teorinya secara mendalam"
+        },
+        {
+          "id": "c",
+          "teks": "Belajar bersama teman dan saling memberi masukan"
+        },
+        {
+          "id": "d",
+          "teks": "Mengolahnya menjadi catatan visual atau versi buatan sendiri"
+        },
+        {
+          "id": "e",
+          "teks": "Menyusun target mingguan dan mencatat kemajuan"
+        }
+      ],
+      "acak": true,
+      "gambar": "sc-peta-07.webp",
+      "gambar_alt": "Meja belajar dengan laptop, buku catatan, dan ponsel; seseorang duduk menghadap meja"
+    },
+    {
+      "id": "peta-08",
+      "nomor": 8,
+      "jenis": "PETA_DIRI",
+      "kelompok": "PETA_DIRI",
+      "kelas": null,
+      "sesi": 1,
+      "teks": "Seseorang mengkritik gagasanmu di depan umum.",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "Menjadikannya kesempatan untuk menguji ide lebih jauh"
+        },
+        {
+          "id": "b",
+          "teks": "Menanyakan dasar kritiknya dan menimbang kebenarannya"
+        },
+        {
+          "id": "c",
+          "teks": "Tetap tenang dan menghargai sudut pandangnya"
+        },
+        {
+          "id": "d",
+          "teks": "Mengolah kritik itu menjadi versi ide yang lebih baik"
+        },
+        {
+          "id": "e",
+          "teks": "Mencatatnya dan menyiapkan tanggapan terukur setelah acara"
+        }
+      ],
+      "acak": true,
+      "gambar": "sc-peta-08.webp",
+      "gambar_alt": "Seseorang berdiri di dekat layar presentasi, satu tangan terangkat dari bangku audiens"
+    },
+    {
+      "id": "peta-09",
+      "nomor": 9,
+      "jenis": "PETA_DIRI",
+      "kelompok": "PETA_DIRI",
+      "kelas": null,
+      "sesi": 1,
+      "teks": "Kamu ingin menyampaikan pesan penting lewat tulisan.",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "Menulis cepat apa adanya, lalu memperbaikinya sambil jalan"
+        },
+        {
+          "id": "b",
+          "teks": "Memeriksa ketepatan fakta dan struktur argumen"
+        },
+        {
+          "id": "c",
+          "teks": "Membayangkan perasaan pembaca saat membacanya"
+        },
+        {
+          "id": "d",
+          "teks": "Mencari gaya bahasa dan kalimat pembuka yang memikat"
+        },
+        {
+          "id": "e",
+          "teks": "Menyusun kerangka dan menetapkan tujuan pesan lebih dulu"
+        }
+      ],
+      "acak": true,
+      "gambar": "sc-peta-09.webp",
+      "gambar_alt": "Seseorang mengetik di laptop dengan draf pesan buram di layar dan catatan di sampingnya"
+    },
+    {
+      "id": "peta-10",
+      "nomor": 10,
+      "jenis": "PETA_DIRI",
+      "kelompok": "PETA_DIRI",
+      "kelas": null,
+      "sesi": 1,
+      "teks": "Dalam diskusi ada satu orang yang pendiam.",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "Mengajaknya mencoba kegiatan atau suasana baru"
+        },
+        {
+          "id": "b",
+          "teks": "Mengajukan pertanyaan terarah yang mudah dijawab"
+        },
+        {
+          "id": "c",
+          "teks": "Memberi ruang aman dan menunjukkan pendapatnya dihargai"
+        },
+        {
+          "id": "d",
+          "teks": "Mengubah format diskusi jadi lebih ringan (kartu, gambar, permainan)"
+        },
+        {
+          "id": "e",
+          "teks": "Mengatur giliran bicara agar semua mendapat bagian"
+        }
+      ],
+      "acak": true,
+      "gambar": "sc-peta-10.webp",
+      "gambar_alt": "Lingkaran orang di meja, satu orang duduk sedikit terpisah dengan tangan di pangkuan"
+    },
+    {
+      "id": "peta-11",
+      "nomor": 11,
+      "jenis": "PETA_DIRI",
+      "kelompok": "PETA_DIRI",
+      "kelas": null,
+      "sesi": 1,
+      "teks": "Kamu menemukan peluang kerja sama, tapi belum tahu cara mendekati pihak terkait.",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "Mengirim pesan saja dulu, tanpa menunggu siap sempurna"
+        },
+        {
+          "id": "b",
+          "teks": "Meneliti latar belakang dan kebutuhan mereka lebih dulu"
+        },
+        {
+          "id": "c",
+          "teks": "Mencari kenalan bersama yang bisa memperkenalkan"
+        },
+        {
+          "id": "d",
+          "teks": "Menyiapkan cara perkenalan yang menarik dan tidak biasa"
+        },
+        {
+          "id": "e",
+          "teks": "Menyusun langkah pendekatan dan jadwal tindak lanjut"
+        }
+      ],
+      "acak": true,
+      "gambar": "sc-peta-11.webp",
+      "gambar_alt": "Seseorang menatap layar laptop berisi halaman profil perusahaan buram dengan ponsel di sampingnya"
+    },
+    {
+      "id": "peta-12",
+      "nomor": 12,
+      "jenis": "PETA_DIRI",
+      "kelompok": "PETA_DIRI",
+      "kelas": null,
+      "sesi": 1,
+      "teks": "Kamu diminta memimpin rapat singkat.",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "Membuka dengan energi dan mengajak semua langsung bergerak"
+        },
+        {
+          "id": "b",
+          "teks": "Menjaga pembahasan tetap pada inti dan berbasis fakta"
+        },
+        {
+          "id": "c",
+          "teks": "Memastikan suasana nyaman dan semua ikut terlibat"
+        },
+        {
+          "id": "d",
+          "teks": "Memakai format rapat yang tidak membosankan"
+        },
+        {
+          "id": "e",
+          "teks": "Menyiapkan agenda dengan waktu per topik dan daftar keputusan"
+        }
+      ],
+      "acak": true,
+      "gambar": "sc-peta-12.webp",
+      "gambar_alt": "Seseorang berdiri di ujung meja rapat kecil dengan papan agenda buram di belakang, tim duduk"
+    },
+    {
+      "id": "peta-13",
+      "nomor": 13,
+      "jenis": "PETA_DIRI",
+      "kelompok": "PETA_DIRI",
+      "kelas": null,
+      "sesi": 1,
+      "teks": "Seorang teman mencurahkan masalah yang berat kepadamu.",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "Mengajaknya keluar sejenak agar pikirannya segar"
+        },
+        {
+          "id": "b",
+          "teks": "Membantu menguraikan masalahnya menjadi bagian-bagian yang jelas"
+        },
+        {
+          "id": "c",
+          "teks": "Menyimak penuh tanpa memotong dan menenangkannya"
+        },
+        {
+          "id": "d",
+          "teks": "Menghiburnya dengan cara hangat hingga ia bisa tersenyum"
+        },
+        {
+          "id": "e",
+          "teks": "Membantu menyusun langkah yang bisa ia lakukan"
+        }
+      ],
+      "acak": true,
+      "gambar": "sc-peta-13.webp",
+      "gambar_alt": "Dua orang duduk berdampingan di bangku taman, satu menunduk, satu duduk di sampingnya"
+    },
+    {
+      "id": "peta-14",
+      "nomor": 14,
+      "jenis": "PETA_DIRI",
+      "kelompok": "PETA_DIRI",
+      "kelas": null,
+      "sesi": 1,
+      "teks": "Kamu harus meyakinkan orang yang menolak idemu.",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "Mengajaknya mencoba dulu sebagai percobaan kecil"
+        },
+        {
+          "id": "b",
+          "teks": "Menyajikan bukti dan alasan yang kuat"
+        },
+        {
+          "id": "c",
+          "teks": "Memahami kekhawatirannya lalu menjawab dengan empati"
+        },
+        {
+          "id": "d",
+          "teks": "Menyampaikan ide lewat cerita atau gambaran yang hidup"
+        },
+        {
+          "id": "e",
+          "teks": "Menyusun tahapan agar ide diterima sedikit demi sedikit"
+        }
+      ],
+      "acak": true,
+      "gambar": "sc-peta-14.webp",
+      "gambar_alt": "Dua orang di seberang meja kerja dengan satu dokumen di antara mereka, tangan di atas meja"
+    },
+    {
+      "id": "peta-15",
+      "nomor": 15,
+      "jenis": "PETA_DIRI",
+      "kelompok": "PETA_DIRI",
+      "kelas": null,
+      "sesi": 1,
+      "teks": "Acara yang kamu urus mengalami kendala di tengah jalan.",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "Mengambil keputusan cepat dan mencari jalan lain"
+        },
+        {
+          "id": "b",
+          "teks": "Mencari akar masalahnya lebih dulu"
+        },
+        {
+          "id": "c",
+          "teks": "Menenangkan tim dan memastikan semua tetap tenang"
+        },
+        {
+          "id": "d",
+          "teks": "Mencari solusi tak terduga yang justru membuat acara lebih menarik"
+        },
+        {
+          "id": "e",
+          "teks": "Menjalankan rencana cadangan yang sudah disiapkan"
+        }
+      ],
+      "acak": true,
+      "gambar": "sc-peta-15.webp",
+      "gambar_alt": "Panggung acara dengan kabel dan peralatan, seseorang membawa papan catatan, tim berkumpul"
+    },
+    {
+      "id": "peta-16",
+      "nomor": 16,
+      "jenis": "PETA_DIRI",
+      "kelompok": "PETA_DIRI",
+      "kelas": null,
+      "sesi": 1,
+      "teks": "Kamu ingin dikenal sebagai komunikator seperti apa?",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "Yang berani menjelajah dan membuka peluang baru"
+        },
+        {
+          "id": "b",
+          "teks": "Yang dipercaya karena isi dan ketepatannya"
+        },
+        {
+          "id": "c",
+          "teks": "Yang dicintai karena ketulusan dan kehangatannya"
+        },
+        {
+          "id": "d",
+          "teks": "Yang dikenang karena gagasan dan gayanya"
+        },
+        {
+          "id": "e",
+          "teks": "Yang diandalkan karena arah dan ketegasannya"
+        }
+      ],
+      "acak": true,
+      "gambar": "sc-peta-16.webp",
+      "gambar_alt": "Seseorang berdiri di lorong dengan lima pintu identik tanpa tanda"
+    },
+    {
+      "id": "peta-17",
+      "nomor": 17,
+      "jenis": "PETA_DIRI",
+      "kelompok": "PETA_DIRI",
+      "kelas": null,
+      "sesi": 1,
+      "teks": "Kamu diberi satu hari bebas untuk belajar hal baru.",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "Mengunjungi tempat atau komunitas yang belum pernah kudatangi"
+        },
+        {
+          "id": "b",
+          "teks": "Mendalami satu topik lewat buku atau kursus daring"
+        },
+        {
+          "id": "c",
+          "teks": "Mengobrol dengan orang yang berpengalaman di bidang itu"
+        },
+        {
+          "id": "d",
+          "teks": "Membuat sesuatu: tulisan, video, atau gambar"
+        },
+        {
+          "id": "e",
+          "teks": "Menyusun peta belajar untuk sebulan ke depan"
+        }
+      ],
+      "acak": true,
+      "gambar": "sc-peta-17.webp",
+      "gambar_alt": "Pagi hari di dekat jendela, buku agenda kosong dan secangkir kopi di meja"
+    },
+    {
+      "id": "peta-18",
+      "nomor": 18,
+      "jenis": "PETA_DIRI",
+      "kelompok": "PETA_DIRI",
+      "kelas": null,
+      "sesi": 1,
+      "teks": "Apa yang paling sering orang katakan tentang caramu berkomunikasi?",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "\"Kamu berani mencoba hal baru.\""
+        },
+        {
+          "id": "b",
+          "teks": "\"Penjelasanmu masuk akal.\""
+        },
+        {
+          "id": "c",
+          "teks": "\"Kamu enak diajak bicara.\""
+        },
+        {
+          "id": "d",
+          "teks": "\"Idemu selalu segar.\""
+        },
+        {
+          "id": "e",
+          "teks": "\"Kamu selalu punya rencana.\""
+        }
+      ],
+      "acak": true,
+      "gambar": "sc-peta-18.webp",
+      "gambar_alt": "Beberapa rekan makan siang bersama, satu berbicara sementara lainnya menyimak, tanpa gelembung ucapan"
+    },
+    {
+      "id": "peta-19",
+      "nomor": 19,
+      "jenis": "PETA_DIRI",
+      "kelompok": "PETA_DIRI",
+      "kelas": null,
+      "sesi": 1,
+      "teks": "Seseorang bertanya sesuatu yang tidak kamu ketahui jawabannya.",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "Mengakuinya dan mengajak mencari jawabannya bersama"
+        },
+        {
+          "id": "b",
+          "teks": "Mengakuinya, lalu mencari sumber terpercaya sebelum menjawab"
+        },
+        {
+          "id": "c",
+          "teks": "Mengakuinya dan menanyakan apa yang sebenarnya ia butuhkan"
+        },
+        {
+          "id": "d",
+          "teks": "Mengakuinya dengan ringan dan menjadikannya bahan diskusi menarik"
+        },
+        {
+          "id": "e",
+          "teks": "Mencatatnya dan menetapkan waktu untuk memberi jawaban"
+        }
+      ],
+      "acak": true,
+      "gambar": "sc-peta-19.webp",
+      "gambar_alt": "Sesi tanya jawab seminar, seseorang di podium dan satu tangan terangkat dari audiens"
+    },
+    {
+      "id": "peta-20",
+      "nomor": 20,
+      "jenis": "PETA_DIRI",
+      "kelompok": "PETA_DIRI",
+      "kelas": null,
+      "sesi": 1,
+      "teks": "Kamu harus menyampaikan kabar kurang menyenangkan kepada tim.",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "Menyampaikannya langsung dan terbuka, lalu mengajak mencari jalan keluar"
+        },
+        {
+          "id": "b",
+          "teks": "Menyampaikan fakta secara runtut tanpa melebih-lebihkan"
+        },
+        {
+          "id": "c",
+          "teks": "Memilih kata yang lembut dan memperhatikan perasaan mereka"
+        },
+        {
+          "id": "d",
+          "teks": "Membingkainya dengan cara yang tetap menumbuhkan semangat"
+        },
+        {
+          "id": "e",
+          "teks": "Menyertakan rencana tindak lanjut yang jelas"
+        }
+      ],
+      "acak": true,
+      "gambar": "sc-peta-20.webp",
+      "gambar_alt": "Seseorang berdiri di depan tim kecil dengan layar berisi grafik buram"
+    },
+    {
+      "id": "peta-21",
+      "nomor": 21,
+      "jenis": "PETA_DIRI",
+      "kelompok": "PETA_DIRI",
+      "kelas": null,
+      "sesi": 1,
+      "teks": "Kamu menunggu giliran tampil dan merasa gugup.",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "Mengubah gugup menjadi tantangan dan bergerak aktif"
+        },
+        {
+          "id": "b",
+          "teks": "Mengingat kembali poin utama dan alurnya"
+        },
+        {
+          "id": "c",
+          "teks": "Menyapa orang di sekitar untuk menenangkan diri"
+        },
+        {
+          "id": "d",
+          "teks": "Membayangkan pembukaan favoritku dan penampilan terbaik"
+        },
+        {
+          "id": "e",
+          "teks": "Mengikuti rutinitas persiapan yang sudah kutetapkan"
+        }
+      ],
+      "acak": true,
+      "gambar": "sc-peta-21.webp",
+      "gambar_alt": "Tampak samping seseorang di balik tirai panggung memegang kartu catatan, cahaya panggung di depan"
+    },
+    {
+      "id": "peta-22",
+      "nomor": 22,
+      "jenis": "PETA_DIRI",
+      "kelompok": "PETA_DIRI",
+      "kelas": null,
+      "sesi": 1,
+      "teks": "Kamu bergabung dengan tim yang gaya bicaranya berbeda darimu.",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "Mencoba cara mereka dan melihat mana yang cocok"
+        },
+        {
+          "id": "b",
+          "teks": "Mengamati pola komunikasi mereka lalu menyesuaikan diri"
+        },
+        {
+          "id": "c",
+          "teks": "Menanyakan cara bicara apa yang paling nyaman bagi mereka"
+        },
+        {
+          "id": "d",
+          "teks": "Mencari titik temu dengan memadukan gaya masing-masing"
+        },
+        {
+          "id": "e",
+          "teks": "Menyepakati aturan komunikasi bersama sejak awal"
+        }
+      ],
+      "acak": true,
+      "gambar": "sc-peta-22.webp",
+      "gambar_alt": "Pendatang baru di pintu ruangan, sebagian anggota tim berbicara aktif, sebagian mencatat"
+    },
+    {
+      "id": "peta-23",
+      "nomor": 23,
+      "jenis": "PETA_DIRI",
+      "kelompok": "PETA_DIRI",
+      "kelas": null,
+      "sesi": 1,
+      "teks": "Saat menceritakan pengalaman, kamu cenderung menceritakan...",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "Petualangan dan hal baru yang kutemui"
+        },
+        {
+          "id": "b",
+          "teks": "Pelajaran dan kesimpulan yang bisa diambil"
+        },
+        {
+          "id": "c",
+          "teks": "Orang-orang dan perasaan yang terlibat"
+        },
+        {
+          "id": "d",
+          "teks": "Detail dan gambaran yang hidup"
+        },
+        {
+          "id": "e",
+          "teks": "Urutan kejadian dan hasil akhirnya"
+        }
+      ],
+      "acak": true,
+      "gambar": "sc-peta-23.webp",
+      "gambar_alt": "Beberapa teman berkumpul santai di malam hari, satu bercerita sementara yang lain menyimak"
+    },
+    {
+      "id": "peta-24",
+      "nomor": 24,
+      "jenis": "PETA_DIRI",
+      "kelompok": "PETA_DIRI",
+      "kelas": null,
+      "sesi": 1,
+      "teks": "Kamu menerima umpan balik bahwa komunikasimu perlu ditingkatkan.",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "Mencari kesempatan praktik sebanyak mungkin"
+        },
+        {
+          "id": "b",
+          "teks": "Meminta contoh konkret agar memahami kekurangannya"
+        },
+        {
+          "id": "c",
+          "teks": "Berterima kasih dan menanyakan bagaimana perasaan mereka saat itu"
+        },
+        {
+          "id": "d",
+          "teks": "Mencoba gaya komunikasi baru yang berbeda dari biasanya"
+        },
+        {
+          "id": "e",
+          "teks": "Menetapkan target perbaikan dan memantau perkembangannya"
+        }
+      ],
+      "acak": true,
+      "gambar": "sc-peta-24.webp",
+      "gambar_alt": "Dua orang di meja kerja, satu memegang lembar umpan balik, suasana tenang"
+    },
+    {
+      "id": "peta-25",
+      "nomor": 25,
+      "jenis": "PETA_DIRI",
+      "kelompok": "PETA_DIRI",
+      "kelas": null,
+      "sesi": 1,
+      "teks": "Menurutmu komunikasi yang baik pada akhirnya adalah...",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "Berani memulai dan terus mencoba"
+        },
+        {
+          "id": "b",
+          "teks": "Menyampaikan kebenaran dengan jelas"
+        },
+        {
+          "id": "c",
+          "teks": "Menghubungkan hati dengan hati"
+        },
+        {
+          "id": "d",
+          "teks": "Menghadirkan gagasan yang menggerakkan"
+        },
+        {
+          "id": "e",
+          "teks": "Menyusun pesan yang terarah dan tepat sasaran"
+        }
+      ],
+      "acak": true,
+      "gambar": "sc-peta-25.webp",
+      "gambar_alt": "Dua kursi kosong saling berhadapan di ruangan tenang yang terkena cahaya matahari"
+    },
+    {
+      "id": "nalar-26",
+      "nomor": 26,
+      "jenis": "NALAR",
+      "kelompok": "NALAR",
+      "kelas": null,
+      "sesi": 2,
+      "teks": "Pola 2, 4, 8, 16, ... Angka berikutnya?",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "24"
+        },
+        {
+          "id": "b",
+          "teks": "32"
+        },
+        {
+          "id": "c",
+          "teks": "30"
+        },
+        {
+          "id": "d",
+          "teks": "20"
+        }
+      ],
+      "acak": true,
+      "gambar": null,
+      "gambar_alt": null
+    },
+    {
+      "id": "nalar-27",
+      "nomor": 27,
+      "jenis": "NALAR",
+      "kelompok": "NALAR",
+      "kelas": null,
+      "sesi": 2,
+      "teks": "Semua komunikator yang baik adalah pendengar yang baik. Rina pendengar yang baik. Simpulan mana yang pasti benar?",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "Rina pasti komunikator yang baik"
+        },
+        {
+          "id": "b",
+          "teks": "Rina belum tentu komunikator yang baik"
+        },
+        {
+          "id": "c",
+          "teks": "Rina bukan komunikator yang baik"
+        },
+        {
+          "id": "d",
+          "teks": "Semua pendengar yang baik adalah komunikator yang baik"
+        }
+      ],
+      "acak": true,
+      "gambar": null,
+      "gambar_alt": null
+    },
+    {
+      "id": "nalar-28",
+      "nomor": 28,
+      "jenis": "NALAR",
+      "kelompok": "NALAR",
+      "kelas": null,
+      "sesi": 2,
+      "teks": "Urutan 3, 6, 5, 10, 9, 18, ... Angka berikutnya?",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "17"
+        },
+        {
+          "id": "b",
+          "teks": "19"
+        },
+        {
+          "id": "c",
+          "teks": "27"
+        },
+        {
+          "id": "d",
+          "teks": "36"
+        }
+      ],
+      "acak": true,
+      "gambar": null,
+      "gambar_alt": null
+    },
+    {
+      "id": "nalar-29",
+      "nomor": 29,
+      "jenis": "NALAR",
+      "kelompok": "NALAR",
+      "kelas": null,
+      "sesi": 2,
+      "teks": "Dika berlatih berbicara setiap hari. Hari pertama 3 menit, dan tiap hari berikutnya ditambah 2 menit dari hari sebelumnya. Berapa menit latihannya di hari kelima?",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "9"
+        },
+        {
+          "id": "b",
+          "teks": "10"
+        },
+        {
+          "id": "c",
+          "teks": "11"
+        },
+        {
+          "id": "d",
+          "teks": "13"
+        }
+      ],
+      "acak": true,
+      "gambar": null,
+      "gambar_alt": null
+    },
+    {
+      "id": "nalar-30",
+      "nomor": 30,
+      "jenis": "NALAR",
+      "kelompok": "NALAR",
+      "kelas": null,
+      "sesi": 2,
+      "teks": "Jika 4 mesin membuat 4 produk dalam 4 menit, berapa menit yang dibutuhkan 8 mesin untuk membuat 8 produk?",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "2"
+        },
+        {
+          "id": "b",
+          "teks": "4"
+        },
+        {
+          "id": "c",
+          "teks": "8"
+        },
+        {
+          "id": "d",
+          "teks": "16"
+        }
+      ],
+      "acak": true,
+      "gambar": null,
+      "gambar_alt": null
+    },
+    {
+      "id": "nalar-31",
+      "nomor": 31,
+      "jenis": "NALAR",
+      "kelompok": "NALAR",
+      "kelas": null,
+      "sesi": 2,
+      "teks": "Tim A mengirim dua kali lebih banyak pesan daripada Tim B. Tim B mengirim tiga kali lebih banyak daripada Tim C. Tim C mengirim 10 pesan. Berapa pesan yang dikirim Tim A?",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "20"
+        },
+        {
+          "id": "b",
+          "teks": "40"
+        },
+        {
+          "id": "c",
+          "teks": "60"
+        },
+        {
+          "id": "d",
+          "teks": "90"
+        }
+      ],
+      "acak": true,
+      "gambar": null,
+      "gambar_alt": null
+    },
+    {
+      "id": "emosi-32",
+      "nomor": 32,
+      "jenis": "EMOSI",
+      "kelompok": "EMOSI",
+      "kelas": null,
+      "sesi": 2,
+      "teks": "Kamu sangat kesal karena rekan terlambat lagi. Apa yang kamu lakukan?",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "Menegurnya keras di depan semua orang"
+        },
+        {
+          "id": "b",
+          "teks": "Diam dan menyimpan kesal"
+        },
+        {
+          "id": "c",
+          "teks": "Menenangkan diri sebentar, lalu bicara berdua dengan jelas dan sopan"
+        },
+        {
+          "id": "d",
+          "teks": "Menunda sampai emosi reda, lalu menimbang apakah perlu dibahas"
+        }
+      ],
+      "acak": true,
+      "gambar": "sc-emosi-32.webp",
+      "gambar_alt": "Pintu masuk kantor dengan jam dinding dan satu kursi kosong di meja tim, seseorang melihat jam tangan dari belakang"
+    },
+    {
+      "id": "emosi-33",
+      "nomor": 33,
+      "jenis": "EMOSI",
+      "kelompok": "EMOSI",
+      "kelas": null,
+      "sesi": 2,
+      "teks": "Temanmu menangis setelah gagal dalam ujian. Respons terbaikmu?",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "\"Sudah, jangan sedih, masih banyak yang lebih parah.\""
+        },
+        {
+          "id": "b",
+          "teks": "Langsung menyarankan agar ia belajar lebih giat"
+        },
+        {
+          "id": "c",
+          "teks": "Menemaninya, mengakui kekecewaannya, lalu bertanya apa yang ia butuhkan"
+        },
+        {
+          "id": "d",
+          "teks": "Mengajaknya makan agar ia lupa sejenak"
+        }
+      ],
+      "acak": true,
+      "gambar": "sc-emosi-33.webp",
+      "gambar_alt": "Dua orang duduk di tangga gedung kampus, satu menunduk memegang kertas buram, satu duduk di sampingnya"
+    },
+    {
+      "id": "emosi-34",
+      "nomor": 34,
+      "jenis": "EMOSI",
+      "kelompok": "EMOSI",
+      "kelas": null,
+      "sesi": 2,
+      "teks": "Kamu sadar ucapanmu tadi menyakiti seseorang.",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "Berharap ia lupa dengan sendirinya"
+        },
+        {
+          "id": "b",
+          "teks": "Mengatakan ia terlalu sensitif"
+        },
+        {
+          "id": "c",
+          "teks": "Meminta maaf dengan tulus dan menyebut apa yang kamu sesali"
+        },
+        {
+          "id": "d",
+          "teks": "Mengirim pesan \"maaf ya\" singkat tanpa penjelasan"
+        }
+      ],
+      "acak": true,
+      "gambar": "sc-emosi-34.webp",
+      "gambar_alt": "Dua orang di lorong dari belakang, satu berjalan menjauh dan satu berdiri diam"
+    },
+    {
+      "id": "emosi-35",
+      "nomor": 35,
+      "jenis": "EMOSI",
+      "kelompok": "EMOSI",
+      "kelas": null,
+      "sesi": 2,
+      "teks": "Kamu cemas menjelang wawancara penting.",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "Mengabaikannya dan berharap hilang sendiri"
+        },
+        {
+          "id": "b",
+          "teks": "Mengakui rasa cemas, menarik napas, lalu mengingat persiapan yang sudah dilakukan"
+        },
+        {
+          "id": "c",
+          "teks": "Membatalkan wawancara"
+        },
+        {
+          "id": "d",
+          "teks": "Menyibukkan diri dengan hal lain sampai waktunya tiba"
+        }
+      ],
+      "acak": true,
+      "gambar": "sc-emosi-35.webp",
+      "gambar_alt": "Ruang tunggu dengan deretan kursi, seseorang duduk memangku map, pintu sedikit terbuka"
+    },
+    {
+      "id": "emosi-36",
+      "nomor": 36,
+      "jenis": "EMOSI",
+      "kelompok": "EMOSI",
+      "kelas": null,
+      "sesi": 2,
+      "teks": "Rekan menerima pujian atas hasil kerja yang sebenarnya kamu ikut kerjakan.",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "Menyindirnya di grup"
+        },
+        {
+          "id": "b",
+          "teks": "Memendam kecewa dan menjauhinya"
+        },
+        {
+          "id": "c",
+          "teks": "Menyampaikan secara pribadi bahwa kontribusimu ingin diakui"
+        },
+        {
+          "id": "d",
+          "teks": "Menganggapnya tidak penting dan berlalu"
+        }
+      ],
+      "acak": true,
+      "gambar": "sc-emosi-36.webp",
+      "gambar_alt": "Ruang rapat, seseorang berdiri di depan menerima dokumen dari atasan, yang lain duduk bertepuk tangan"
+    },
+    {
+      "id": "emosi-37",
+      "nomor": 37,
+      "jenis": "EMOSI",
+      "kelompok": "EMOSI",
+      "kelas": null,
+      "sesi": 2,
+      "teks": "Dua temanmu berselisih, dan masing-masing mencurahkan isi hatinya kepadamu.",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "Memihak yang paling dekat denganmu"
+        },
+        {
+          "id": "b",
+          "teks": "Menyampaikan isi curhat masing-masing agar mereka saling tahu"
+        },
+        {
+          "id": "c",
+          "teks": "Mendengarkan keduanya dan mendorong mereka berbicara langsung dengan adil"
+        },
+        {
+          "id": "d",
+          "teks": "Tidak ikut campur dan menunggu keadaan membaik"
+        }
+      ],
+      "acak": true,
+      "gambar": "sc-emosi-37.webp",
+      "gambar_alt": "Meja panjang di kafe, seseorang di tengah, dua teman di ujung berlawanan dengan tubuh saling membelakangi"
+    },
+    {
+      "id": "makna-38",
+      "nomor": 38,
+      "jenis": "MAKNA",
+      "kelompok": "MAKNA",
+      "kelas": null,
+      "sesi": 2,
+      "teks": "Aku menepati janji kecil, walaupun tidak ada yang mengawasi.",
+      "pilihan": [
+        {
+          "id": "1",
+          "teks": "Hampir tidak pernah"
+        },
+        {
+          "id": "2",
+          "teks": "Jarang"
+        },
+        {
+          "id": "3",
+          "teks": "Kadang-kadang"
+        },
+        {
+          "id": "4",
+          "teks": "Sering"
+        },
+        {
+          "id": "5",
+          "teks": "Hampir selalu"
+        }
+      ],
+      "acak": false,
+      "gambar": "sc-makna-latar.webp",
+      "gambar_alt": "Latar yang tenang tanpa tokoh"
+    },
+    {
+      "id": "makna-39",
+      "nomor": 39,
+      "jenis": "MAKNA",
+      "kelompok": "MAKNA",
+      "kelas": null,
+      "sesi": 2,
+      "teks": "Aku menyampaikan hal yang benar dengan cara yang baik, meskipun tidak enak didengar.",
+      "pilihan": [
+        {
+          "id": "1",
+          "teks": "Hampir tidak pernah"
+        },
+        {
+          "id": "2",
+          "teks": "Jarang"
+        },
+        {
+          "id": "3",
+          "teks": "Kadang-kadang"
+        },
+        {
+          "id": "4",
+          "teks": "Sering"
+        },
+        {
+          "id": "5",
+          "teks": "Hampir selalu"
+        }
+      ],
+      "acak": false,
+      "gambar": "sc-makna-latar.webp",
+      "gambar_alt": "Latar yang tenang tanpa tokoh"
+    },
+    {
+      "id": "makna-40",
+      "nomor": 40,
+      "jenis": "MAKNA",
+      "kelompok": "MAKNA",
+      "kelas": null,
+      "sesi": 2,
+      "teks": "Aku meluangkan waktu untuk mensyukuri hal-hal yang kuterima setiap hari.",
+      "pilihan": [
+        {
+          "id": "1",
+          "teks": "Hampir tidak pernah"
+        },
+        {
+          "id": "2",
+          "teks": "Jarang"
+        },
+        {
+          "id": "3",
+          "teks": "Kadang-kadang"
+        },
+        {
+          "id": "4",
+          "teks": "Sering"
+        },
+        {
+          "id": "5",
+          "teks": "Hampir selalu"
+        }
+      ],
+      "acak": false,
+      "gambar": "sc-makna-latar.webp",
+      "gambar_alt": "Latar yang tenang tanpa tokoh"
+    },
+    {
+      "id": "makna-41",
+      "nomor": 41,
+      "jenis": "MAKNA",
+      "kelompok": "MAKNA",
+      "kelas": null,
+      "sesi": 2,
+      "teks": "Aku memikirkan dampak ucapanku pada orang lain sebelum mengatakannya.",
+      "pilihan": [
+        {
+          "id": "1",
+          "teks": "Hampir tidak pernah"
+        },
+        {
+          "id": "2",
+          "teks": "Jarang"
+        },
+        {
+          "id": "3",
+          "teks": "Kadang-kadang"
+        },
+        {
+          "id": "4",
+          "teks": "Sering"
+        },
+        {
+          "id": "5",
+          "teks": "Hampir selalu"
+        }
+      ],
+      "acak": false,
+      "gambar": "sc-makna-latar.webp",
+      "gambar_alt": "Latar yang tenang tanpa tokoh"
+    },
+    {
+      "id": "makna-42",
+      "nomor": 42,
+      "jenis": "MAKNA",
+      "kelompok": "MAKNA",
+      "kelas": null,
+      "sesi": 2,
+      "teks": "Aku merasa kegiatanku punya tujuan yang lebih besar daripada kepentingan diriku sendiri.",
+      "pilihan": [
+        {
+          "id": "1",
+          "teks": "Hampir tidak pernah"
+        },
+        {
+          "id": "2",
+          "teks": "Jarang"
+        },
+        {
+          "id": "3",
+          "teks": "Kadang-kadang"
+        },
+        {
+          "id": "4",
+          "teks": "Sering"
+        },
+        {
+          "id": "5",
+          "teks": "Hampir selalu"
+        }
+      ],
+      "acak": false,
+      "gambar": "sc-makna-latar.webp",
+      "gambar_alt": "Latar yang tenang tanpa tokoh"
+    },
+    {
+      "id": "makna-43",
+      "nomor": 43,
+      "jenis": "MAKNA",
+      "kelompok": "MAKNA",
+      "kelas": null,
+      "sesi": 2,
+      "teks": "Aku mau membantu orang lain tanpa mengharapkan balasan.",
+      "pilihan": [
+        {
+          "id": "1",
+          "teks": "Hampir tidak pernah"
+        },
+        {
+          "id": "2",
+          "teks": "Jarang"
+        },
+        {
+          "id": "3",
+          "teks": "Kadang-kadang"
+        },
+        {
+          "id": "4",
+          "teks": "Sering"
+        },
+        {
+          "id": "5",
+          "teks": "Hampir selalu"
+        }
+      ],
+      "acak": false,
+      "gambar": "sc-makna-latar.webp",
+      "gambar_alt": "Latar yang tenang tanpa tokoh"
+    },
+    {
+      "id": "kuis-pemula-w1-01",
+      "nomor": 1,
+      "jenis": "KUIS",
+      "kelompok": "PEMULA-W1",
+      "kelas": "PEMULA",
+      "sesi": null,
+      "teks": "Sisi bayangan dalam hasil asesmen adalah...",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "Kelemahan yang tidak bisa diubah"
+        },
+        {
+          "id": "b",
+          "teks": "Kekuatan yang berlebihan sehingga menimbulkan masalah"
+        },
+        {
+          "id": "c",
+          "teks": "Archetype dengan skor terendah"
+        },
+        {
+          "id": "d",
+          "teks": "Kesalahan pada asesmen"
+        }
+      ],
+      "acak": true,
+      "gambar": null,
+      "gambar_alt": null
+    },
+    {
+      "id": "kuis-pemula-w1-02",
+      "nomor": 2,
+      "jenis": "KUIS",
+      "kelompok": "PEMULA-W1",
+      "kelas": "PEMULA",
+      "sesi": null,
+      "teks": "Area tumbuh sebaiknya dipahami sebagai...",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "Potensi yang bisa dilatih"
+        },
+        {
+          "id": "b",
+          "teks": "Cacat yang harus disembunyikan"
+        },
+        {
+          "id": "c",
+          "teks": "Vonis atas diri"
+        },
+        {
+          "id": "d",
+          "teks": "Hal yang sebaiknya diabaikan"
+        }
+      ],
+      "acak": true,
+      "gambar": null,
+      "gambar_alt": null
+    },
+    {
+      "id": "kuis-pemula-w1-03",
+      "nomor": 3,
+      "jenis": "KUIS",
+      "kelompok": "PEMULA-W1",
+      "kelas": "PEMULA",
+      "sesi": null,
+      "teks": "Salah paham sering berawal dari...",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "Suara yang terlalu pelan"
+        },
+        {
+          "id": "b",
+          "teks": "Asumsi yang tidak dicek"
+        },
+        {
+          "id": "c",
+          "teks": "Kata yang terlalu banyak"
+        },
+        {
+          "id": "d",
+          "teks": "Lawan bicara yang pendiam"
+        }
+      ],
+      "acak": true,
+      "gambar": null,
+      "gambar_alt": null
+    },
+    {
+      "id": "kuis-pemula-w2-01",
+      "nomor": 1,
+      "jenis": "KUIS",
+      "kelompok": "PEMULA-W2",
+      "kelas": "PEMULA",
+      "sesi": null,
+      "teks": "Tanda menyimak penuh adalah...",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "Menyiapkan jawaban sambil mendengar"
+        },
+        {
+          "id": "b",
+          "teks": "Memotong agar terlihat paham"
+        },
+        {
+          "id": "c",
+          "teks": "Meringkas ulang ucapan lawan bicara"
+        },
+        {
+          "id": "d",
+          "teks": "Mengalihkan topik"
+        }
+      ],
+      "acak": true,
+      "gambar": null,
+      "gambar_alt": null
+    },
+    {
+      "id": "kuis-pemula-w2-02",
+      "nomor": 2,
+      "jenis": "KUIS",
+      "kelompok": "PEMULA-W2",
+      "kelas": "PEMULA",
+      "sesi": null,
+      "teks": "Contoh pertanyaan terbuka adalah...",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "Apakah kamu senang?"
+        },
+        {
+          "id": "b",
+          "teks": "Kamu sudah makan?"
+        },
+        {
+          "id": "c",
+          "teks": "Bagaimana perasaanmu tentang hal itu?"
+        },
+        {
+          "id": "d",
+          "teks": "Betul, kan?"
+        }
+      ],
+      "acak": true,
+      "gambar": null,
+      "gambar_alt": null
+    },
+    {
+      "id": "kuis-pemula-w2-03",
+      "nomor": 3,
+      "jenis": "KUIS",
+      "kelompok": "PEMULA-W2",
+      "kelas": "PEMULA",
+      "sesi": null,
+      "teks": "Setelah menebak perasaan lawan bicara, sebaiknya...",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "Menyatakannya sebagai fakta"
+        },
+        {
+          "id": "b",
+          "teks": "Mengonfirmasi lewat pertanyaan"
+        },
+        {
+          "id": "c",
+          "teks": "Mengabaikannya"
+        },
+        {
+          "id": "d",
+          "teks": "Langsung menasihati"
+        }
+      ],
+      "acak": true,
+      "gambar": null,
+      "gambar_alt": null
+    },
+    {
+      "id": "kuis-pemula-w3-01",
+      "nomor": 1,
+      "jenis": "KUIS",
+      "kelompok": "PEMULA-W3",
+      "kelas": "PEMULA",
+      "sesi": null,
+      "teks": "Langkah pertama sebelum bicara adalah...",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "Menyiapkan banyak data"
+        },
+        {
+          "id": "b",
+          "teks": "Merumuskan inti pesan dalam satu kalimat"
+        },
+        {
+          "id": "c",
+          "teks": "Menghafal kata per kata"
+        },
+        {
+          "id": "d",
+          "teks": "Menentukan nada suara"
+        }
+      ],
+      "acak": true,
+      "gambar": null,
+      "gambar_alt": null
+    },
+    {
+      "id": "kuis-pemula-w3-02",
+      "nomor": 2,
+      "jenis": "KUIS",
+      "kelompok": "PEMULA-W3",
+      "kelas": "PEMULA",
+      "sesi": null,
+      "teks": "Susunan pesan singkat yang runtut adalah...",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "Isi, penutup, pembuka"
+        },
+        {
+          "id": "b",
+          "teks": "Pembuka, isi, penutup"
+        },
+        {
+          "id": "c",
+          "teks": "Penutup, pembuka, isi"
+        },
+        {
+          "id": "d",
+          "teks": "Isi saja"
+        }
+      ],
+      "acak": true,
+      "gambar": null,
+      "gambar_alt": null
+    },
+    {
+      "id": "kuis-pemula-w3-03",
+      "nomor": 3,
+      "jenis": "KUIS",
+      "kelompok": "PEMULA-W3",
+      "kelas": "PEMULA",
+      "sesi": null,
+      "teks": "Saat gugup, yang membantu adalah...",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "Bicara lebih cepat"
+        },
+        {
+          "id": "b",
+          "teks": "Menghindari tatapan"
+        },
+        {
+          "id": "c",
+          "teks": "Bicara sedikit lebih lambat dan memberi jeda"
+        },
+        {
+          "id": "d",
+          "teks": "Menahan napas"
+        }
+      ],
+      "acak": true,
+      "gambar": null,
+      "gambar_alt": null
+    },
+    {
+      "id": "kuis-pemula-w4-01",
+      "nomor": 1,
+      "jenis": "KUIS",
+      "kelompok": "PEMULA-W4",
+      "kelas": "PEMULA",
+      "sesi": null,
+      "teks": "Jujur dengan santun berarti...",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "Mengatakan apa saja tanpa disaring"
+        },
+        {
+          "id": "b",
+          "teks": "Menahan semua kebenaran"
+        },
+        {
+          "id": "c",
+          "teks": "Menyampaikan kebenaran dengan niat baik, waktu tepat, dan kata santun"
+        },
+        {
+          "id": "d",
+          "teks": "Menyampaikan lewat sindiran"
+        }
+      ],
+      "acak": true,
+      "gambar": null,
+      "gambar_alt": null
+    },
+    {
+      "id": "kuis-pemula-w4-02",
+      "nomor": 2,
+      "jenis": "KUIS",
+      "kelompok": "PEMULA-W4",
+      "kelas": "PEMULA",
+      "sesi": null,
+      "teks": "Kalimat yang memisahkan perilaku dari pribadi adalah...",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "\"Kamu memang ceroboh.\""
+        },
+        {
+          "id": "b",
+          "teks": "\"Laporan ini belum lengkap.\""
+        },
+        {
+          "id": "c",
+          "teks": "\"Kamu tidak pernah teliti.\""
+        },
+        {
+          "id": "d",
+          "teks": "\"Dasar pemalas.\""
+        }
+      ],
+      "acak": true,
+      "gambar": null,
+      "gambar_alt": null
+    },
+    {
+      "id": "kuis-pemula-w4-03",
+      "nomor": 3,
+      "jenis": "KUIS",
+      "kelompok": "PEMULA-W4",
+      "kelas": "PEMULA",
+      "sesi": null,
+      "teks": "Jika tidak bisa menepati janji, sebaiknya...",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "Diam saja"
+        },
+        {
+          "id": "b",
+          "teks": "Mengabari dan meminta maaf lebih awal"
+        },
+        {
+          "id": "c",
+          "teks": "Menyalahkan keadaan"
+        },
+        {
+          "id": "d",
+          "teks": "Berpura-pura lupa"
+        }
+      ],
+      "acak": true,
+      "gambar": null,
+      "gambar_alt": null
+    },
+    {
+      "id": "kuis-pemula-lulus-01",
+      "nomor": 1,
+      "jenis": "KUIS",
+      "kelompok": "PEMULA-LULUS",
+      "kelas": "PEMULA",
+      "sesi": null,
+      "teks": "Archetype utamamu Perencana. Sisi bayangannya yang perlu diwaspadai adalah...",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "Terlalu spontan"
+        },
+        {
+          "id": "b",
+          "teks": "Terlalu terikat pada rencana"
+        },
+        {
+          "id": "c",
+          "teks": "Kurang menyiapkan langkah"
+        },
+        {
+          "id": "d",
+          "teks": "Kurang tegas"
+        }
+      ],
+      "acak": true,
+      "gambar": null,
+      "gambar_alt": null
+    },
+    {
+      "id": "kuis-pemula-lulus-02",
+      "nomor": 2,
+      "jenis": "KUIS",
+      "kelompok": "PEMULA-LULUS",
+      "kelas": "PEMULA",
+      "sesi": null,
+      "teks": "Temanmu bercerita tentang masalahnya. Respons yang paling menunjukkan menyimak adalah...",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "Langsung memberi saran"
+        },
+        {
+          "id": "b",
+          "teks": "Meringkas ulang ceritanya dan menanyakan perasaannya"
+        },
+        {
+          "id": "c",
+          "teks": "Menceritakan pengalamanmu sendiri"
+        },
+        {
+          "id": "d",
+          "teks": "Mengalihkan ke topik lain"
+        }
+      ],
+      "acak": true,
+      "gambar": null,
+      "gambar_alt": null
+    },
+    {
+      "id": "kuis-pemula-lulus-03",
+      "nomor": 3,
+      "jenis": "KUIS",
+      "kelompok": "PEMULA-LULUS",
+      "kelas": "PEMULA",
+      "sesi": null,
+      "teks": "Pertanyaan yang paling menggali adalah...",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "\"Kamu marah, kan?\""
+        },
+        {
+          "id": "b",
+          "teks": "\"Sudah selesai?\""
+        },
+        {
+          "id": "c",
+          "teks": "\"Ceritakan, apa yang terjadi setelah itu?\""
+        },
+        {
+          "id": "d",
+          "teks": "\"Itu salahmu, bukan?\""
+        }
+      ],
+      "acak": true,
+      "gambar": null,
+      "gambar_alt": null
+    },
+    {
+      "id": "kuis-pemula-lulus-04",
+      "nomor": 4,
+      "jenis": "KUIS",
+      "kelompok": "PEMULA-LULUS",
+      "kelas": "PEMULA",
+      "sesi": null,
+      "teks": "Inti pesan sebaiknya dirumuskan...",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "Setelah selesai bicara"
+        },
+        {
+          "id": "b",
+          "teks": "Sebelum bicara"
+        },
+        {
+          "id": "c",
+          "teks": "Saat sedang bicara"
+        },
+        {
+          "id": "d",
+          "teks": "Tidak perlu dirumuskan"
+        }
+      ],
+      "acak": true,
+      "gambar": null,
+      "gambar_alt": null
+    },
+    {
+      "id": "kuis-pemula-lulus-05",
+      "nomor": 5,
+      "jenis": "KUIS",
+      "kelompok": "PEMULA-LULUS",
+      "kelas": "PEMULA",
+      "sesi": null,
+      "teks": "Kerangka pesan 1 menit yang baik adalah...",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "Sepuluh poin tanpa penutup"
+        },
+        {
+          "id": "b",
+          "teks": "Pembuka menarik, tiga poin, dan penutup berupa ajakan"
+        },
+        {
+          "id": "c",
+          "teks": "Cerita panjang tanpa inti"
+        },
+        {
+          "id": "d",
+          "teks": "Hanya penutup"
+        }
+      ],
+      "acak": true,
+      "gambar": null,
+      "gambar_alt": null
+    },
+    {
+      "id": "kuis-pemula-lulus-06",
+      "nomor": 6,
+      "jenis": "KUIS",
+      "kelompok": "PEMULA-LULUS",
+      "kelas": "PEMULA",
+      "sesi": null,
+      "teks": "Rekanmu terlambat lagi. Cara yang paling santun adalah...",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "Menegurnya di depan semua orang"
+        },
+        {
+          "id": "b",
+          "teks": "Bicara berdua, jelaskan dampaknya pada tim, lalu tanyakan kendalanya"
+        },
+        {
+          "id": "c",
+          "teks": "Menyindir lewat candaan"
+        },
+        {
+          "id": "d",
+          "teks": "Diam dan menyimpan kesal"
+        }
+      ],
+      "acak": true,
+      "gambar": null,
+      "gambar_alt": null
+    },
+    {
+      "id": "kuis-pemula-lulus-07",
+      "nomor": 7,
+      "jenis": "KUIS",
+      "kelompok": "PEMULA-LULUS",
+      "kelas": "PEMULA",
+      "sesi": null,
+      "teks": "Kepercayaan terutama dibangun dari...",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "Janji-janji besar"
+        },
+        {
+          "id": "b",
+          "teks": "Janji kecil yang ditepati secara konsisten"
+        },
+        {
+          "id": "c",
+          "teks": "Kata-kata yang indah"
+        },
+        {
+          "id": "d",
+          "teks": "Penampilan yang meyakinkan"
+        }
+      ],
+      "acak": true,
+      "gambar": null,
+      "gambar_alt": null
+    },
+    {
+      "id": "kuis-pemula-lulus-08",
+      "nomor": 8,
+      "jenis": "KUIS",
+      "kelompok": "PEMULA-LULUS",
+      "kelas": "PEMULA",
+      "sesi": null,
+      "teks": "Tujuan asesmen ulang di akhir kelas adalah... Menghukum peserta",
+      "pilihan": [
+        {
+          "id": "a",
+          "teks": "Melihat perubahan sebelum dan sesudah"
+        },
+        {
+          "id": "b",
+          "teks": "Membandingkan dengan peserta lain"
+        },
+        {
+          "id": "c",
+          "teks": "Memilih peserta terbaik"
+        },
+        {
+          "id": "d",
+          "teks": "Syarat Lulus, Apresiasi, dan Petunjuk Kitab"
+        }
+      ],
+      "acak": true,
+      "gambar": null,
+      "gambar_alt": null
+    }
+  ]
+}

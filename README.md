@@ -25,3 +25,11 @@ Open the player world and press **PUSAT BELAJAR**. It contains the 5-level curri
 
 - `npm install --legacy-peer-deps` (the original dependency set has a peer conflict)
 - `npm run selfcheck` verifies content integrity and engine behaviour
+
+
+## LEVEL UP Backend & Assessment Engine (Supabase)
+Skema Supabase, data soal/kunci/narasi, dan mesin pembaca diri TypeScript berada di folder `data/`, `supabase/`, `scripts/buat-seed.ts`, dan `tests/`. Lihat detail lengkap di `docs/LEVELUP_BACKEND_README.md`.
+
+- `npm run test:backend` menjalankan 89 unit test mesin backend (`node:test`)
+- `npm run typecheck:backend` memeriksa tipe TypeScript untuk mesin backend
+- `npm run seed:backend` membuat ulang `supabase/seed.sql` dari folder `data/`

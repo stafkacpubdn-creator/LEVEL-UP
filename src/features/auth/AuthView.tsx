@@ -1,16 +1,23 @@
-
 import { useState, type FormEvent } from 'react';
 import {
-  AlertCircle, ArrowLeft, ArrowRight, CheckCircle2, Eye, EyeOff, Loader2, 
-  Sparkles, Shirt, Palette, UserRound,
+  AlertCircle, ArrowLeft, CheckCircle2, Eye, EyeOff, Loader2, ShieldAlert,
+  UserCheck, Sparkles, Shirt, Palette, UserRound,
 } from 'lucide-react';
+import { ROLE_DESCRIPTIONS } from '../../data/demoData';
 import type { AuthScreenMode, DemoSession, UserRole } from '../../types/levelup';
-import { StaffAccess } from './StaffAccess';
+import { LoginPanelShell } from '../../components/LoginPanelShell';
+
 interface AuthViewProps {
   onEnterDemo: (session: DemoSession) => void;
 }
 
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+const ROLE_LABELS: Record<UserRole, string> = {
+  PLAYER: 'PESERTA',
+  FACILITATOR: 'PENDAMPING',
+  ADMIN: 'ADMINISTRATOR',
+};
 
 const CHARACTERS = [
   { id: 'atlas', name: 'Atlas', emoji: '🧑🏻', label: 'Tenang dan membumi', tone: 'from-slate-700 to-blue-950' },
@@ -30,6 +37,7 @@ const OUTFITS = [
 
 export function AuthView({ onEnterDemo }: AuthViewProps) {
   const [mode, setMode] = useState<AuthScreenMode>('login');
+  const [selectedRole, setSelectedRole] = useState<UserRole>('PLAYER');
   const [signupStage, setSignupStage] = useState<'account' | 'identity'>('account');
   const [displayName, setDisplayName] = useState('');
   const [nickname, setNickname] = useState('');
@@ -46,6 +54,7 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
   const [isLoading, setIsLoading] = useState(false);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
   const [successMessage, setSuccessMessage] = useState<string | null>(null);
+  const [imageFailed, setImageFailed] = useState(false);
 
   const resetFeedback = () => {
     setErrorMessage(null);
@@ -66,12 +75,23 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
       isDemo: true,
     });
 
-  const handleStaffAccess = (role: UserRole) =>
-    enter(
-      role,
-      role === 'ADMIN' ? 'Admin Demo' : 'Fasilitator Demo',
-      `${role.toLowerCase()}.contoh@demo.local`,
-    );
+  const handleQuickDemoEntry = (role: UserRole) => {
+    resetFeedback();
+    setIsLoading(true);
+
+    window.setTimeout(() => {
+      setIsLoading(false);
+      enter(
+        role,
+        role === 'PLAYER'
+          ? 'Pemain Demo'
+          : role === 'FACILITATOR'
+            ? 'Fasilitator Demo'
+            : 'Admin Demo',
+        `${role.toLowerCase()}.contoh@demo.local`,
+      );
+    }, 240);
+  };
 
   const handleSubmit = (event: FormEvent) => {
     event.preventDefault();
@@ -171,7 +191,7 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
     window.setTimeout(() => {
       setIsLoading(false);
       enter(
-        'PLAYER',
+        selectedRole,
         trimmedEmail.split('@')[0] || 'Peserta Demo',
         trimmedEmail,
       );
@@ -188,29 +208,40 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
     <div className="relative min-h-[100svh] overflow-hidden bg-[#061326] text-slate-100">
       <div className="absolute inset-0">
         <img
-          src={`${import.meta.env.BASE_URL}assets/peace-mission-hero.webp`}
+          src="/assets/login-hero-poster.webp"
           alt=""
           aria-hidden="true"
-          className="h-full w-full object-cover object-[35%_center]"
+          className="absolute inset-0 h-full min-h-[100svh] w-full object-cover object-center"
         />
-        <div className="absolute inset-0 bg-gradient-to-l from-[#061326]/70 via-transparent to-transparent" />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#061326]/75 via-transparent to-[#061326]/40" />
-        <div className="absolute inset-0 bg-[#061326]/40 lg:hidden" />
+        <video
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="auto"
+          poster="/assets/login-hero-poster.webp"
+          aria-hidden="true"
+          className="absolute inset-0 h-full min-h-[100svh] w-full object-cover object-center"
+        >
+          <source src="/assets/login-hero-background.mp4" type="video/mp4" />
+        </video>
+        <div className="absolute inset-0 bg-gradient-to-r from-[#061326]/15 via-[#061326]/10 to-[#061326]/65" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#061326]/80 via-transparent to-[#061326]/35" />
       </div>
 
-      <header className="absolute inset-x-0 top-0 z-50 flex items-center justify-between gap-4 px-5 py-4 sm:px-8 lg:px-12">
+      <header className="fixed inset-x-0 top-0 z-50 flex items-center justify-between gap-4 px-5 py-4 sm:px-8 lg:px-12">
         <div className="flex items-center gap-3">
           <img
-            src={`${import.meta.env.BASE_URL}assets/brand/ma-can-logo-light.svg`}
+            src="/assets/brand/gold ma-can-logo-holographic.svg"
             alt="MA·CAN"
-            className="h-auto w-28 drop-shadow-[0_2px_6px_rgba(0,0,0,.7)] sm:w-64 xl:w-80"
+            className="h-10 w-24 object-contain sm:h-12 sm:w-28"
           />
-          <span className="hidden h-14 w-px bg-white/50 sm:block" />
+          <span className="hidden h-10 w-px bg-white/50 sm:block" />
           <div className="leading-tight">
             <div className="font-display text-xl font-extrabold italic tracking-[.12em] text-white sm:text-3xl">
               LEVEL UP
             </div>
-            <div className="mt-1 text-[7px] font-semibold tracking-[.18em] sm:tracking-[.28em] text-slate-200 sm:text-[10px]">
+            <div className="mt-1 text-[8px] font-semibold tracking-[.28em] text-slate-200 sm:text-[10px]">
               UNIT KHUSUS KOMUNIKATOR
             </div>
           </div>
@@ -222,28 +253,55 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
           <a href="#program" className="hover:text-amber-300">Program</a>
         </nav>
 
-        <span className="shrink-0 whitespace-nowrap rounded-full border border-white/30 bg-[#061326]/40 px-3 py-2 text-xs text-white">
+        <span className="rounded-full border border-white/30 bg-[#061326]/40 px-3 py-2 text-xs text-white">
           ◎ ID
         </span>
       </header>
 
-      <main className="relative z-10 flex min-h-[100svh] flex-col items-center justify-center gap-5 px-4 pb-24 pt-24 lg:items-end lg:pb-14 lg:pr-24">
-        <div className="flex w-full max-w-[430px] flex-col items-center gap-3">
-          <section id="mission" aria-label="Misi Pekabaran" className="text-center drop-shadow-[0_3px_10px_rgba(0,0,0,.9)]">
-            <p className="text-base font-bold uppercase tracking-[.28em] text-amber-300 lg:text-lg">
+      <div className="relative z-10 mx-auto grid min-h-[100svh] max-w-[1800px] grid-cols-1 items-center px-4 pt-24 md:px-8 lg:grid-cols-12 lg:px-10">
+        <section
+          id="mission"
+          className="hidden lg:col-span-7 lg:block"
+          aria-label="Misi Pekabaran"
+        >
+          <div className="max-w-[560px] pt-24">
+            <p className="text-sm font-semibold uppercase tracking-[.28em] text-amber-300">
               Misi Pekabaran
             </p>
-            <h1 className="mt-2 font-display font-extrabold italic uppercase leading-[1.02] text-white text-[clamp(2.4rem,min(4.2vw,7.4vh),5rem)] max-lg:text-[2.6rem]">
-              Menuju<br />Peradaban<br /><span className="text-amber-300">Baru</span>
+
+            <h1 className="mt-3 font-display text-5xl font-semibold italic leading-[1.08] text-white xl:text-6xl">
+              PERADABAN<br />BARU
             </h1>
-            <p className="mt-2 text-sm italic leading-snug text-white lg:text-base">
+
+            <p className="mt-5 max-w-sm text-right text-lg italic leading-relaxed text-white/90">
               Sampaikan Pesan.<br />
               Bangun Pemahaman.<br />
               Majukan Peradaban.
             </p>
-          </section>
+          </div>
+        </section>
 
-          <div className="animate-lu-enter w-full max-w-[330px] rounded-2xl border border-amber-300/55 bg-[#061326]/20 p-5 shadow-[0_20px_60px_rgba(0,0,0,.35)] backdrop-blur-[3px] [text-shadow:0_1px_4px_rgba(0,0,0,.9)]">
+        <main className="relative z-20 flex min-h-[100svh] items-center justify-center px-4 py-28 sm:px-8 lg:col-span-5 lg:col-start-8 lg:px-5 lg:py-24">
+          <LoginPanelShell className="mx-auto w-full max-w-[370px]">
+          <div className="peace-login-panel mx-auto max-h-[calc(100svh-150px)] w-full max-w-[390px] overflow-y-auto overscroll-contain animate-lu-enter rounded-3xl border border-amber-300/55 p-5 shadow-[0_24px_80px_rgba(0,0,0,.55)] backdrop-blur-xl sm:p-7">
+            <div className="mb-6 rounded-xl border border-amber-400/30 bg-amber-500/10 p-3.5 text-xs leading-relaxed text-amber-100">
+              <div className="flex items-start gap-2.5">
+                <ShieldAlert
+                  className="mt-0.5 h-4 w-4 shrink-0 text-amber-300"
+                  aria-hidden="true"
+                />
+                <div>
+                  <p className="font-semibold text-amber-200">
+                    Mode Demo Prototipe Fase 1
+                  </p>
+                  <p className="mt-0.5 text-amber-100/85">
+                    Autentikasi ini simulasi lokal, bukan sistem keamanan produksi.
+                    Tidak menyimpan kata sandi asli.
+                  </p>
+                </div>
+              </div>
+            </div>
+
             {mode !== 'login' && (
               <button
                 type="button"
@@ -261,26 +319,56 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
               </button>
             )}
 
-            <div className="mb-4 text-center">
-              <h2 className="font-display text-base font-semibold uppercase tracking-wide text-white">
+            <div className="mb-6">
+              <h2 className="font-display text-2xl font-semibold text-white">
                 {mode === 'login'
-                  ? 'Masuk ke LEVEL UP'
+                  ? 'Masuk ke Ekosistem LEVEL UP'
                   : mode === 'signup'
                     ? signupStage === 'identity'
                       ? 'Buat Identitas Peserta'
                       : 'Buat Akun Demo'
                     : 'Bantuan Kata Sandi (Demo)'}
               </h2>
-              {mode !== 'login' && (
-                <p className="mt-1 text-xs text-slate-300">
-                  {mode === 'signup'
+
+              <p className="mt-1 text-sm text-slate-300">
+                {mode === 'login'
+                  ? 'Masuk untuk melanjutkan perjalanan.'
+                  : mode === 'signup'
                     ? signupStage === 'identity'
                       ? 'Pilih nama panggilan, avatar, dan pakaian yang akan menemani perjalanan Anda.'
                       : 'Registrasi demo dimulai dari data akun.'
                     : 'Pratinjau alur pemulihan kata sandi.'}
-                </p>
-              )}
+              </p>
             </div>
+
+            {mode !== 'forgot' && mode !== 'signup' && (
+              <div className="mb-5">
+                <span className="mb-2 block text-xs font-medium text-slate-200">
+                  Peran Tujuan (Simulasi Routing Demo)
+                </span>
+
+                <div className="grid grid-cols-3 gap-1.5 rounded-xl border border-slate-700/70 bg-slate-950/25 p-1">
+                  {(['PLAYER', 'FACILITATOR', 'ADMIN'] as UserRole[]).map((role) => (
+                    <button
+                      key={role}
+                      type="button"
+                      onClick={() => setSelectedRole(role)}
+                      className={`min-h-[40px] rounded-lg px-2 py-2 text-xs font-semibold ${
+                        selectedRole === role
+                          ? 'bg-sky-500 text-slate-950'
+                          : 'text-slate-200 hover:bg-white/10'
+                      }`}
+                    >
+                      {ROLE_LABELS[role]}
+                    </button>
+                  ))}
+                </div>
+
+                <p className="mt-2 text-xs text-slate-300">
+                  {ROLE_DESCRIPTIONS[selectedRole].summaryId}
+                </p>
+              </div>
+            )}
 
             {errorMessage && (
               <div
@@ -303,7 +391,7 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
             )}
 
             {mode === 'signup' && signupStage === 'identity' ? (
-              <div className="max-h-[55svh] space-y-5 overflow-y-auto pr-1">
+              <div className="space-y-5">
                 <div className="rounded-2xl border border-amber-400/30 bg-slate-950/30 p-4">
                   <div className="flex items-center gap-4">
                     <div
@@ -343,7 +431,7 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
                     value={nickname}
                     onChange={(e) => setNickname(e.target.value)}
                     placeholder="Nama panggilan dalam LEVEL UP"
-                    className="min-h-[44px] w-full rounded-xl border border-white/30 bg-slate-950/20 px-3.5 text-sm text-white placeholder:text-slate-300 focus:border-amber-400 focus:outline-none"
+                    className="min-h-[44px] w-full rounded-xl border border-white/30 bg-slate-950/35 px-3.5 text-sm text-white placeholder:text-slate-300 focus:border-amber-400 focus:outline-none"
                   />
                   <p className="mt-1 text-xs text-slate-300">
                     Maksimal 24 karakter. Hindari data pribadi yang sensitif.
@@ -498,7 +586,7 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
                       value={displayName}
                       onChange={(e) => setDisplayName(e.target.value)}
                       placeholder="Nama Anda"
-                      className="min-h-[44px] w-full rounded-xl border border-white/30 bg-slate-950/20 px-3.5 py-2.5 text-sm text-white placeholder:text-slate-300 focus:border-sky-400 focus:outline-none"
+                      className="min-h-[44px] w-full rounded-xl border border-white/30 bg-slate-950/35 px-3.5 py-2.5 text-sm text-white placeholder:text-slate-300 focus:border-sky-400 focus:outline-none"
                     />
                   </div>
                 )}
@@ -514,7 +602,7 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     placeholder="nama@contoh.id"
-                    className="min-h-[44px] w-full rounded-xl border border-white/30 bg-slate-950/20 px-3.5 py-2.5 text-sm text-white placeholder:text-slate-300 focus:border-sky-400 focus:outline-none"
+                    className="min-h-[44px] w-full rounded-xl border border-white/30 bg-slate-950/35 px-3.5 py-2.5 text-sm text-white placeholder:text-slate-300 focus:border-sky-400 focus:outline-none"
                   />
                 </div>
 
@@ -543,7 +631,7 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
                         value={password}
                         onChange={(e) => setPassword(e.target.value)}
                         placeholder="Minimal 6 karakter"
-                        className="min-h-[44px] w-full rounded-xl border border-white/30 bg-slate-950/20 py-2.5 pl-3.5 pr-11 text-sm text-white placeholder:text-slate-300 focus:border-sky-400 focus:outline-none"
+                        className="min-h-[44px] w-full rounded-xl border border-white/30 bg-slate-950/35 py-2.5 pl-3.5 pr-11 text-sm text-white placeholder:text-slate-300 focus:border-sky-400 focus:outline-none"
                       />
                       <button
                         type="button"
@@ -570,7 +658,7 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
                         value={confirmPassword}
                         onChange={(e) => setConfirmPassword(e.target.value)}
                         placeholder="Ulangi kata sandi"
-                        className="min-h-[44px] w-full rounded-xl border border-white/30 bg-slate-950/20 px-3.5 pr-11 text-sm text-white placeholder:text-slate-300 focus:border-sky-400 focus:outline-none"
+                        className="min-h-[44px] w-full rounded-xl border border-white/30 bg-slate-950/35 px-3.5 pr-11 text-sm text-white placeholder:text-slate-300 focus:border-sky-400 focus:outline-none"
                       />
                       <button
                         type="button"
@@ -599,32 +687,52 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
                 <button
                   type="submit"
                   disabled={isLoading}
-                  className="inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-full bg-gradient-to-r from-amber-400 to-yellow-200 px-4 py-2.5 text-sm font-semibold text-slate-950 hover:brightness-105 disabled:opacity-60"
+                  className="inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-xl bg-sky-500 px-4 py-2.5 text-sm font-semibold text-slate-950 hover:bg-sky-400 disabled:opacity-60"
                 >
                   {isLoading && <Loader2 className="h-4 w-4 animate-spin" />}
                   <span>
                     {mode === 'login'
-                      ? 'MASUK AKADEMI'
+                      ? ROLE_DESCRIPTIONS[selectedRole].destinationLabel
                       : mode === 'signup'
                         ? 'LANJUT KE IDENTITAS PESERTA'
                         : 'Simulasikan Permintaan Reset'}
                   </span>
-                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </button>
               </form>
             )}
 
             {mode === 'login' && (
-              <p className="mt-4 text-center text-xs text-slate-200">
-                Belum memiliki akun demo?{' '}
-                <button
-                  type="button"
-                  onClick={() => switchMode('signup')}
-                  className="font-semibold text-amber-300 hover:text-amber-200"
-                >
-                  Daftar di sini
-                </button>
-              </p>
+              <div className="mt-6 border-t border-white/20 pt-5">
+                <p className="mb-2.5 text-xs font-medium text-slate-200">
+                  Akses Cepat Tinjauan Fase 1
+                </p>
+
+                <div className="grid grid-cols-1 gap-2 sm:grid-cols-3">
+                  {(['PLAYER', 'FACILITATOR', 'ADMIN'] as UserRole[]).map((role) => (
+                    <button
+                      key={role}
+                      type="button"
+                      disabled={isLoading}
+                      onClick={() => handleQuickDemoEntry(role)}
+                      className="inline-flex min-h-[40px] items-center justify-center gap-1.5 rounded-xl border border-white/25 bg-slate-950/30 px-3 py-2 text-xs font-medium text-slate-100 hover:border-sky-400/50"
+                    >
+                      <UserCheck size={14} className="text-sky-300" />
+                      Demo {ROLE_LABELS[role]}
+                    </button>
+                  ))}
+                </div>
+
+                <p className="mt-5 text-center text-xs text-slate-200">
+                  Belum memiliki akun demo?{' '}
+                  <button
+                    type="button"
+                    onClick={() => switchMode('signup')}
+                    className="font-semibold text-sky-300 hover:text-sky-200"
+                  >
+                    Daftar di sini
+                  </button>
+                </p>
+              </div>
             )}
 
             {mode === 'signup' && signupStage === 'account' && (
@@ -639,18 +747,14 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
                 </button>
               </p>
             )}
-            <p className="mt-3 text-center text-[10px] leading-snug text-slate-200">
-              Mode Demo Fase 1: simulasi lokal, bukan keamanan produksi. Kata sandi tidak disimpan.
-            </p>
           </div>
-        </div>
-      </main>
-
-      <StaffAccess onGranted={handleStaffAccess} />
+          </LoginPanelShell>
+        </main>
+      </div>
 
       <footer
         id="program"
-        className="absolute inset-x-0 bottom-0 z-40 hidden items-center justify-center gap-7 border-t border-white/20 bg-[#061326]/35 px-6 py-4 text-[10px] font-semibold tracking-[.12em] text-white/90 backdrop-blur-sm lg:flex"
+        className="fixed inset-x-0 bottom-0 z-50 hidden items-center justify-center gap-7 border-t border-white/20 bg-[#061326]/35 px-6 py-4 text-[10px] font-semibold tracking-[.12em] text-white/90 backdrop-blur-sm lg:flex"
       >
         <span>◉ AMATI</span>
         <span>⌕ TEMUKAN</span>

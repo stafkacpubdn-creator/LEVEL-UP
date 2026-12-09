@@ -1,0 +1,84 @@
+{
+  "versi": "1.0.0",
+  "kelas": [
+    {
+      "kode": "PEMULA",
+      "nama": "Pemula",
+      "urutan": 1,
+      "durasi_minggu": 4,
+      "syarat_lulus": {
+        "modul_min": 12,
+        "rata_kuis_mingguan_min_persen": 70,
+        "kuis_kelulusan": {
+          "benar_min": 6,
+          "total": 8
+        },
+        "hari_terisi_min": 20,
+        "hari_total": 28,
+        "asesmen_ulang": true
+      }
+    },
+    {
+      "kode": "MANDIRI",
+      "nama": "Mandiri",
+      "urutan": 2,
+      "durasi_minggu": 6,
+      "syarat_lulus": {
+        "modul_min": 18,
+        "kuis_kelulusan": {
+          "benar_min": 7,
+          "total": 10
+        },
+        "hari_terisi_min": 30,
+        "hari_total": 42,
+        "asesmen_ulang": true,
+        "proyek": true,
+        "_catatan": "Dokumen menulis 26 dari 36 hari. 6 minggu = 42 hari, 70% = 30 hari. Konfirmasi."
+      }
+    },
+    {
+      "kode": "UTAMA",
+      "nama": "Utama",
+      "urutan": 3,
+      "durasi_minggu": 8,
+      "syarat_lulus": {
+        "modul_min": 24,
+        "kuis_kelulusan": {
+          "benar_min": 9,
+          "total": 12
+        },
+        "hari_terisi_min": 40,
+        "hari_total": 56,
+        "asesmen_ulang": true,
+        "proyek": true,
+        "_catatan": "Dokumen menulis 39 dari 56 hari (69,6%). Untuk 70% dibutuhkan 40. Konfirmasi."
+      }
+    },
+    {
+      "kode": "PELATIH_MENTOR",
+      "nama": "Pelatih Level Mentor",
+      "urutan": 4,
+      "durasi_minggu": 6,
+      "syarat_lulus": {
+        "modul_min": 18,
+        "asesmen_ulang": true,
+        "praktik_wajib": true,
+        "ulasan_positif": true,
+        "ujian_etika": true,
+        "verifikasi": true
+      }
+    },
+    {
+      "kode": "PELATIH_PAKAR",
+      "nama": "Pelatih Level Pakar",
+      "urutan": 5,
+      "durasi_minggu": 8,
+      "syarat_lulus": {
+        "asesmen_ulang": true,
+        "karya_pakar_disetujui": true,
+        "praktik_membimbing": true,
+        "verifikasi": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,473 @@
+{
+  "versi": "1.0.0",
+  "kunci": {
+    "peta-01": {
+      "tipe": "ARCHETYPE",
+      "bobot": {
+        "a": "PJ",
+        "b": "PM",
+        "c": "PH",
+        "d": "PC",
+        "e": "PR"
+      }
+    },
+    "peta-02": {
+      "tipe": "ARCHETYPE",
+      "bobot": {
+        "a": "PJ",
+        "b": "PM",
+        "c": "PH",
+        "d": "PC",
+        "e": "PR"
+      }
+    },
+    "peta-03": {
+      "tipe": "ARCHETYPE",
+      "bobot": {
+        "a": "PJ",
+        "b": "PM",
+        "c": "PH",
+        "d": "PC",
+        "e": "PR"
+      }
+    },
+    "peta-04": {
+      "tipe": "ARCHETYPE",
+      "bobot": {
+        "a": "PJ",
+        "b": "PM",
+        "c": "PH",
+        "d": "PC",
+        "e": "PR"
+      }
+    },
+    "peta-05": {
+      "tipe": "ARCHETYPE",
+      "bobot": {
+        "a": "PJ",
+        "b": "PM",
+        "c": "PH",
+        "d": "PC",
+        "e": "PR"
+      }
+    },
+    "peta-06": {
+      "tipe": "ARCHETYPE",
+      "bobot": {
+        "a": "PJ",
+        "b": "PM",
+        "c": "PH",
+        "d": "PC",
+        "e": "PR"
+      }
+    },
+    "peta-07": {
+      "tipe": "ARCHETYPE",
+      "bobot": {
+        "a": "PJ",
+        "b": "PM",
+        "c": "PH",
+        "d": "PC",
+        "e": "PR"
+      }
+    },
+    "peta-08": {
+      "tipe": "ARCHETYPE",
+      "bobot": {
+        "a": "PJ",
+        "b": "PM",
+        "c": "PH",
+        "d": "PC",
+        "e": "PR"
+      }
+    },
+    "peta-09": {
+      "tipe": "ARCHETYPE",
+      "bobot": {
+        "a": "PJ",
+        "b": "PM",
+        "c": "PH",
+        "d": "PC",
+        "e": "PR"
+      }
+    },
+    "peta-10": {
+      "tipe": "ARCHETYPE",
+      "bobot": {
+        "a": "PJ",
+        "b": "PM",
+        "c": "PH",
+        "d": "PC",
+        "e": "PR"
+      }
+    },
+    "peta-11": {
+      "tipe": "ARCHETYPE",
+      "bobot": {
+        "a": "PJ",
+        "b": "PM",
+        "c": "PH",
+        "d": "PC",
+        "e": "PR"
+      }
+    },
+    "peta-12": {
+      "tipe": "ARCHETYPE",
+      "bobot": {
+        "a": "PJ",
+        "b": "PM",
+        "c": "PH",
+        "d": "PC",
+        "e": "PR"
+      }
+    },
+    "peta-13": {
+      "tipe": "ARCHETYPE",
+      "bobot": {
+        "a": "PJ",
+        "b": "PM",
+        "c": "PH",
+        "d": "PC",
+        "e": "PR"
+      }
+    },
+    "peta-14": {
+      "tipe": "ARCHETYPE",
+      "bobot": {
+        "a": "PJ",
+        "b": "PM",
+        "c": "PH",
+        "d": "PC",
+        "e": "PR"
+      }
+    },
+    "peta-15": {
+      "tipe": "ARCHETYPE",
+      "bobot": {
+        "a": "PJ",
+        "b": "PM",
+        "c": "PH",
+        "d": "PC",
+        "e": "PR"
+      }
+    },
+    "peta-16": {
+      "tipe": "ARCHETYPE",
+      "bobot": {
+        "a": "PJ",
+        "b": "PM",
+        "c": "PH",
+        "d": "PC",
+        "e": "PR"
+      }
+    },
+    "peta-17": {
+      "tipe": "ARCHETYPE",
+      "bobot": {
+        "a": "PJ",
+        "b": "PM",
+        "c": "PH",
+        "d": "PC",
+        "e": "PR"
+      }
+    },
+    "peta-18": {
+      "tipe": "ARCHETYPE",
+      "bobot": {
+        "a": "PJ",
+        "b": "PM",
+        "c": "PH",
+        "d": "PC",
+        "e": "PR"
+      }
+    },
+    "peta-19": {
+      "tipe": "ARCHETYPE",
+      "bobot": {
+        "a": "PJ",
+        "b": "PM",
+        "c": "PH",
+        "d": "PC",
+        "e": "PR"
+      }
+    },
+    "peta-20": {
+      "tipe": "ARCHETYPE",
+      "bobot": {
+        "a": "PJ",
+        "b": "PM",
+        "c": "PH",
+        "d": "PC",
+        "e": "PR"
+      }
+    },
+    "peta-21": {
+      "tipe": "ARCHETYPE",
+      "bobot": {
+        "a": "PJ",
+        "b": "PM",
+        "c": "PH",
+        "d": "PC",
+        "e": "PR"
+      }
+    },
+    "peta-22": {
+      "tipe": "ARCHETYPE",
+      "bobot": {
+        "a": "PJ",
+        "b": "PM",
+        "c": "PH",
+        "d": "PC",
+        "e": "PR"
+      }
+    },
+    "peta-23": {
+      "tipe": "ARCHETYPE",
+      "bobot": {
+        "a": "PJ",
+        "b": "PM",
+        "c": "PH",
+        "d": "PC",
+        "e": "PR"
+      }
+    },
+    "peta-24": {
+      "tipe": "ARCHETYPE",
+      "bobot": {
+        "a": "PJ",
+        "b": "PM",
+        "c": "PH",
+        "d": "PC",
+        "e": "PR"
+      }
+    },
+    "peta-25": {
+      "tipe": "ARCHETYPE",
+      "bobot": {
+        "a": "PJ",
+        "b": "PM",
+        "c": "PH",
+        "d": "PC",
+        "e": "PR"
+      }
+    },
+    "nalar-26": {
+      "tipe": "BENAR",
+      "benar": "b"
+    },
+    "nalar-27": {
+      "tipe": "BENAR",
+      "benar": "b"
+    },
+    "nalar-28": {
+      "tipe": "BENAR",
+      "benar": "a"
+    },
+    "nalar-29": {
+      "tipe": "BENAR",
+      "benar": "c"
+    },
+    "nalar-30": {
+      "tipe": "BENAR",
+      "benar": "b"
+    },
+    "nalar-31": {
+      "tipe": "BENAR",
+      "benar": "c"
+    },
+    "emosi-32": {
+      "tipe": "POIN",
+      "poin": {
+        "a": 0,
+        "b": 1,
+        "c": 3,
+        "d": 2
+      }
+    },
+    "emosi-33": {
+      "tipe": "POIN",
+      "poin": {
+        "a": 0,
+        "b": 1,
+        "c": 3,
+        "d": 2
+      }
+    },
+    "emosi-34": {
+      "tipe": "POIN",
+      "poin": {
+        "a": 1,
+        "b": 0,
+        "c": 3,
+        "d": 2
+      }
+    },
+    "emosi-35": {
+      "tipe": "POIN",
+      "poin": {
+        "a": 1,
+        "b": 3,
+        "c": 0,
+        "d": 2
+      }
+    },
+    "emosi-36": {
+      "tipe": "POIN",
+      "poin": {
+        "a": 0,
+        "b": 1,
+        "c": 3,
+        "d": 2
+      }
+    },
+    "emosi-37": {
+      "tipe": "POIN",
+      "poin": {
+        "a": 0,
+        "b": 1,
+        "c": 3,
+        "d": 2
+      }
+    },
+    "makna-38": {
+      "tipe": "POIN",
+      "poin": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5
+      }
+    },
+    "makna-39": {
+      "tipe": "POIN",
+      "poin": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5
+      }
+    },
+    "makna-40": {
+      "tipe": "POIN",
+      "poin": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5
+      }
+    },
+    "makna-41": {
+      "tipe": "POIN",
+      "poin": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5
+      }
+    },
+    "makna-42": {
+      "tipe": "POIN",
+      "poin": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5
+      }
+    },
+    "makna-43": {
+      "tipe": "POIN",
+      "poin": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5
+      }
+    },
+    "kuis-pemula-w1-01": {
+      "tipe": "BENAR",
+      "benar": "b"
+    },
+    "kuis-pemula-w1-02": {
+      "tipe": "BENAR",
+      "benar": "a"
+    },
+    "kuis-pemula-w1-03": {
+      "tipe": "BENAR",
+      "benar": "b"
+    },
+    "kuis-pemula-w2-01": {
+      "tipe": "BENAR",
+      "benar": "c"
+    },
+    "kuis-pemula-w2-02": {
+      "tipe": "BENAR",
+      "benar": "c"
+    },
+    "kuis-pemula-w2-03": {
+      "tipe": "BENAR",
+      "benar": "b"
+    },
+    "kuis-pemula-w3-01": {
+      "tipe": "BENAR",
+      "benar": "b"
+    },
+    "kuis-pemula-w3-02": {
+      "tipe": "BENAR",
+      "benar": "b"
+    },
+    "kuis-pemula-w3-03": {
+      "tipe": "BENAR",
+      "benar": "c"
+    },
+    "kuis-pemula-w4-01": {
+      "tipe": "BENAR",
+      "benar": "c"
+    },
+    "kuis-pemula-w4-02": {
+      "tipe": "BENAR",
+      "benar": "b"
+    },
+    "kuis-pemula-w4-03": {
+      "tipe": "BENAR",
+      "benar": "b"
+    },
+    "kuis-pemula-lulus-01": {
+      "tipe": "BENAR",
+      "benar": "b"
+    },
+    "kuis-pemula-lulus-02": {
+      "tipe": "BENAR",
+      "benar": "b"
+    },
+    "kuis-pemula-lulus-03": {
+      "tipe": "BENAR",
+      "benar": "c"
+    },
+    "kuis-pemula-lulus-04": {
+      "tipe": "BENAR",
+      "benar": "b"
+    },
+    "kuis-pemula-lulus-05": {
+      "tipe": "BENAR",
+      "benar": "b"
+    },
+    "kuis-pemula-lulus-06": {
+      "tipe": "BENAR",
+      "benar": "b"
+    },
+    "kuis-pemula-lulus-07": {
+      "tipe": "BENAR",
+      "benar": "b"
+    },
+    "kuis-pemula-lulus-08": {
+      "tipe": "BENAR",
+      "benar": "a"
+    }
+  }
+}

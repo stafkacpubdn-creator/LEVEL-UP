@@ -1,0 +1,176 @@
+{
+  "versi": "1.0.0",
+  "kebiasaan": [
+    {
+      "kode": "pemula-inti-w1",
+      "kelas": "PEMULA",
+      "minggu": 1,
+      "jenis": "INTI",
+      "archetype": null,
+      "teks": "Jeda 2 menit: tulis satu kekuatan komunikasi yang kamu pakai hari ini",
+      "cara_menandai": "Mengetik satu kalimat"
+    },
+    {
+      "kode": "pemula-inti-w2",
+      "kelas": "PEMULA",
+      "minggu": 2,
+      "jenis": "INTI",
+      "archetype": null,
+      "teks": "Menyimak satu orang selama 3 menit tanpa memotong",
+      "cara_menandai": "Mencentang, plus satu hal yang kamu pelajari dari orang itu"
+    },
+    {
+      "kode": "pemula-inti-w3",
+      "kelas": "PEMULA",
+      "minggu": 3,
+      "jenis": "INTI",
+      "archetype": null,
+      "teks": "Sampaikan satu pesan dengan inti satu kalimat yang jelas",
+      "cara_menandai": "Mengetik inti pesan yang disampaikan"
+    },
+    {
+      "kode": "pemula-inti-w4",
+      "kelas": "PEMULA",
+      "minggu": 4,
+      "jenis": "INTI",
+      "archetype": null,
+      "teks": "Tepati satu janji kecil dan sampaikan satu kejujuran dengan santun",
+      "cara_menandai": "Mencentang kedua hal dan menulis satu contoh"
+    },
+    {
+      "kode": "pemula-penguat-PJ",
+      "kelas": "PEMULA",
+      "minggu": null,
+      "jenis": "PENGUAT",
+      "archetype": "PJ",
+      "teks": "Mulai satu percakapan dengan orang yang belum akrab",
+      "cara_menandai": null
+    },
+    {
+      "kode": "pemula-pertumbuhan-PJ",
+      "kelas": "PEMULA",
+      "minggu": null,
+      "jenis": "PERTUMBUHAN",
+      "archetype": "PJ",
+      "teks": "Lakukan satu hal kecil yang baru, misalnya menyapa lebih dulu, tanpa menunggu siap",
+      "cara_menandai": null
+    },
+    {
+      "kode": "pemula-penyeimbang-PJ",
+      "kelas": "PEMULA",
+      "minggu": null,
+      "jenis": "PENYEIMBANG",
+      "archetype": "PJ",
+      "teks": "Sebelum menjawab, ulangi inti ucapan lawan bicara dengan kata-katamu sendiri",
+      "cara_menandai": "Sekali per minggu"
+    },
+    {
+      "kode": "pemula-penguat-PM",
+      "kelas": "PEMULA",
+      "minggu": null,
+      "jenis": "PENGUAT",
+      "archetype": "PM",
+      "teks": "Ringkas satu gagasan dalam tiga kalimat",
+      "cara_menandai": null
+    },
+    {
+      "kode": "pemula-pertumbuhan-PM",
+      "kelas": "PEMULA",
+      "minggu": null,
+      "jenis": "PERTUMBUHAN",
+      "archetype": "PM",
+      "teks": "Sebelum menyampaikan pendapat, tulis dua alasan di baliknya",
+      "cara_menandai": null
+    },
+    {
+      "kode": "pemula-penyeimbang-PM",
+      "kelas": "PEMULA",
+      "minggu": null,
+      "jenis": "PENYEIMBANG",
+      "archetype": "PM",
+      "teks": "Tanyakan \"apa yang kamu rasakan?\" kepada satu orang",
+      "cara_menandai": "Sekali per minggu"
+    },
+    {
+      "kode": "pemula-penguat-PH",
+      "kelas": "PEMULA",
+      "minggu": null,
+      "jenis": "PENGUAT",
+      "archetype": "PH",
+      "teks": "Tanyakan kabar dengan tulus kepada satu orang dan simak jawabannya",
+      "cara_menandai": null
+    },
+    {
+      "kode": "pemula-pertumbuhan-PH",
+      "kelas": "PEMULA",
+      "minggu": null,
+      "jenis": "PERTUMBUHAN",
+      "archetype": "PH",
+      "teks": "Ulangi ucapan lawan bicara dengan kata-katamu, lalu tanyakan perasaannya",
+      "cara_menandai": null
+    },
+    {
+      "kode": "pemula-penyeimbang-PH",
+      "kelas": "PEMULA",
+      "minggu": null,
+      "jenis": "PENYEIMBANG",
+      "archetype": "PH",
+      "teks": "Sampaikan satu hal jujur dengan sopan",
+      "cara_menandai": "Sekali per minggu"
+    },
+    {
+      "kode": "pemula-penguat-PC",
+      "kelas": "PEMULA",
+      "minggu": null,
+      "jenis": "PENGUAT",
+      "archetype": "PC",
+      "teks": "Sampaikan satu pesan dalam bentuk cerita atau perumpamaan",
+      "cara_menandai": null
+    },
+    {
+      "kode": "pemula-pertumbuhan-PC",
+      "kelas": "PEMULA",
+      "minggu": null,
+      "jenis": "PERTUMBUHAN",
+      "archetype": "PC",
+      "teks": "Ubah satu penjelasan menjadi perumpamaan sederhana",
+      "cara_menandai": null
+    },
+    {
+      "kode": "pemula-penyeimbang-PC",
+      "kelas": "PEMULA",
+      "minggu": null,
+      "jenis": "PENYEIMBANG",
+      "archetype": "PC",
+      "teks": "Tulis satu kalimat inti sebelum mulai berkreasi",
+      "cara_menandai": "Sekali per minggu"
+    },
+    {
+      "kode": "pemula-penguat-PR",
+      "kelas": "PEMULA",
+      "minggu": null,
+      "jenis": "PENGUAT",
+      "archetype": "PR",
+      "teks": "Tulis tujuan satu percakapan penting sebelum memulainya",
+      "cara_menandai": null
+    },
+    {
+      "kode": "pemula-pertumbuhan-PR",
+      "kelas": "PEMULA",
+      "minggu": null,
+      "jenis": "PERTUMBUHAN",
+      "archetype": "PR",
+      "teks": "Tulis tiga langkah yang akan kamu ambil sebelum percakapan penting",
+      "cara_menandai": null
+    },
+    {
+      "kode": "pemula-penyeimbang-PR",
+      "kelas": "PEMULA",
+      "minggu": null,
+      "jenis": "PENYEIMBANG",
+      "archetype": "PR",
+      "teks": "Biarkan satu percakapan mengalir tanpa agenda",
+      "cara_menandai": "Sekali per minggu"
+    }
+  ]
+}

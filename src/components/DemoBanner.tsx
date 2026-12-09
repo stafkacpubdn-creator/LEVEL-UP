@@ -1,12 +1,15 @@
 import { LogOut } from 'lucide-react';
-import type { DemoSession } from '../types/levelup';
+import type { DemoSession, UserRole } from '../types/levelup';
 
 interface DemoBannerProps {
   session: DemoSession;
+  onSwitchRole: (role: UserRole) => void;
   onLogout: () => void;
 }
 
-export function DemoBanner({ session, onLogout }: DemoBannerProps) {
+const ROLES: UserRole[] = ['PLAYER', 'FACILITATOR', 'ADMIN'];
+
+export function DemoBanner({ session, onSwitchRole, onLogout }: DemoBannerProps) {
   return (
     <div
       role="region"
@@ -27,6 +30,30 @@ export function DemoBanner({ session, onLogout }: DemoBannerProps) {
         </div>
 
         <div className="flex items-center gap-2 sm:gap-3">
+          <div
+            role="group"
+            aria-label="Ganti tampilan peran demo"
+            className="flex items-center gap-1 rounded-lg bg-[#0D182E] p-1 border border-slate-800"
+          >
+            {ROLES.map((role) => {
+              const active = session.role === role;
+              return (
+                <button
+                  key={role}
+                  type="button"
+                  onClick={() => onSwitchRole(role)}
+                  className={`min-h-[32px] rounded-md px-2.5 py-1 text-xs font-medium transition-colors whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-400 ${
+                    active
+                      ? 'bg-sky-500/20 text-sky-200 border border-sky-400/40'
+                      : 'text-slate-400 hover:text-slate-100 border border-transparent'
+                  }`}
+                >
+                  {role}
+                </button>
+              );
+            })}
+          </div>
+
           <button
             type="button"
             onClick={onLogout}

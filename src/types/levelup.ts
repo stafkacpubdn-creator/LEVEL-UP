@@ -115,3 +115,13 @@ export interface DemoAdminModuleRecord {
   learningCycleStage: string;
   approvalStatus: 'Pratinjau Fase 1' | 'Kerangka Rencana' | 'Segera Hadir';
 }
+
+/** Identitas avatar peserta (lima archetype × dua presentasi karakter = 10 slot video sambutan). */
+export type PlayerArchetypeId = 'explorer' | 'scholar' | 'communicator' | 'creator' | 'strategist';
+
+export type CharacterPresentation = 'male' | 'female';
+
+export interface PlayerIdentity {
+  archetypeId: PlayerArchetypeId;
+  presentation: CharacterPresentation;
+}

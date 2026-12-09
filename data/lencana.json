@@ -1,0 +1,106 @@
+{
+  "versi": "1.0.0",
+  "lencana": [
+    {
+      "kode": "langkah_pertama",
+      "nama": "Langkah Pertama",
+      "syarat": {
+        "tipe": "LAPORAN_PERTAMA"
+      }
+    },
+    {
+      "kode": "penyimak_setia",
+      "nama": "Penyimak Setia",
+      "syarat": {
+        "tipe": "INTI_MINGGU",
+        "kelas": "PEMULA",
+        "minggu": 2,
+        "hari_min": 5
+      }
+    },
+    {
+      "kode": "penutur_jelas",
+      "nama": "Penutur Jelas",
+      "syarat": {
+        "tipe": "INTI_MINGGU",
+        "kelas": "PEMULA",
+        "minggu": 3,
+        "hari_min": 5
+      }
+    },
+    {
+      "kode": "jujur_santun",
+      "nama": "Jujur dan Santun",
+      "syarat": {
+        "tipe": "INTI_MINGGU",
+        "kelas": "PEMULA",
+        "minggu": 4,
+        "hari_min": 5
+      }
+    },
+    {
+      "kode": "streak_3",
+      "nama": "Streak 3 Hari",
+      "syarat": {
+        "tipe": "STREAK",
+        "hari": 3
+      }
+    },
+    {
+      "kode": "streak_7",
+      "nama": "Streak 7 Hari",
+      "syarat": {
+        "tipe": "STREAK",
+        "hari": 7
+      }
+    },
+    {
+      "kode": "streak_14",
+      "nama": "Streak 14 Hari",
+      "syarat": {
+        "tipe": "STREAK",
+        "hari": 14
+      }
+    },
+    {
+      "kode": "streak_21",
+      "nama": "Streak 21 Hari",
+      "syarat": {
+        "tipe": "STREAK",
+        "hari": 21
+      }
+    },
+    {
+      "kode": "streak_28",
+      "nama": "Streak 28 Hari",
+      "syarat": {
+        "tipe": "STREAK",
+        "hari": 28
+      }
+    },
+    {
+      "kode": "lulusan_pemula",
+      "nama": "Lulusan Pemula",
+      "syarat": {
+        "tipe": "LULUS_KELAS",
+        "kelas": "PEMULA"
+      }
+    },
+    {
+      "kode": "lulusan_mandiri",
+      "nama": "Lulusan Mandiri",
+      "syarat": {
+        "tipe": "LULUS_KELAS",
+        "kelas": "MANDIRI"
+      }
+    },
+    {
+      "kode": "lulusan_utama",
+      "nama": "Lulusan Utama",
+      "syarat": {
+        "tipe": "LULUS_KELAS",
+        "kelas": "UTAMA"
+      }
+    }
+  ]
+}
