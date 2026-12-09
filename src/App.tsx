@@ -98,9 +98,7 @@ export default function App() {
         />
       )}
 
-      {session.role === 'PLAYER' && (
-        <PlayerWorldView session={session} onLogout={handleLogout} />
-      )}
+      {session.role === 'PLAYER' && <PlayerWorldView session={session} />}
       {session.role === 'FACILITATOR' && (
         <FacilitatorPortalView session={session} />
       )}
