@@ -13,12 +13,9 @@ interface AuthViewProps {
 
 type AuthMode = 'login' | 'register' | 'forgot';
 
-const HERO_MEDIA = [
-  {
-    src: 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1920&q=80',
-    alt: 'Kolaborasi Komunikator Muda LEVEL UP',
-  },
-];
+const HERO_IMAGE_URL =
+  'https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1600&q=75';
+const HERO_IMAGE_ALT = 'Kolaborasi Komunikator Muda LEVEL UP';
 
 export function AuthView({ onEnterDemo }: AuthViewProps) {
   const [isPanelOpen, setIsPanelOpen] = useState(false);
@@ -71,18 +68,17 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
 
   return (
     <div className="relative min-h-screen w-full overflow-hidden bg-[#070D1A] text-slate-100">
-      {/* Latar Belakang */}
+      {/* Latar Belakang Foto Ringan */}
       <div className="pointer-events-none absolute inset-0 z-0">
-        {HERO_MEDIA.map((item) => (
-          <img
-            key={item.src}
-            src={item.src}
-            alt={item.alt}
-            className="h-full w-full object-cover object-center opacity-55"
-          />
-        ))}
-        <div className="absolute inset-0 bg-gradient-to-r from-[#070D1A]/90 via-[#070D1A]/60 to-[#070D1A]/75" />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#070D1A] via-transparent to-[#070D1A]/65" />
+        <img
+          src={HERO_IMAGE_URL}
+          alt={HERO_IMAGE_ALT}
+          loading="eager"
+          decoding="async"
+          className="h-full w-full object-cover object-center opacity-60"
+        />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#070D1A]/85 via-[#070D1A]/50 to-[#070D1A]/65" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#070D1A]/95 via-transparent to-[#070D1A]/60" />
       </div>
 
       {/* Bilah Atas Ringkas */}
@@ -123,7 +119,7 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
         {/* Teks Misi Kiri Bawah */}
         <section
           id="tentang-misi"
-          className="max-w-xl space-y-3 rounded-2xl border border-white/10 bg-[#091224]/65 p-5 backdrop-blur-md sm:p-6"
+          className="max-w-xl space-y-3 rounded-2xl border border-white/10 bg-[#091224]/55 p-5 backdrop-blur-md sm:p-6"
         >
           <div className="inline-flex items-center gap-2 text-xs font-semibold tracking-widest text-amber-300 uppercase">
             <Sparkles className="h-3.5 w-3.5" />
@@ -140,34 +136,34 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
           </p>
         </section>
 
-        {/* Tombol Ringkas "KLIK ➔ MASUK" atau Form Masuk */}
+        {/* Tombol Ringkas "KLIK ➔ MASUK" atau Panel Sign In Kecil & Transparan */}
         <section className="flex flex-col items-start lg:items-end">
           {!isPanelOpen ? (
             <button
               type="button"
               onClick={() => setIsPanelOpen(true)}
-              className="group inline-flex items-center gap-2.5 rounded-full border border-amber-300/50 bg-[#0B1730]/90 px-5 py-3 text-xs font-bold tracking-wider text-amber-200 shadow-lg shadow-black/40 backdrop-blur-md transition hover:scale-[1.02] hover:border-amber-300 hover:bg-amber-400 hover:text-slate-950 sm:text-sm"
+              className="group inline-flex items-center gap-2 rounded-full border border-amber-300/50 bg-[#0A1428]/65 px-4 py-2.5 text-xs font-bold tracking-wider text-amber-200 shadow-lg shadow-black/30 backdrop-blur-md transition hover:scale-[1.02] hover:border-amber-300 hover:bg-amber-400 hover:text-slate-950"
             >
               <span>KLIK</span>
-              <span aria-hidden="true" className="text-base leading-none">
+              <span aria-hidden="true" className="text-sm leading-none">
                 ➔
               </span>
               <span>MASUK</span>
             </button>
           ) : (
-            <div className="w-full max-w-[390px] rounded-2xl border border-white/15 bg-[#0A1428]/90 p-5 shadow-2xl shadow-black/60 backdrop-blur-xl sm:p-6">
-              <div className="mb-4 flex items-start justify-between gap-3">
+            <div className="w-full max-w-[325px] rounded-xl border border-white/15 bg-[#0A1428]/55 p-4 shadow-xl shadow-black/40 backdrop-blur-md">
+              <div className="mb-3 flex items-start justify-between gap-2">
                 <div>
-                  <div className="inline-flex items-center gap-1.5 text-[11px] font-semibold tracking-wider text-amber-300 uppercase">
-                    <ShieldCheck className="h-3.5 w-3.5" />
+                  <div className="inline-flex items-center gap-1 text-[10px] font-semibold tracking-wider text-amber-300 uppercase">
+                    <ShieldCheck className="h-3 w-3" />
                     <span>AKSES PESERTA</span>
                   </div>
-                  <h2 className="mt-1 text-xl font-bold text-white">
+                  <h2 className="mt-0.5 text-base font-bold text-white">
                     {mode === 'login' && 'MASUK KE LEVEL UP'}
                     {mode === 'register' && 'DAFTAR AKUN PESERTA'}
                     {mode === 'forgot' && 'PULIHKAN KATA SANDI'}
                   </h2>
-                  <p className="mt-0.5 text-xs text-slate-300">
+                  <p className="mt-0.5 text-[11px] leading-snug text-slate-200/85">
                     {mode === 'login' &&
                       'Masuk untuk melanjutkan perjalanan belajar Anda.'}
                     {mode === 'register' &&
@@ -180,17 +176,17 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
                 <button
                   type="button"
                   onClick={() => setIsPanelOpen(false)}
-                  className="rounded-lg border border-white/10 bg-white/5 px-2.5 py-1 text-xs font-medium text-slate-300 transition hover:bg-white/15 hover:text-white"
+                  className="shrink-0 rounded-md border border-white/15 bg-white/10 px-2 py-0.5 text-[11px] font-medium text-slate-200 transition hover:bg-white/20 hover:text-white"
                   title="Perkecil panel masuk"
                 >
                   Perkecil
                 </button>
               </div>
 
-              <form onSubmit={handleSubmit} className="space-y-3.5">
+              <form onSubmit={handleSubmit} className="space-y-2.5">
                 {mode === 'register' && (
                   <div>
-                    <label className="mb-1 block text-xs font-medium text-slate-200">
+                    <label className="mb-1 block text-[11px] font-medium text-slate-200">
                       Nama Lengkap Peserta
                     </label>
                     <input
@@ -198,13 +194,13 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
                       value={fullName}
                       onChange={(e) => setFullName(e.target.value)}
                       placeholder="Contoh: Raka Pratama"
-                      className="w-full rounded-xl border border-white/15 bg-[#060C18]/90 px-3.5 py-2.5 text-sm text-white placeholder-slate-400 outline-none transition focus:border-amber-400"
+                      className="w-full rounded-lg border border-white/15 bg-[#060C18]/65 px-3 py-2 text-xs text-white placeholder-slate-300/60 outline-none backdrop-blur-sm transition focus:border-amber-400"
                     />
                   </div>
                 )}
 
                 <div>
-                  <label className="mb-1 block text-xs font-medium text-slate-200">
+                  <label className="mb-1 block text-[11px] font-medium text-slate-200">
                     {mode === 'forgot'
                       ? 'Alamat Email Peserta'
                       : 'Email atau Nama Pengguna'}
@@ -218,13 +214,13 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
                         ? 'nama@email.com'
                         : 'Email atau Nama Pengguna'
                     }
-                    className="w-full rounded-xl border border-white/15 bg-[#060C18]/90 px-3.5 py-2.5 text-sm text-white placeholder-slate-400 outline-none transition focus:border-amber-400"
+                    className="w-full rounded-lg border border-white/15 bg-[#060C18]/65 px-3 py-2 text-xs text-white placeholder-slate-300/60 outline-none backdrop-blur-sm transition focus:border-amber-400"
                   />
                 </div>
 
                 {mode !== 'forgot' && (
                   <div>
-                    <label className="mb-1 block text-xs font-medium text-slate-200">
+                    <label className="mb-1 block text-[11px] font-medium text-slate-200">
                       Kata Sandi
                     </label>
                     <div className="relative">
@@ -233,12 +229,12 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
                         value={password}
                         onChange={(e) => setPassword(e.target.value)}
                         placeholder="Kata Sandi"
-                        className="w-full rounded-xl border border-white/15 bg-[#060C18]/90 px-3.5 py-2.5 pr-10 text-sm text-white placeholder-slate-400 outline-none transition focus:border-amber-400"
+                        className="w-full rounded-lg border border-white/15 bg-[#060C18]/65 px-3 py-2 pr-8 text-xs text-white placeholder-slate-300/60 outline-none backdrop-blur-sm transition focus:border-amber-400"
                       />
                       <button
                         type="button"
                         onClick={() => setShowPassword((prev) => !prev)}
-                        className="absolute inset-y-0 right-0 flex items-center pr-3 text-slate-400 hover:text-slate-200"
+                        className="absolute inset-y-0 right-0 flex items-center pr-2.5 text-slate-300/80 hover:text-white"
                         aria-label={
                           showPassword
                             ? 'Sembunyikan kata sandi'
@@ -246,9 +242,9 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
                         }
                       >
                         {showPassword ? (
-                          <EyeOff className="h-4 w-4" />
+                          <EyeOff className="h-3.5 w-3.5" />
                         ) : (
-                          <Eye className="h-4 w-4" />
+                          <Eye className="h-3.5 w-3.5" />
                         )}
                       </button>
                     </div>
@@ -256,13 +252,13 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
                 )}
 
                 {mode === 'login' && (
-                  <div className="flex items-center justify-between text-xs">
-                    <label className="inline-flex cursor-pointer items-center gap-2 text-slate-300">
+                  <div className="flex items-center justify-between pt-0.5 text-[11px]">
+                    <label className="inline-flex cursor-pointer items-center gap-1.5 text-slate-200/90">
                       <input
                         type="checkbox"
                         checked={rememberMe}
                         onChange={(e) => setRememberMe(e.target.checked)}
-                        className="h-3.5 w-3.5 rounded border-white/20 bg-[#060C18] accent-amber-400"
+                        className="h-3 w-3 rounded border-white/20 bg-[#060C18]/70 accent-amber-400"
                       />
                       <span>Ingat saya</span>
                     </label>
@@ -278,7 +274,7 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
                 )}
 
                 {statusMessage && (
-                  <div className="rounded-xl border border-amber-400/30 bg-amber-400/10 px-3 py-2 text-xs text-amber-200">
+                  <div className="rounded-lg border border-amber-400/30 bg-amber-400/15 px-2.5 py-1.5 text-[11px] text-amber-100">
                     {statusMessage}
                   </div>
                 )}
@@ -286,7 +282,7 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
                 <button
                   type="submit"
                   disabled={isSubmitting}
-                  className="flex w-full items-center justify-center gap-2 rounded-xl bg-amber-400 px-4 py-2.5 text-sm font-bold text-slate-950 transition hover:bg-amber-300 disabled:opacity-60"
+                  className="mt-1 flex w-full items-center justify-center gap-1.5 rounded-lg bg-amber-400/95 px-3.5 py-2 text-xs font-bold text-slate-950 transition hover:bg-amber-300 disabled:opacity-60"
                 >
                   <span>
                     {isSubmitting
@@ -297,11 +293,11 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
                           ? 'DAFTAR PESERTA'
                           : 'KIRIM TAUTAN PULIH'}
                   </span>
-                  <ArrowRight className="h-4 w-4" />
+                  <ArrowRight className="h-3.5 w-3.5" />
                 </button>
               </form>
 
-              <div className="mt-4 border-t border-white/10 pt-3 text-center text-xs text-slate-300">
+              <div className="mt-3 border-t border-white/10 pt-2.5 text-center text-[11px] text-slate-200/85">
                 {mode === 'login' ? (
                   <>
                     Belum punya akun peserta?{' '}
@@ -329,7 +325,7 @@ export function AuthView({ onEnterDemo }: AuthViewProps) {
       </main>
 
       {/* Bilah Bawah Pilar */}
-      <footer className="relative z-20 border-t border-white/10 bg-[#060B16]/85 px-5 py-3 text-[11px] tracking-wider text-slate-300 backdrop-blur-md sm:px-8">
+      <footer className="relative z-20 border-t border-white/10 bg-[#060B16]/75 px-5 py-3 text-[11px] tracking-wider text-slate-300 backdrop-blur-md sm:px-8">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2">
           <div className="flex flex-wrap items-center gap-x-4 gap-y-1 font-medium">
             <span>AMATI</span>
