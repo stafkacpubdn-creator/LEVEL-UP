@@ -10,6 +10,7 @@ import { AuthView } from './features/auth/AuthView';
 import { FacilitatorPortalView } from './features/facilitator/FacilitatorPortalView';
 import { PlayerWorldView } from './features/player/PlayerWorldView';
 import { WelcomeVideoStage } from './features/welcome/WelcomeVideoStage';
+import { OpeningVideoStage } from './features/welcome/OpeningVideoStage';
 import { AvatarSelection } from './features/onboarding/AvatarSelection';
 import type { DemoSession, UserRole, PlayerIdentity } from './types/levelup';
 
@@ -74,8 +75,16 @@ export default function App() {
     setOnboardingStep('avatar-selection');
   };
 
-  const handleAvatarSelectionComplete = (identity: PlayerIdentity) => {
-    setPlayerIdentity(identity);
+  const handleAvatarSelectionComplete = (selection: {
+    archetypeId: string;
+    gender?: PlayerIdentity['presentation'];
+    presentation?: PlayerIdentity['presentation'];
+  }) => {
+    // AvatarSelection reports `gender`; the welcome video expects `presentation`.
+    setPlayerIdentity({
+      archetypeId: selection.archetypeId as PlayerIdentity['archetypeId'],
+      presentation: selection.presentation ?? selection.gender ?? 'male',
+    });
     setOnboardingStep('welcome-video');
   };
 
@@ -127,7 +136,11 @@ export default function App() {
         />
       )}
 
-      {session.role === 'PLAYER' && onboardingStep !== 'done' && onboardingStep === 'welcome-video' && (
+      {session.role === 'PLAYER' && onboardingStep === 'opening-video' && (
+        <OpeningVideoStage onComplete={handleOpeningVideoComplete} />
+      )}
+
+      {session.role === 'PLAYER' && onboardingStep === 'welcome-video' && (
         <WelcomeVideoStage
           identity={playerIdentity ?? { archetypeId: 'explorer', presentation: 'male' }}
           nickname="Peserta"
