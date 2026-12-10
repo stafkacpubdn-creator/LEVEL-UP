@@ -9,7 +9,9 @@ import { AdminPortalView } from './features/admin/AdminPortalView';
 import { AuthView } from './features/auth/AuthView';
 import { FacilitatorPortalView } from './features/facilitator/FacilitatorPortalView';
 import { PlayerWorldView } from './features/player/PlayerWorldView';
-import type { DemoSession, UserRole } from './types/levelup';
+import { WelcomeVideoStage } from './features/welcome/WelcomeVideoStage';
+import { AvatarSelection } from './features/onboarding/AvatarSelection';
+import type { DemoSession, UserRole, PlayerIdentity } from './types/levelup';
 
 function resolveInitialPortalSession(): DemoSession | null {
   if (typeof window === 'undefined') return null;
@@ -38,10 +40,14 @@ function resolveInitialPortalSession(): DemoSession | null {
   return null;
 }
 
+type OnboardingStep = 'opening-video' | 'avatar-selection' | 'welcome-video' | 'done';
+
 export default function App() {
   const [session, setSession] = useState<DemoSession | null>(() =>
     resolveInitialPortalSession(),
   );
+  const [onboardingStep, setOnboardingStep] = useState<OnboardingStep>('opening-video');
+  const [playerIdentity, setPlayerIdentity] = useState<PlayerIdentity | null>(null);
 
   useEffect(() => {
     const handlePopState = () => {
@@ -57,6 +63,24 @@ export default function App() {
 
   const handleEnterDemo = (nextSession: DemoSession) => {
     setSession(nextSession);
+    // Start onboarding for players
+    if (nextSession.role === 'PLAYER') {
+      setOnboardingStep('opening-video');
+      setPlayerIdentity(null);
+    }
+  };
+
+  const handleOpeningVideoComplete = () => {
+    setOnboardingStep('avatar-selection');
+  };
+
+  const handleAvatarSelectionComplete = (identity: PlayerIdentity) => {
+    setPlayerIdentity(identity);
+    setOnboardingStep('welcome-video');
+  };
+
+  const handleWelcomeVideoComplete = () => {
+    setOnboardingStep('done');
   };
 
   const handleSwitchRole = (role: UserRole) => {
@@ -73,6 +97,11 @@ export default function App() {
               : 'Administrator LEVEL UP',
       };
     });
+    // Reset onboarding when switching to player
+    if (role === 'PLAYER') {
+      setOnboardingStep('welcome-video');
+      setPlayerIdentity(null);
+    }
   };
 
   const handleLogout = () => {
@@ -98,7 +127,19 @@ export default function App() {
         />
       )}
 
-      {session.role === 'PLAYER' && <PlayerWorldView session={session} />}
+      {session.role === 'PLAYER' && onboardingStep !== 'done' && onboardingStep === 'welcome-video' && (
+        <WelcomeVideoStage
+          identity={playerIdentity ?? { archetypeId: 'explorer', presentation: 'male' }}
+          nickname="Peserta"
+          onContinue={handleWelcomeVideoComplete}
+        />
+      )}
+
+      {session.role === 'PLAYER' && onboardingStep === 'avatar-selection' && (
+        <AvatarSelection onComplete={handleAvatarSelectionComplete} />
+      )}
+
+      {session.role === 'PLAYER' && onboardingStep === 'done' && <PlayerWorldView session={session} />}
       {session.role === 'FACILITATOR' && (
         <FacilitatorPortalView session={session} />
       )}
