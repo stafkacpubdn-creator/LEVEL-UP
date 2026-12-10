@@ -9,6 +9,7 @@ import { AdminPortalView } from './features/admin/AdminPortalView';
 import { AuthView } from './features/auth/AuthView';
 import { FacilitatorPortalView } from './features/facilitator/FacilitatorPortalView';
 import { PlayerWorldView } from './features/player/PlayerWorldView';
+import { OpeningVideoStage } from './features/welcome/OpeningVideoStage';
 import { WelcomeVideoStage } from './features/welcome/WelcomeVideoStage';
 import { AvatarSelection } from './features/onboarding/AvatarSelection';
 import type { DemoSession, UserRole, PlayerIdentity } from './types/levelup';
@@ -63,7 +64,6 @@ export default function App() {
 
   const handleEnterDemo = (nextSession: DemoSession) => {
     setSession(nextSession);
-    // Start onboarding for players
     if (nextSession.role === 'PLAYER') {
       setOnboardingStep('opening-video');
       setPlayerIdentity(null);
@@ -97,9 +97,8 @@ export default function App() {
               : 'Administrator LEVEL UP',
       };
     });
-    // Reset onboarding when switching to player
     if (role === 'PLAYER') {
-      setOnboardingStep('welcome-video');
+      setOnboardingStep('opening-video');
       setPlayerIdentity(null);
     }
   };
@@ -127,7 +126,11 @@ export default function App() {
         />
       )}
 
-      {session.role === 'PLAYER' && onboardingStep !== 'done' && onboardingStep === 'welcome-video' && (
+      {session.role === 'PLAYER' && onboardingStep === 'opening-video' && (
+        <OpeningVideoStage onContinue={handleOpeningVideoComplete} />
+      )}
+
+      {session.role === 'PLAYER' && onboardingStep === 'welcome-video' && (
         <WelcomeVideoStage
           identity={playerIdentity ?? { archetypeId: 'explorer', presentation: 'male' }}
           nickname="Peserta"
