@@ -1,5 +1,6 @@
 import { ArrowRight, Play, Sparkles, Video } from 'lucide-react';
 import type { PlayerIdentity } from '../../types/levelup';
+import { ARCHETYPES } from '../../content/levels';
 import { ARCHETYPE_LABELS, getWelcomeVideo } from './welcomeVideoData';
 
 interface WelcomeVideoStageProps {
@@ -10,7 +11,13 @@ interface WelcomeVideoStageProps {
 
 export function WelcomeVideoStage({ identity, nickname, onContinue }: WelcomeVideoStageProps) {
   const asset = getWelcomeVideo(identity);
-  const archetype = ARCHETYPE_LABELS[identity.archetypeId];
+  // The avatar picker uses the curriculum archetype ids (observer, connector, ...),
+  // so fall back to those labels instead of crashing when the id is not in ARCHETYPE_LABELS.
+  const curriculumArchetype = (ARCHETYPES as Record<string, { name: string; essence: string } | undefined>)[identity.archetypeId];
+  const archetype = ARCHETYPE_LABELS[identity.archetypeId]
+    ?? (curriculumArchetype
+      ? { name: curriculumArchetype.name.toUpperCase(), title: curriculumArchetype.essence, motto: '' }
+      : ARCHETYPE_LABELS.explorer);
 
   return (
     <main className="min-h-screen bg-[#070D1A] px-5 py-10 text-slate-100 sm:px-8">

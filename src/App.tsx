@@ -3,6 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
+
 import { useEffect, useState } from 'react';
 import { DemoBanner } from './components/DemoBanner';
 import { AdminPortalView } from './features/admin/AdminPortalView';
@@ -74,8 +75,16 @@ export default function App() {
     setOnboardingStep('avatar-selection');
   };
 
-  const handleAvatarSelectionComplete = (identity: PlayerIdentity) => {
-    setPlayerIdentity(identity);
+  const handleAvatarSelectionComplete = (selection: {
+    archetypeId: string;
+    gender?: PlayerIdentity['presentation'];
+    presentation?: PlayerIdentity['presentation'];
+  }) => {
+    // AvatarSelection reports `gender`; the welcome video expects `presentation`.
+    setPlayerIdentity({
+      archetypeId: selection.archetypeId as PlayerIdentity['archetypeId'],
+      presentation: selection.presentation ?? selection.gender ?? 'male',
+    });
     setOnboardingStep('welcome-video');
   };
 
@@ -127,7 +136,7 @@ export default function App() {
       )}
 
       {session.role === 'PLAYER' && onboardingStep === 'opening-video' && (
-        <OpeningVideoStage onContinue={handleOpeningVideoComplete} />
+        <OpeningVideoStage onComplete={handleOpeningVideoComplete} />
       )}
 
       {session.role === 'PLAYER' && onboardingStep === 'welcome-video' && (
